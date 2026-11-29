@@ -1,0 +1,285 @@
+{
+  "date": "2026-11-29",
+  "crawled_at": "2026-11-29T22:05:21+09:00",
+  "feeds": [
+    "BBC",
+    "Reuters",
+    "AP",
+    "NPR",
+    "NBC News",
+    "DW",
+    "The New York Times"
+  ],
+  "items": [
+    {
+      "headline": "Mike Love, Beach Boys co-founder, dies at age 85",
+      "summary": "Mike Love, the co-founder and lead singer of the Beach Boys known for classic hits like 'California Girls,' died at 85.",
+      "source_count": 7,
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "The Beach Boys co-founder Mike Love dies aged 85",
+          "url": "https://www.bbc.co.uk/news/articles/cw0k6n23453jo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Reuters",
+          "title": "Mike Love, Beach Boys' vocalist on classic hits of endless summer, dies at 85",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNcFpYLTNrQVJFdzRUOUxhRG1KN2pEWU9URXNwSTlvaW5mcGdYd2J5WGJYZTlXRXdXemZZMERGTkhOZ0VKcFVpNWF6U2ZzY2I2cW8tZ3cweHJZNlI2ckFURWwyVFhBMHBmQVAzazZ0aDBFak5aaVZOU29PUXMtMHJETDVOVGFYWl9VeldmbjJtdHlJU0QwQ1NjQkw0RDFycFlMd3JQOWJpc0NtRGdwNVlBdG5CbFoxcFgxWVpabnpLM2JXQQ?oc=5"
+        },
+        {
+          "name": "AP",
+          "title": "Mike Love, co-founder of Beach Boys and lead singer of ‘California Girls,’ has died at 85",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNRVVIZGZKRzY4R3FLaDk2M3NvSzhVM0RsX1FVQkhOMnl1XzVLZ3VvLXRUM1BTYk1va0VZT0wxM1h2bTU3ajFrM1NVRzFVOWY5d09YMjNMaW0yZXJFNldNMC0yc0pPWXBDMUNiWjgyMnItUEpoSmYyUXBiY1doVDVFaFFXbXlVQ1VralhGMmZob0ZrWXdaSHIxTUFB?oc=5"
+        },
+        {
+          "name": "NPR",
+          "title": "Beach Boys co-founder Mike Love dies",
+          "url": "https://www.npr.org/2026/11/29/nx-s1-6057076/beach-boys-co-founder-mike-love-dies-obit"
+        },
+        {
+          "name": "NBC News",
+          "title": "Mike Love, Beach Boys co-founder, dies at 85",
+          "url": "https://www.nbcnews.com/news/us-news/mike-love-beach-boys-co-founder-dies-85-rcna611740"
+        },
+        {
+          "name": "DW",
+          "title": "Mike Love, Beach Boys co-founder, has died aged 85",
+          "url": "https://www.dw.com/en/mike-love-beach-boys-co-founder-has-died-aged-85/a-80089029?maca=en-rss-en-all-1573-rdf"
+        },
+        {
+          "name": "The New York Times",
+          "title": "Mike Love, Polarizing and Litigious Beach Boys Singer, Dies at 85",
+          "url": "https://www.nytimes.com/2026/11/28/arts/music/mike-love-dead.html"
+        }
+      ],
+      "rank": 1
+    },
+    {
+      "headline": "Spain holds general election with far-right party potentially gaining power",
+      "summary": "Spanish voters went to polls in a contentious election dominated by housing issues, with the far-right party in sight of power and Prime Minister Sanchez in a tight race.",
+      "source_count": 6,
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Spaniards vote in general election with PM Sanchez in tight race",
+          "url": "https://www.bbc.co.uk/news/articles/cxvg29m9393do?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Reuters",
+          "title": "Spain heads to polls with far right in sight of power",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMVpsWG5idjFMRmpndnFtbENyZFZHOFAwUGxtVU9RTG9nbjZJNXhnY2t5X1hVZV8wRDJ0cnlqMXJCZmxhM2NvMlVCRDQwc2JwWUxkZTl4TjJvYmNsd204NEQ5RmtpUDhZemZsSzVUcjdKRVd2Y3kxQ1g2LXF1V0N1emU3aGxNQnZWcHE4MXkxeEUxc1FqNXJJbg?oc=5"
+        },
+        {
+          "name": "AP",
+          "title": "Spaniards vote in an election dominated by housing issues and potential far-right gains",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQSFBjanZhMmg5aS1PUmdub0NFWWNCSTh5MlRzMjdNTUYwMW5uRTVONUVwVDFXbE9tZUtBNWE1cHVIajlzdlI0Sy1aN0plQWM3TnBSRThBeHNpMjMyNEJqSGROV3pxc3JOSllhaTRKcUczM2dFRGdHX3g5UXlUNHRkWndFd3NtTjRna3lRaGJYN1Z3OS1mSE5kZ0otb2FqVU1kMS1zamNnNA?oc=5"
+        },
+        {
+          "name": "NPR",
+          "title": "Spaniards vote in contentious election that could see far-right gains",
+          "url": "https://www.npr.org/2026/11/29/nx-s1-6054116/spain-vote-election-far-right-gains-sanchez"
+        },
+        {
+          "name": "DW",
+          "title": "Spain goes to the polls as right-wing bloc eyes victory",
+          "url": "https://www.dw.com/en/spain-goes-to-the-polls-as-right-wing-bloc-eyes-victory/live-80088854?maca=en-rss-en-all-1573-rdf"
+        },
+        {
+          "name": "The New York Times",
+          "title": "Spain’s Far Right Could Break Through in Elections on Sunday: What to Know",
+          "url": "https://www.nytimes.com/2026/11/29/world/europe/spain-election-what-to-know.html"
+        }
+      ],
+      "rank": 2
+    },
+    {
+      "headline": "Israel's Netanyahu and Eisenkot hold coalition talks to form unity government",
+      "summary": "Israeli leadership rivals Netanyahu and Eisenkot met to discuss forming a unity government and bridging substantial differences after Netanyahu made a unity appeal.",
+      "source_count": 5,
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Israeli leadership rivals seek to 'bridge substantial differences' in talks",
+          "url": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Reuters",
+          "title": "At risk of losing power, Netanyahu makes unity appeal to rival Eisenkot",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNldPM3Z2QVFKbkFuXzFyT29KandURVRPMzFEYXkyWkRaNWxXRTlXRGpsOTBsc3JOTXQ3WWtIcnhBSHM4bkRUVHBfMWFzVERwQUFBWHZ4MWFrME5IekZtMWpndXZZTERLYmc3NDY3LUx0Njh6Q3oyTHZRS0RTMUpLc0dyQm9DQUZfZG4yU0RVdkhuLTloeXpoODZqdXNWc0tMRTFMdlZLdzNTa2FZSktpd2RsbFJxZWJnWnR6Z3ZHbzZZRmc?oc=5"
+        },
+        {
+          "name": "NPR",
+          "title": "Israel's Netanyahu and Eisenkot meet to discuss forming unity government",
+          "url": "https://www.npr.org/2026/11/29/nx-s1-6057115/israels-netanyahu-and-eisenkot-meet-to-discuss-forming-unity-government"
+        },
+        {
+          "name": "NBC News",
+          "title": "Israel’s Netanyahu and Eisenkot hold talks in push for a unity government to break deadlock",
+          "url": "https://www.nbcnews.com/world/israel/israels-netanyahu-eisenkot-hold-talks-push-unity-government-break-dead-rcna611753"
+        },
+        {
+          "name": "DW",
+          "title": "Israel: Netanyahu, Eisenkot to meet for coalition talks after rotating premiership offer",
+          "url": "https://www.dw.com/en/israel-netanyahu-eisenkot-to-meet-for-coalition-talks-after-rotating-premiership-offer/a-80088422?maca=en-rss-en-all-1573-rdf"
+        }
+      ],
+      "rank": 3
+    },
+    {
+      "headline": "Pakistan deploys troops to Saudi Arabia following Houthi attacks",
+      "summary": "Pakistan announced it will send troops to Saudi Arabia to bolster defenses following Houthi attacks on the kingdom.",
+      "source_count": 3,
+      "sources": [
+        {
+          "name": "Reuters",
+          "title": "Pakistan deploys troops in Saudi Arabia, army says",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNd3Z0bW5iUVByZVRfSHNfMU9MOEVWX09fU2w3akw1LV9fYWlib1ZGa21ka0pEbXlPcHdpSlFabS0tc1NYVUtoYUdObWRiYUJ3NjRueWpEVEV5SnBzZFNBT0lENzRTWWhrUHVkTVp0S3gyNmpjY3p2bTdMMGh6V0NrZGFNckZzSnpTNkVEQmR3OURaOFBQUTNWSVQ1TEx2QzlvMExJ?oc=5"
+        },
+        {
+          "name": "AP",
+          "title": "Pakistan will send troops to Saudi Arabia to bolster defenses following Houthi attacks",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMFBIS1BJX2RQNUdTMTF3c3pzcGhzMHl1VWZ1Z0NXNVdKa2ZnMHlWVXd0bUpoU1VWSFE2UUZoRl84MHRLXzY2ckh5WURmVXhFM1FfV2VlcENXS3ZqZlFhd3FkbFNtOHpSZGNOT05PNW80UzRwUlIzbzdKSWdVa1FUc1BHTmhLb2hiRFJFWDhya05wMVhFLVQxM2tFR0xBUQ?oc=5"
+        },
+        {
+          "name": "NPR",
+          "title": "Pakistan to send troops to Saudi Arabia to bolster defenses following Houthi attacks",
+          "url": "https://www.npr.org/2026/11/29/nx-s1-6057111/pakistan-to-send-troops-to-saudi-arabia-to-bolster-defenses-following-houthi-attacks"
+        }
+      ],
+      "rank": 4
+    },
+    {
+      "headline": "UN expert Albanese denied entry to Costa Rica, arrives in Mexico",
+      "summary": "UN rapporteur Albanese was barred from entering Costa Rica at the airport but subsequently arrived in Mexico.",
+      "source_count": 3,
+      "sources": [
+        {
+          "name": "Reuters",
+          "title": "UN rapporteur Albanese arrives in Mexico after Costa Rica barred her entry",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNOEc2MTE4aHNhMGczT0FVRUtLLWRQYU5PMGJLeHJaRXM4c1B3emJqS0c5Y1VfQXlwZ2haOV92dl9sbEF3bTRRWXN4dWJjUkpOcUl2QXA4TXN6Vm01T0s1aTFYSVU2N05YZU1mZ0xSRjVTUkR2X2stYkFoY3F5bmd0NTNTemVRZFAxOHIwY1FVYWpsY21IMHpLdGd2UDFvS0FNVDdHaklDT3JSYWdzTkFhWURvNnpJdTh0T3lJTWxjOA?oc=5"
+        },
+        {
+          "name": "AP",
+          "title": "UN expert Albanese leaves Costa Rica after being denied entry, stuck at airport",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVkFPbkZCc05mNVh2U1QtckR0dUk3bzd3d1E5dDMxWXFUOEF3dExRclMxbm0tMEtJTXJaQTVWUmo4UlA4LXNvS1N6RkltT3Y3bkw5SV9SXzVRdTJqbTlWZVE3NUFwWENIVC1EcGdPamJkOWhCY3dRSWlKdWcyTF9ETmliMWpUTHllMWt5WlhSUEY0TlRHUnhJU2VZQTh4N1NxMTNHODRTMEtpMHNUcXU5SHdVbnlEWXN3?oc=5"
+        },
+        {
+          "name": "DW",
+          "title": "UN expert Albanese arrives in Mexico after Costa Rica denied entry",
+          "url": "https://www.dw.com/en/un-expert-albanese-arrives-in-mexico-after-costa-rica-denied-entry/a-80088482?maca=en-rss-en-all-1573-rdf"
+        }
+      ],
+      "rank": 5
+    },
+    {
+      "headline": "Clashes erupt at anti-government protests in Albania's capital Tirana",
+      "summary": "Student-led protests against the government turned violent in Albania, with clashes erupting in the capital as protesters call for Prime Minister Edi Rama to resign.",
+      "source_count": 3,
+      "sources": [
+        {
+          "name": "Reuters",
+          "title": "Student-led protest against government turns violent in Albania",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbWR1RkhnZFQ4bkwtc0RrcGR1aE9Vbjd4LW1DMFNYN2RDbk81a3lkZ3lLWnl3d05BV2RLQjAtc1JwOTBoS09iVTA2RG1RR1RFczZVOFcyOFdHaTZsTkhCSW94SnNuQkFpcC1TbEhJMzFma2k0X2dad3FQZ1NaT3BRNkF3Q296Tm96SVU0?oc=5"
+        },
+        {
+          "name": "AP",
+          "title": "Clashes erupt in Albania’s capital as protesters call for Prime Minister Edi Rama to resign",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQcEhWdmg3Qk02QTJudW5iazY2X21peHNBNG5rTWw5NjJtR29pQVNPVDJ1NVBmOGFkc0hxRmRvVUNVQlFKWWZqLUx3TkFPM1dXczk0b2xWSm9WMmtpQXdBaTFHNklRQVlNa1NacmRJWGF3dmxGTlhpUmdsT3RDdTFVaWJrWGtmdS1pTTZmQ0c1UUJQRkR0RWVVcTVmaw?oc=5"
+        },
+        {
+          "name": "DW",
+          "title": "Albania: Clashes erupt at anti-government protest in Tirana",
+          "url": "https://www.dw.com/en/albania-clashes-erupt-at-anti-government-protest-in-tirana/a-80086581?maca=en-rss-en-all-1573-rdf"
+        }
+      ],
+      "rank": 6
+    },
+    {
+      "headline": "Cyberattack hits UK pensions department; payments unaffected",
+      "summary": "The UK's biggest-spending government department confirmed it was hit by a cyberattack, though pension payments remained unaffected.",
+      "source_count": 3,
+      "sources": [
+        {
+          "name": "Reuters",
+          "title": "UK pensions department says cyberattack hit services, payments unaffected",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOYWlNYkdOM3dDWG9jLXJ2ZmI2LUZKSXBnQkUwWklmQzVhQzVNZVVicnBnbFNhMHQ0UHB6M2VodzFoOXpzWklDbGQxT2lJWXhhSzRHMEdDN0xkcHZhNG92OVI0NU9ncUtEMjhRUW9aa2xKSTczYlpKZnBoa3d1YXZQNTZmMm1fQUc5Y3BLOXNqLWtSRXVhWm5JcUhRTmQ4bjItWnc1MVNzTG5LcDJw?oc=5"
+        },
+        {
+          "name": "AP",
+          "title": "UK’s biggest-spending government department confirms it was hit by a cyberattack",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOYWZPWlNDT2h1SE1wbWZNMFZmbEgzUGQySTBFYkE2T3M0QkUwWjkyX1pESDd6c0RQVkhLWHI5VWZhZXRHbGU3ZEgtWXU2WVJ5Q0dQYjhuVW5ZTjBsMzZPc0xUTjJLTlZsRmlaZHlHRzh6MEJrck0xckN2N1hLNkRfa2dYeDF6TF9vSDNOd2lLbkJzdDl5MzBzQ2dGWG5WVGpKcHNpN1luY3QzZlJjaDE4cg?oc=5"
+        },
+        {
+          "name": "DW",
+          "title": "UK pensions department confirms cyberattack",
+          "url": "https://www.dw.com/en/uk-pensions-department-confirms-cyberattack/a-80087224?maca=en-rss-en-all-1573-rdf"
+        }
+      ],
+      "rank": 7
+    },
+    {
+      "headline": "School blast in Afghanistan kills multiple students and injures dozens",
+      "summary": "An explosion at a school in eastern Afghanistan killed at least 7-10 students and injured up to 99-110.",
+      "source_count": 3,
+      "sources": [
+        {
+          "name": "Reuters",
+          "title": "Afghanistan school blast kills 7 students, injures up to 99",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcVRKa09nUTkyZHR6Tnp6aTFwNzFYOHd0WGRtWjFEU2Z4RmFvRzVETWJwbEF4WHROdnpCVU9NMVBYYUJtbVU5NzVqNEVkaEVhNUtmMHFrbFE0cW5OQmdXYkpiV0JvbGoteXRYamR6Mjl0clR1cmp2elB5LU9IOUFjZzcwSXFjTXVxcy1XbmJHdGQwbjZMREhfNzRwS29Jck8zbURsQkdoTXMtZw?oc=5"
+        },
+        {
+          "name": "AP",
+          "title": "An explosion at a school in eastern Afghanistan kills 10, wounds 110",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOYzQwcm1zRUVmQVB2b3E5X1Q4RHZxbWRGY1ctOFQwZ1otcC11UUJHM2wyZVBhUGhlTTgxYmt1SFc0N0k1aGlnQmxwVUI4S0dXX3NpdzhXYVg2UTdQc3R2bGNrZFJMempoZ3FTZzFhamFPWGt6TDc4NG5BTElMS3JqSmM4OUVlcFBod09hZnIzcVBwdw?oc=5"
+        },
+        {
+          "name": "DW",
+          "title": "Afghanistan: Several killed in blast near middle school",
+          "url": "https://www.dw.com/en/afghanistan-several-killed-in-blast-near-middle-school/a-80084227?maca=en-rss-en-all-1573-rdf"
+        }
+      ],
+      "rank": 8
+    },
+    {
+      "headline": "EPA tests show no toxic lead contamination after Iowa detonation",
+      "summary": "The EPA said initial water tests showed no lead contamination after the Army detonated a lead azide stockpile in Iowa.",
+      "source_count": 3,
+      "sources": [
+        {
+          "name": "Reuters",
+          "title": "EPA water tests after Iowa blast show no lead contamination of drinking supplies",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOUk5WSF91Y1FKT2dONlQxcUtLei1ZUFhBQzFJeFFnNWdpYnM1cVhhUUVJbzlHQm1LZ0JzUEdfVWp3WGlGRjF6djN0MFV6eWFWRVBUZ21TMmw4UUpDeGhvV0t6eFpHWUlSQjJNcFVSVVc3ZVFCQmdZT1RBUER6QmVVLWlPLVhpSVBFUWsyVllmWGFLelRNSm1EdS1fOVN5RjlDbkFsMU5pTkpWSWN4UW5PRlZlT2pRcm4tWE9MNUZjOV9uNDFhM2VwdlAweFNlQ0h1aVZF?oc=5"
+        },
+        {
+          "name": "AP",
+          "title": "EPA says no rise in contamination after Army detonates lead azide stockpile in Iowa",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNQ0pMM1FXOUZzbnVIRGo0NXFFb1I0UjhYdFlpNmlqSlZ1Tk41bmVXS2NrY0V1bkRJOUVkdkhvelVZazZZLURCVmxBbThXUVNCMzdhRzYzRC04V0djTllKanltajRkVURTejZLV2pseE9HT0pVaktnTHhkNUlaRDRaWXBYeUdZa2lDdjRXMw?oc=5"
+        },
+        {
+          "name": "NPR",
+          "title": "EPA says initial tests show no toxic lead contamination in Iowa following detonation",
+          "url": "https://www.npr.org/2026/11/28/nx-s1-6056359/epa-results-iowa-lead-testing"
+        }
+      ],
+      "rank": 9
+    },
+    {
+      "headline": "Manchester United suffer second heavy 4-0 defeat under Pochettino",
+      "summary": "Manchester United lost 4-0 to Brentford, marking the second heavy rout for manager Pochettino and raising questions about the team's crisis.",
+      "source_count": 2,
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "A defence fit for relegation - no Man Utd honeymoon for Pochettino",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cq62pz0ew2kno?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "AP",
+          "title": "Jeers for Man United after second 4-0 rout for Pochettino in Premier League",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPS0Q2VzBwSnZrZFFaVFBGWmQ0ZGxkRGRCY0lVUWZranc3NVQ1WGdHVmxnTjF2b0JURGxkMUF4S1ZtbnZmd1NKMFlWZFJxTFhwYVdOQmZoRlRCS0FNTlpqRVluam10TDdqeXRILWRFZldsSzBwc2pWS1pVMDdIZkc5YU1zQkNqOWR6RzFsamp4c0VwUl9DMXZJSVRSQkdxTVRaVzMxQlJvTG5YMDEwbmc?oc=5"
+        }
+      ],
+      "rank": 10
+    }
+  ]
+}
