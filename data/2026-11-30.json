@@ -1,0 +1,270 @@
+{
+  "date": "2026-11-30",
+  "crawled_at": "2026-11-30T22:05:22+09:00",
+  "feeds": [
+    "BBC",
+    "Reuters",
+    "AP",
+    "NPR",
+    "NBC News",
+    "DW",
+    "The New York Times"
+  ],
+  "items": [
+    {
+      "headline": "Spain's conservatives win election as far-right gains influence",
+      "summary": "Spain's conservative People's Party won the national election, with the far-right Vox party positioned as kingmaker in coalition negotiations, while Socialist Prime Minister Sánchez announced his resignation as party leader.",
+      "source_count": 7,
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Watch: Spain's far right eyeing role in power for first time in 51 years",
+          "url": "https://www.bbc.co.uk/news/videos/c65y190jx9gqo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Reuters",
+          "title": "Spain's Sanchez quits as Socialist Party leader after election loss",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRUR5UG82TVFNeDBBejQ5b19FMnFVWFhkcF9jbnpjTC1teGxVMk9wX01LdUU2TVpjTkkzTGtuVHZfc19LcTRPZHRyTEo1cjNWQ0RHOVozYWM4LTUzNmk1Z3ZUanlJOU5reHNsa1dRYWJwWHB1MXc3X2RMQWZHV2oyT2xHbkRzWWx1NUhSaFBCUi1hc1Q3Y2tYMzB2SzVKbGlZMlJidjEzQmFXbnFHSWp4U2hkNDREaHVyVkdMSW9uSS1jZw?oc=5"
+        },
+        {
+          "name": "AP",
+          "title": "Spain’s far right will play kingmaker to Alberto Núñez Feijóo. The only question is the price",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZlZPWFFub3pxOU05Z2lIOVE4dmlQR2ZmcnVjalpEcndaTGVEeXM1Xzd3REtmbXpMOVNqVmlwM0hOb25oM1MzOG5LTS03RHIzQmVsSEpRRDZzekgtSXJ2bUh5d1FFb0UtNkRmS0s2TDZ3S2ZXcmJ0blJIVlVEVmdDanViUU1RcjFKaUswMjNfVDAxUHVpOVQ0VkwzdEp0YW93SGZtZW1CNFAwMFNqeVJndEFwTQ?oc=5"
+        },
+        {
+          "name": "NPR",
+          "title": "Spain's conservative party wins election. And, Congress has 2 weeks to avoid shutdown",
+          "url": "https://www.npr.org/2026/11/30/g-s1-156164/up-first-newsletter-congress-spain-elections-holiday-shopping"
+        },
+        {
+          "name": "NBC News",
+          "title": "Spain’s People Party’s supporters celebrate win over incumbent Socialists",
+          "url": "https://www.nbcnews.com/video/spain-s-people-party-s-supporters-celebrate-win-over-incumbent-socialists-274336837861"
+        },
+        {
+          "name": "DW",
+          "title": "Spain's far-right Vox sees path into government with the conservative People's Party",
+          "url": "https://www.dw.com/en/spain-s-far-right-vox-sees-path-into-government-with-the-conservative-people-s-party/a-80096730?maca=en-rss-en-all-1573-rdf"
+        },
+        {
+          "name": "The New York Times",
+          "title": "Vox Party Gains as Spain Swings Right, Testing European Politics",
+          "url": "https://www.nytimes.com/2026/11/30/world/europe/spain-europe-far-right.html"
+        }
+      ],
+      "rank": 1
+    },
+    {
+      "headline": "North Korea's Kim Jong Un to make state visit to China",
+      "summary": "North Korean leader Kim Jong Un will make a state visit to China to meet with Xi Jinping, with speculation about implications for Trump and international diplomacy.",
+      "source_count": 5,
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Will Kim Jong Un's visit to China set up Trump meeting?",
+          "url": "https://www.bbc.co.uk/news/videos/cqy0eywzln33o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Reuters",
+          "title": "North Korea's Kim to make state visit to China as ties deepen, Trump speculation grows",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOWUwtTmhSZXFLMFo2U2hURlFQX0lJcUUxUDFHRGJOeHdZelNkeDcyX0Z5VnVwOGpQdzczT0ZZXy1IcF9GcWpDTlYwLTdaVkRpUmJiSFF4MEtvMURFZ1N1Z0wxVmpFSjlWQzZBRUxHbE54ODBIZm5YY19QTk9xR2E2TEZhaHYxYWNVbUxxdko1VlhpdzdzaUl6NVBGWk5acE5K?oc=5"
+        },
+        {
+          "name": "AP",
+          "title": "China’s Xi Jinping to host North Korea’s Kim Jong Un in state visit",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVlU0akRKLTNoSzJjTS11RG5EQnhDN3BmTjY5ZE9mRVB3WWg4S0Z4dEdOb1RKRFBERUFGVXVhOU5xNFNmc0F2UE5PZFZnVS1kaWFQUUtXM0M1Vk9odVhmRnpPcVMtaVkwSGVPeldaYnp3VHY1aGk0NzlMb1lnVzVyMkxudnZKR3pubEZLYl9ZTHlzNXJkeFFKOFJsM2NJV281RHc?oc=5"
+        },
+        {
+          "name": "NPR",
+          "title": "China's Xi Jinping to host North Korea's Kim Jong Un in state visit",
+          "url": "https://www.npr.org/2026/11/30/g-s1-156162/china-north-korea-state-visit"
+        },
+        {
+          "name": "DW",
+          "title": "Kim Jong Un to make first state visit to China's Xi Jinping in bid to strengthen ties",
+          "url": "https://www.dw.com/en/kim-jong-un-to-make-first-state-visit-to-china-s-xi-jinping-in-bid-to-strengthen-ties/a-80095243?maca=en-rss-en-all-1573-rdf"
+        }
+      ],
+      "rank": 2
+    },
+    {
+      "headline": "Philippines ex-President Duterte pleads not guilty to ICC crimes against humanity",
+      "summary": "Former Philippine President Rodrigo Duterte pleaded not guilty to crimes against humanity charges at the International Criminal Court related to his drug war killings.",
+      "source_count": 5,
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "What you need to know about Rodrigo Duterte’s historic ICC trial",
+          "url": "https://www.bbc.co.uk/news/videos/ckz74pv3q38no?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "AP",
+          "title": "Ex-Philippines President Duterte pleads not guilty to crimes against humanity at ICC",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPT3lfR1V1UERoZVc5dWJrSmpwZmdwSjlDcXlYR2pTYnBLdG1HN1NVX0NraDVuczdZTW9XLTF5MFB6VFZYaE5ZVGxjRlR5eWF4c2NmU0J6Yl96Q1ZvZl9TUW40M0l4YnhqUWs3cTl2Ry15Qi1OQW1ZSWQ0YWN5Z2Z4ZjlSM05NZ05jT2lET1JTWlJSWFRCbWgzVnIyZ2xESkRTTXRBV0JKeVhMYzdfQ2xz?oc=5"
+        },
+        {
+          "name": "NPR",
+          "title": "Can Duterte's 'drug war' trial restore faith in international justice?",
+          "url": "https://www.npr.org/2026/11/30/nx-s1-6051040/duterte-drug-war-trial-international-justice"
+        },
+        {
+          "name": "DW",
+          "title": "Former Philippine President Duterte pleads not guilty at his ICC trial over killings during his war on drugs",
+          "url": "https://www.dw.com/en/former-philippine-president-duterte-pleads-not-guilty-at-his-icc-trial-over-killings-during-his-war-on-drugs/a-80094935?maca=en-rss-en-all-1573-rdf"
+        },
+        {
+          "name": "The New York Times",
+          "title": "Rodrigo Duterte, Former President of Philippines, Pleaded Not Guilty at His I.C.C. Trial. Here’s What to Know.",
+          "url": "https://www.nytimes.com/2026/11/29/world/asia/rodrigo-duterte-drug-war-icc-trial.html"
+        }
+      ],
+      "rank": 3
+    },
+    {
+      "headline": "Nvidia CEO Jensen Huang heads to Capitol Hill amid security concerns",
+      "summary": "Nvidia CEO Jensen Huang appeared before Congress regarding AI chip exports and national security, with questions raised about his family's Trump connections.",
+      "source_count": 5,
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
+          "url": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Reuters",
+          "title": "Morning Bid: Mr Huang goes to Washington",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOdjRHNmVIUUlGVmJ2Rm1heTI2Mk5aNEwxQVFFZUgzREpjNVpmRW52WlRTTDVBMXFnWmViaHZvcm9VN1ZtN21FSlhBZUVTTUxSLWRRN1pHR01HUzVBalRSa2h1bDBxX296dUlYN0JtUWVKNXpCZjJJWmwtMHlObjdDZkxIQQ?oc=5"
+        },
+        {
+          "name": "AP",
+          "title": "White House downplays security risk of Jensen Huang's affair as the Nvidia CEO heads to Capitol Hill",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZk92RnVGZkdJRE1sbTZnQUlKRFdXSE1jc19RZGt6VGZZaWEwZ1UzUTdyb3dhOEZUakVNTG5VekluYVowOC16QTd6RzJoV2xkWDRIb3ZydjlZMkgzTFhjWjRxRE1ESllieDJhZU80aUZLZFFnSjdFa0prT0dzOXk5dVVGTVZoQW91eTFka1RDT283RVdPc3g4eUlNelZXdEpyZE8w?oc=5"
+        },
+        {
+          "name": "NBC News",
+          "title": "Rep. Ro Khanna says he’ll press Nvidia CEO on how China acquired AI chips during hearings",
+          "url": "https://www.nbcnews.com/politics/congress/ro-khanna-nvidia-ceo-china-acquired-ai-chips-hearings-jensen-huang-rcna611759"
+        },
+        {
+          "name": "The New York Times",
+          "title": "Trump Family’s Ties to Nvidia Draw Questions and Criticism",
+          "url": "https://www.nytimes.com/2026/11/30/us/politics/trump-family-nvidia-investments-ai-crypto.html"
+        }
+      ],
+      "rank": 4
+    },
+    {
+      "headline": "More than 100 aftershocks recorded after California earthquakes",
+      "summary": "California experienced magnitude 5 earthquakes with more than 100 aftershocks continuing to rattle the region, with authorities warning residents to expect ongoing seismic activity.",
+      "source_count": 4,
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "More than 100 aftershocks so far recorded after Los Angeles earthquake",
+          "url": "https://www.bbc.co.uk/news/articles/cwp835zjx5d8o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "AP",
+          "title": "Aftershocks expected to continue following California's magnitude 5 earthquakes, authorities say",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNakhpa2dybTQydkRFZE5oenpmSEQtQnRMbzB1SFpaREZkMFZoaEVsMDk3M1ZuSVBreEFLbGk3OU1oZEhsTXdqOWt5WV90MDZJc3NRN202REJWbXExOU5WdnVDdmV3dVJ3M19EQmh6dWN4MGpNcFF0S2Qzc0ExQWZqYS1TZ0NxSDJ0djh4ZkNoa3dTZG04em5kMnAzTkc5dw?oc=5"
+        },
+        {
+          "name": "NPR",
+          "title": "Aftershocks expected to continue following California's earthquakes, authorities say",
+          "url": "https://www.npr.org/2026/11/30/g-s1-156156/aftershocks-california-earthquakes"
+        },
+        {
+          "name": "NBC News",
+          "title": "More than 100 aftershocks rattle California after earthquake",
+          "url": "https://www.nbcnews.com/nightly-news/video/more-than-100-aftershocks-rattle-california-after-earthquake-274324037721"
+        }
+      ],
+      "rank": 5
+    },
+    {
+      "headline": "Israel unity government talks between Netanyahu and Eisenkot end without agreement",
+      "summary": "Negotiations between Israeli Prime Minister Netanyahu and former military chief Eisenkot to form a unity government failed to reach agreement.",
+      "source_count": 3,
+      "sources": [
+        {
+          "name": "Reuters",
+          "title": "Is Israel's Eisenkot close to forming a government?",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNb0Q4V3ZES0lXLWxnaHJIdlNhbHBjcXo2VnRBSVhtVnlIc1ZUbXJ5QjhiaVBmYTcwekxabVhqTGtRYWRPeVpBaTMzQncwSU5nNHhnSC1pSXltamZnYmZNdHU4RklpNlF1alpMeXNXdllfZVc2ZTM0Y1RuM2tfdWVxeUlBblltRmpPNlNXSzEzMnh4djhVU1NvWEZ0OGxOWlU?oc=5"
+        },
+        {
+          "name": "AP",
+          "title": "Israel unity government prospect fizzles as Netanyahu-Eisenkot talks end without agreement",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPeU40SW9paDl3QkZ4dldVNHJFVW1SRFo3N195cUJzQlFuYXRqWGU0eW1LSFNENmgydmZWZ3g2QWhpbnNtcU81ZE9JeG5uWEl3aEktNGFScE1kX0NKMlhnWFBucmJjT0RGS1JzUTRwVzQxMVNwcUVxR05saG9rSjlLQWo4d3FlZHFUNlVJTU41QlpLc0RYQ2EzMHo4bw?oc=5"
+        },
+        {
+          "name": "DW",
+          "title": "Israel: Eisenkot, Netanyahu hold 'unity government' talks",
+          "url": "https://www.dw.com/en/israel-eisenkot-netanyahu-hold-unity-government-talks/a-80090741?maca=en-rss-en-all-1573-rdf"
+        }
+      ],
+      "rank": 6
+    },
+    {
+      "headline": "DWP cyber attack forces deployment of extra staff to handle disruptions",
+      "summary": "The UK Department of Work and Pensions deployed 600 extra staff to manage ongoing disruptions following a cyber attack that knocked services offline.",
+      "source_count": 2,
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "DWP deploys 600 extra staff with services still offline after cyber attack",
+          "url": "https://www.bbc.co.uk/news/articles/cxvg275y9de8o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Reuters",
+          "title": "UK pensions department deploys extra staff to cope with cyberattack fallout",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOLWZ4Mjk5bVJ3aXRoSm41UUVWaUJveVBDU0hQTks3Znl2LU9ZclFsRm1INkFuSVhxVEhTek1UaUJ1MzNZaGpJWDFfUWExbE5menpDZFNsVkM1RWxSUlEzZ19FTzVXS2xwazZmYzhBUkdoODBkYzl5eDdxa3NGcV8tdVhfRTNlRzFRWFpaYkl6VzBMUnJSU0kzeHR0cFRUeThacjZTNkI0UjdXWDVhWWZJMEQ5aFZMbWxy?oc=5"
+        }
+      ],
+      "rank": 7
+    },
+    {
+      "headline": "Pakistan to deploy troops to Saudi Arabia for defense against Houthi attacks",
+      "summary": "Pakistan announced it will send troops to Saudi Arabia to strengthen defenses following Houthi military attacks.",
+      "source_count": 2,
+      "sources": [
+        {
+          "name": "AP",
+          "title": "Pakistan will send troops to Saudi Arabia to strengthen defenses after Houthi attacks",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMFBIS1BJX2RQNUdTMTF3c3pzcGhzMHl1VWZ1Z0NXNVdKa2ZnMHlWVXd0bUpoU1VWSFE2UUZoRl84MHRLXzY2ckh5WURmVXhFM1FfV2VlcENXS3ZqZlFhd3FkbFNtOHpSZGNOT05PNW80UzRwUlIzbzdKSWdVa1FUc1BHTmhLb2hiRFJFWDhya05wMVhFLVQxM2tFR0xBUQ?oc=5"
+        },
+        {
+          "name": "DW",
+          "title": "Pakistan confirms Saudi Arabia troop deployment under defense pact",
+          "url": "https://www.dw.com/en/pakistan-confirms-saudi-arabia-troop-deployment-under-defense-pact/a-80091629?maca=en-rss-en-all-1573-rdf"
+        }
+      ],
+      "rank": 8
+    },
+    {
+      "headline": "Arsenal and Manchester City draw amid controversial refereeing decisions",
+      "summary": "Arsenal and Manchester City played to a controversial draw with disputed handball, fouls, and other contentious refereeing calls affecting the match outcome.",
+      "source_count": 1,
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Blatant handball? Foul? Hair pull? - Man City fury in Arsenal draw",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c9m2j7nxg8kmo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "rank": 9
+    },
+    {
+      "headline": "UK households advised to fix energy prices ahead of January increase",
+      "summary": "UK Chancellor advised households to consider fixing their energy bills as prices are set to rise significantly in January.",
+      "source_count": 1,
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Chancellor to advise households to consider fixing energy prices ahead of January increase",
+          "url": "https://www.bbc.co.uk/news/articles/cm4gnp924ed8o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "rank": 10
+    }
+  ]
+}
