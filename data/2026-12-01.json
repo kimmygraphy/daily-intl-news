@@ -1,0 +1,305 @@
+{
+  "date": "2026-12-01",
+  "crawled_at": "2026-12-01T22:05:23+09:00",
+  "feeds": [
+    "BBC",
+    "Reuters",
+    "AP",
+    "NPR",
+    "NBC News",
+    "DW",
+    "The New York Times"
+  ],
+  "items": [
+    {
+      "headline": "Israeli settlers attack churches in West Bank amid escalating violence",
+      "summary": "Israeli extremists set fire to Catholic churches and an Orthodox monastery in the West Bank, drawing international condemnation.",
+      "source_count": 6,
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Israeli extremists set fire to churches in West Bank, drawing outrage",
+          "url": "https://www.bbc.co.uk/news/articles/cmn907005893o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Reuters",
+          "title": "Israeli settlers attack Catholic churches, Orthodox monastery in West Bank",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNM1E0d0dJNW56aVhfWFRKRkpLU0RmUTA2dFR4cm41TnRZZVJkcnk3TkF5cmNXcVlaNlRBRHVVUVY3c2dEWU9jNVJpNzM1RGgzel9hci1pUEZRMnBVbWVndHFzWEpaby1hRVY0ZklsRklGbGtWaENfS1J1dHY5eXY0X1hlWjgtbzhsei1iaTdDZE5qSEN5dC1xY2FMak0xNEphN3BzUmZTalAyakpYVGg0ZlhRVGxQVFE?oc=5"
+        },
+        {
+          "name": "AP",
+          "title": "2 Catholic churches attacked in the West Bank as Israeli settler violence surges",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQOHl6SXVzOGFSOWhPQmNfNHVLZlpTcE4wOHZVR1VyTmNVODFvaF91eDVncG5FZ3lWd0xNaGpaS1Y2aHlJSzh6aFhMZ1ZkSU5RNnVxUUZaSlJiVjJUVG1CcG4zcVNTN0xNNDUxaDFRT1ZuX25JOEhURDladlBqVWRrU1JjcW5vV2pvUmhwcEdSbEFoaFlVNFI4TEZ6ejVmU1JCNGc?oc=5"
+        },
+        {
+          "name": "NBC News",
+          "title": "Settlers attack churches in the West Bank as Israeli extremist violence surges",
+          "url": "https://www.nbcnews.com/world/israel/israel-settlers-attack-churches-west-bank-taybeh-monastery-aboud-rcna612145"
+        },
+        {
+          "name": "DW",
+          "title": "Israeli settlers who set fire to West Bank churches condemned as 'terrorists'",
+          "url": "https://www.dw.com/en/israeli-settlers-who-set-fire-to-west-bank-churches-condemned-as-terrorists/a-80103722?maca=en-rss-en-all-1573-rdf"
+        },
+        {
+          "name": "The New York Times",
+          "title": "Israeli Extremists Attack 2 Palestinian Churches in West Bank",
+          "url": "https://www.nytimes.com/2026/12/01/world/middleeast/west-bank-settlers-violence.html"
+        }
+      ],
+      "rank": 1
+    },
+    {
+      "headline": "Canada detects AI-assisted cyberattack, warns of potential service disruptions",
+      "summary": "Canadian government detects suspected AI-enabled cyber intrusion targeting public websites and government networks, potentially forcing some services offline.",
+      "source_count": 6,
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Canada warns some public websites may go offline after AI cyber threats",
+          "url": "https://www.bbc.co.uk/news/articles/cqpv9dyxm4e3o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Reuters",
+          "title": "Canada detects AI-enabled cyber intrusion, may take public websites offline",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNNG1WQTNUWVNFajFtRVV4XzY5R05IeDh3STJHSzVUV2ZDUWN1VUQyeC1xV0k3S0Y1MThsN2wxNVp4Y1JWa0xoa1l6dTJ2U2xidUpVV2RYS1ZYUHQweHNjQU9FU2tTTGZabDBtQUdFc1B1MnZBZUx2OW9YUmpCUUxHbUZ2dWQtcWE3R1MyWGNSNE1GSFRMU0dvMVJoR3lGVk5XVk80M2JpYkhmSlh4cTJqZg?oc=5"
+        },
+        {
+          "name": "AP",
+          "title": "Canadian government detects suspected AI-assisted cyberattack, warns some services may go offline",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOOS1GRWl2NkZZbDJoUzNodTNoSnFXLUtSTkJueUJqbE4xdmFPdkFZa0FVYjJOd3NQSlJoZ3pYQzVVTm16c2V1RWxTMFd3VTlLTHB6cTRYdFJDTi14U19melAwQkp2ZFlqaUFaQ3psRnRPMEwwMmtvMVY4d1gzV2hyNnI2T25reUph?oc=5"
+        },
+        {
+          "name": "NPR",
+          "title": "Canadian government detects suspected AI-assisted cyberattack",
+          "url": "https://www.npr.org/2026/12/01/g-s1-156298/canada-suspected-ai-assisted-cyberattack"
+        },
+        {
+          "name": "DW",
+          "title": "Canada: AI-linked cyberattacks target government networks",
+          "url": "https://www.dw.com/en/canada-ai-linked-cyberattacks-target-government-networks/a-80103032?maca=en-rss-en-all-1573-rdf"
+        },
+        {
+          "name": "The New York Times",
+          "title": "Canada Warns It Could Suspend Some Online Services After Possible A.I. Attack",
+          "url": "https://www.nytimes.com/2026/12/01/world/canada/canada-government-ai-cyberattack.html"
+        }
+      ],
+      "rank": 2
+    },
+    {
+      "headline": "Nvidia CEO Jensen Huang faces Congress questioning over China concerns",
+      "summary": "Nvidia's Jensen Huang prepares to appear before Congress amid investigations into alleged Chinese chip smuggling and national security concerns.",
+      "source_count": 6,
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Nvidia's Huang faces national security questions from Congress over alleged China spy",
+          "url": "https://www.bbc.co.uk/news/articles/cv5y1l4k1gwdo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Reuters",
+          "title": "Nvidia debuts supercomputer for space data centers amid lawmakers' scrutiny of CEO",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNaEUxTmVJV21VVlFHZUE0QjJvb2FJbEpLajROa2ZKWFdSRndqamNONEVnYUctTHJnMGRaWlNtMklQTVFRN0hDcWNvdWhDWU0zNTdKbEVtZ3h5cGpiSXl6MVY0WVI2NlBTWWlqbWtHS3NkRlFwY0JmcHVZX0FxalhQNFd3NXdOazNyLWdNZmZvUmVGdUNhX2VuV1lQbEhpeVRNT0UtdXFaZXRyWC1nTDF1ZVZFRDhPdV9rZ3ptZmtBbmFnQ2RQMlJTdXNxeGlFZw?oc=5"
+        },
+        {
+          "name": "AP",
+          "title": "Nvidia’s Jensen Huang to appear for questioning on Capitol Hill as probes begin",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTWNOTHFjNnBIWnBnVTJKU09fdXY0N1NfeWZMREU0SFZoRkUwQnNCRmFzbDdGazdqOV90dWl1UnZyMmxGakl1b3RjUUZsX0VLS0Y0bjZReUR4U2JMOVFGSDFVTHV3dzUydUd1TmJqTTlvX2FHbWRFdExyZHhUemJMWWxUQ1dyd3FUYmhmLVl2djQ5alNpRUtKNjc0ZU81Nm9GaDB5cmRheExBdw?oc=5"
+        },
+        {
+          "name": "NPR",
+          "title": "Nvidia CEO Jensen Huang's week on Capitol Hill kicks off with closed-door hearing",
+          "url": "https://www.npr.org/2026/12/01/nx-s1-6059384/congress-nvidia-jensen-huang-hearings"
+        },
+        {
+          "name": "NBC News",
+          "title": "House Intel Committee Removed From Jensen Huang Hearing",
+          "url": "https://www.today.com/video/house-intelligence-panel-excluded-from-jensen-huang-hearing-274416197987"
+        },
+        {
+          "name": "The New York Times",
+          "title": "Lawmakers to Grill Jensen Huang Over Affair and Diversion of Chips to China",
+          "url": "https://www.nytimes.com/2026/12/01/us/politics/congress-jensen-huang-hearings.html"
+        }
+      ],
+      "rank": 3
+    },
+    {
+      "headline": "North Korean leader Kim Jong Un visits China in first state visit",
+      "summary": "North Korean leader Kim Jong Un makes his first state visit to China in 15 years, meeting with President Xi Jinping.",
+      "source_count": 5,
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "China's Xi vows 'firm support' to Kim on first day of North Korean leader's state visit",
+          "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Reuters",
+          "title": "North Korean leader Kim makes first state visit to China after 15 years in power",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNaW9ZYWlzamM4anBRaUs4eU5KZ2NCbmJRemFMaWlsM3VZeEZoMC1aOEFlRDIySTBaTnlVU2RDSkxVUHJ5WWp2ZTc3Und0QWczaGJwVjZpaW1nck1tSGhGUGxQZmpHck5EZ3pNcUxHTHdRQXJrazE1ZTkyUHQyaWRCZU5RQlJUeEFVc2FsT0J4RFlydkpjMzhWVG9Ud3ptX0pxdkRKclNkOFNGb1lIN2FLa3RlcGxLSThwNm1KaDM0Yw?oc=5"
+        },
+        {
+          "name": "AP",
+          "title": "North Korean leader Kim Jong Un meets Xi as he begins his first state visit to China",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPeFk4aXR3bVFaNkVMdF9MZVlWUk9UZkRZcVJBSnI4MGEwVVo1T2xkMzNLVlUtaUVud2FqVkg1U2txNnVUbG5ESUJUWFlsNnFNYkZQY3VkQ3NFM2xiQnNLQmhMTmRHbjJpaUpjNUhzazZIejR0RktlSFI1Y2RpbGY5MmVENFVFTkRWdi1XdkxwRDVRd3o3a1JF?oc=5"
+        },
+        {
+          "name": "NBC News",
+          "title": "Kim Jong Un arrives for his first state visit to China, following close behind Trump",
+          "url": "https://www.nbcnews.com/world/asia/kim-jong-un-north-korea-state-visit-china-xi-jinping-trump-rcna611927"
+        },
+        {
+          "name": "DW",
+          "title": "North Korea's Kim Jong Un meets China's Xi in Beijing",
+          "url": "https://www.dw.com/en/north-korea-s-kim-jong-un-meets-china-s-xi-in-beijing/a-80103010?maca=en-rss-en-all-1573-rdf"
+        }
+      ],
+      "rank": 4
+    },
+    {
+      "headline": "UN investigation finds Israel committed war crimes in Lebanon",
+      "summary": "A UN investigation concludes that Israel may have committed war crimes including murder and forcible transfer of populations in Lebanon.",
+      "source_count": 4,
+      "sources": [
+        {
+          "name": "Reuters",
+          "title": "Israel committed war crimes of murder and forcible transfer in Lebanon, UN investigation says",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxORDVTWEpXWU04ZzBIb1B5YmNhZUY4YUxBaU52N1Y4VVB0Rm8xb1R3TG81SjRLM3JoNXVXX2JiSzAzWmpEcE5sSm1Wdko0cFdibTVpdEU5LTFjM1Rvbk5jZ3lfZTlYeF9zWG4tR1hfOFAtQ0FLd09JNHlvb29TTlVEREZVa1YyTE5rS2JSaGRTMHNmaDBONEExcVlMWEJQTGxheGlrXzVqT0FyWnZQbExjX3A1UldrdWROX3Vvb1FHcXcxUDMxTm9UMDFvaw?oc=5"
+        },
+        {
+          "name": "AP",
+          "title": "UN says it believes Israel may have committed crimes against humanity in Lebanon",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcm1mZUEySS1UY1hfRUVBSWg2Q0dFdHprZWFqMERxVlZWMVV4N3YzUC1FSGpFZEg4YjBRUGJqR3U2S0MxVmVmM0hvMFRNTW1fOXQtcUdhTHhWMHJhNG1yLVZMVW9KVHRpTXdrLTJtalgyWFU1V0N6Q3FYSmVub3cwSWY1eVR4X1BPTDd5VE9BWnYxOTVtaDZFeDkxdmFpZw?oc=5"
+        },
+        {
+          "name": "NPR",
+          "title": "U.N. says it believes Israel may have committed crimes against humanity in Lebanon",
+          "url": "https://www.npr.org/2026/12/01/g-s1-156302/un-report-israel-lebanon"
+        },
+        {
+          "name": "DW",
+          "title": "Israel might have committed war crimes in Lebanon — UN",
+          "url": "https://www.dw.com/en/israel-might-have-committed-war-crimes-in-lebanon-un/a-80104722?maca=en-rss-en-all-1573-rdf"
+        }
+      ],
+      "rank": 5
+    },
+    {
+      "headline": "Powerful storm threatens California with life-threatening flooding",
+      "summary": "A powerful storm is expected to bring heavy rain and life-threatening flooding to Los Angeles and surrounding areas.",
+      "source_count": 4,
+      "sources": [
+        {
+          "name": "AP",
+          "title": "A powerful storm is likely to bring life-threatening flooding across Los Angeles",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPb2ZJSWJndFFsbmJfYWFMV2Zka19hYzg0WXlKc2p4eEJBMTZXYmZwaWkzVVJQMXlBUFEtSkFYUDdWVHkzcVg5Wm52cVN0R2plaEZad3dWaWl0S0d2TWphcjEzY1NBZDFFVlphZl8tNUU1MUhBOTBBS1RYdEVWd3dHZ0dKTzNJelZfdDc2M19idlhOc0pzdE9sT0VkM3loX3dmTGdEdw?oc=5"
+        },
+        {
+          "name": "NBC News",
+          "title": "Powerful Storms Prompt Evacuation Warnings in California",
+          "url": "https://www.today.com/video/officials-warn-california-residents-to-evacuate-ahead-of-storm-274415173826"
+        },
+        {
+          "name": "DW",
+          "title": "California braced for 'life-threatening' flooding as storm approaches",
+          "url": "https://www.dw.com/en/california-braced-for-life-threatening-flooding-as-storm-approaches/a-80102667?maca=en-rss-en-all-1573-rdf"
+        },
+        {
+          "name": "The New York Times",
+          "title": "Los Angeles Rain Isn’t Rare, but This Storm’s Intensity Might Be",
+          "url": "https://www.nytimes.com/2026/11/30/weather/la-rain-el-nino-california.html"
+        }
+      ],
+      "rank": 6
+    },
+    {
+      "headline": "Anthropic discovers potential encryption vulnerability in internet security",
+      "summary": "Anthropic announces it has found a theoretical way to crack encryption technology that protects internet communications.",
+      "source_count": 3,
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Anthropic says it has found potential flaws in encryption technology",
+          "url": "https://www.bbc.co.uk/news/articles/c6y80vl349zko?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "AP",
+          "title": "Anthropic says it found a theoretical way to crack encryption that protects the internet",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPQ1N3ck82cVZJTDlLbndKdDdpZDdnX2V0QUxZaURSa0ZtejZiNlR5UF9Jck01cWlxMWJyX285TTFOYU5LWk95TTB1MGh6LWkzUG9UeUZPX2hGRWpQUnFQazJGS0NMc0R3Nm5vNmhwcTJXVldzWU12R1A5dzVLU1dza3dpNzVpT0p1NzJOWGs2bE40Y1hqTEI3ZHNHSElBQTY1VkUw?oc=5"
+        },
+        {
+          "name": "DW",
+          "title": "Anthropic's models uncover potential cybersecurity weakness",
+          "url": "https://www.dw.com/en/anthropic-s-models-uncover-potential-cybersecurity-weakness/a-80102685?maca=en-rss-en-all-1573-rdf"
+        }
+      ],
+      "rank": 7
+    },
+    {
+      "headline": "Senate Democrats choose between Schumer and Van Hollen for majority leader",
+      "summary": "Senate Democrats prepare to elect either Chuck Schumer or Chris Van Hollen as their new majority leader.",
+      "source_count": 3,
+      "sources": [
+        {
+          "name": "NPR",
+          "title": "Senate Dems to pick majority leader. And, SCOTUS to weigh gun law case",
+          "url": "https://www.npr.org/2026/12/01/g-s1-156305/up-first-newsletter-senate-democrats-schumer-van-hollen-jensen-huang-faa-gun-control"
+        },
+        {
+          "name": "NBC News",
+          "title": "Schumer or Van Hollen? Democrats get ready to pick a Senate majority leader",
+          "url": "https://www.nbcnews.com/politics/congress/schumer-van-hollen-democrats-get-ready-pick-senate-majority-leader-rcna610891"
+        },
+        {
+          "name": "The New York Times",
+          "title": "Schumer Faces Van Hollen in Fight for Senate Majority Leader",
+          "url": "https://www.nytimes.com/2026/12/01/us/politics/schumer-van-hollen-senate-majority-leader-contest.html"
+        }
+      ],
+      "rank": 8
+    },
+    {
+      "headline": "Judge halts Fort Hood shooter Nidal Hasan's execution",
+      "summary": "A federal judge pauses the execution of Nidal Hasan, who killed 13 people at Fort Hood in 2009.",
+      "source_count": 3,
+      "sources": [
+        {
+          "name": "AP",
+          "title": "Judge pauses Nidal Hasan’s execution this week for killing 13 at Fort Hood in Texas in 2009",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVVZtcHdSTkEtazkwZDVqTWJYaTJ0UXlXSjhveUQ0R3U1SFpOb1lBaERhWmRZUTlESVlqTVNSZmxwdTBmUG9XdkNpV0hydVN0MXJLZ1dudFFCSHRGRUt6ZjBWNXdNS2Y4WG9CZGwzV3ZuTEdlX3NtNk12THFWT25kbVdJSGR3TkhiUlpmTlpyNWE5MjFvSWdoVHNrZHdIeWk5T3BNR3Zzdw?oc=5"
+        },
+        {
+          "name": "NBC News",
+          "title": "Judge halts execution of Fort Hood shooter days before firing squad",
+          "url": "https://www.nbcnews.com/nightly-news/video/judge-halts-execution-of-fort-hood-shooter-days-before-firing-squad-274392133996"
+        },
+        {
+          "name": "DW",
+          "title": "US judge pauses execution of Fort Hood shooter",
+          "url": "https://www.dw.com/en/us-judge-pauses-execution-of-fort-hood-shooter/a-80102571?maca=en-rss-en-all-1573-rdf"
+        }
+      ],
+      "rank": 9
+    },
+    {
+      "headline": "Ford ends automobile production in Germany after nearly a century",
+      "summary": "Ford announces it will cease car production at its Cologne factory in mid-2028, ending nearly 100 years of manufacturing in Germany.",
+      "source_count": 2,
+      "sources": [
+        {
+          "name": "Reuters",
+          "title": "Ford stops car production in Germany after nearly a century",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPU0pPX2FmdmNpdFdDNGgtMmEwaEw3YzhkUEhTLWVfNVV3anhCcV9tb3MzWS1xQXR3aVI5NzFOa0JndjJDbTBIblhiR09QeE9TWjVPTXNaanJGaG5hM1djQXFSQ3V4ODJwTnl4RjduUm1kM0EwZExmRDJ0TnlycGIyMGs5elZ1LVkwR3ctZl9EdTZ5VlM2MTRFOXAxalJnVXp5ZkNTN1ZtODQyRFZsNmJVZVE1WQ?oc=5"
+        },
+        {
+          "name": "DW",
+          "title": "Germany: Ford to end Cologne vehicle production",
+          "url": "https://www.dw.com/en/germany-ford-to-end-cologne-vehicle-production/a-80104444?maca=en-rss-en-all-1573-rdf"
+        }
+      ],
+      "rank": 10
+    }
+  ]
+}
