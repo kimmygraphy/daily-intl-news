@@ -1,0 +1,280 @@
+{
+  "date": "2026-12-02",
+  "crawled_at": "2026-12-02T22:05:23+09:00",
+  "feeds": [
+    "BBC",
+    "Reuters",
+    "AP",
+    "NPR",
+    "NBC News",
+    "DW",
+    "The New York Times"
+  ],
+  "items": [
+    {
+      "headline": "Warren Buffett, billionaire investor and Berkshire Hathaway leader, dies at 96",
+      "summary": "Warren Buffett, one of the world's most successful investors and philanthropists known as the 'Oracle of Omaha,' has died at age 96.",
+      "source_count": 7,
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Where will Warren Buffett's billions go?",
+          "url": "https://www.bbc.co.uk/news/articles/c6vg2r1k37k4o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Reuters",
+          "title": "Morning Bid: In memory of the Oracle",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ka3NHVUs2LXFubC1LWl90bTk1NFc3clp3YVJPNGxMX0EzQmRtdU0yUXU2VFpLUWxlY09UazZkaVR2WVVYdFQyLTVkSnhZdGRodkxaWFBFMUc5NFc3aG1QV2VWUUhscVJyMUlwQ2hvbnFQQWVSYkRPWEcxOHByVUk?oc=5"
+        },
+        {
+          "name": "AP",
+          "title": "Warren Buffett, Berkshire Hathaway’s 'Oracle of Omaha' and billionaire philanthropist, dies at 96",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQlhFV1ltakM5OWtsNW5SVVV1LXlaMXhmN25wczl2SlFtVU5oeDVtaFA1azlYYi11emk4SnB1MkhJTlBUem5ubkJveXYxVDlKd0lqZGwyNFVIQVgtbXhKOHpqTGFoQ3AtbGFobV9GMzlqeHZIZFhfT0ZPUlcyZDJ5TG9LVmxMMk4zR1ZmNWxDOHdrMTI4VDFZVnpQd09BRUFfMUFEYzNlWl81LWtYVHByUDFWLVhUZldU?oc=5"
+        },
+        {
+          "name": "NPR",
+          "title": "Takeaways from Nvidia CEO's closed-door questioning. And, remembering Warren Buffett",
+          "url": "https://www.npr.org/2026/12/02/g-s1-156566/up-first-newsletter-jensen-huang-california-storms-warren-buffett-senate-majority-leader"
+        },
+        {
+          "name": "NBC News",
+          "title": "Warren Buffett, Legendary Billionaire Investor, Dies at 96",
+          "url": "https://www.today.com/video/warren-buffett-legendary-billionaire-investor-dies-at-96-274488901589"
+        },
+        {
+          "name": "DW",
+          "title": "Warren Buffett: Oracle of Omaha dies",
+          "url": "https://www.dw.com/en/warren-buffett-oracle-of-omaha-dies/a-80112770?maca=en-rss-en-all-1573-rdf"
+        },
+        {
+          "name": "The New York Times",
+          "title": "Warren Buffett, Billionaire Investor of Berkshire Hathaway, Dies at 96",
+          "url": "https://www.nytimes.com/2026/12/01/business/warren-buffett-dead.html"
+        }
+      ],
+      "rank": 1
+    },
+    {
+      "headline": "North Korea's Kim Jong Un visits China, pledges closer economic cooperation",
+      "summary": "North Korean leader Kim Jong Un made a state visit to China where he met with Xi Jinping and both countries agreed to deepen strategic ties.",
+      "source_count": 5,
+      "sources": [
+        {
+          "name": "Reuters",
+          "title": "Beijing's warm welcome for Kim Jong Un belies tensions over Russia and Trump",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNLWlFa21NRGFLTC1DSXFmZ29KTERTMHJPd084NTkyMTJLYldFbzB6NHQ0Uy1ZQkY2cjFkSmtVT2ZBR093cVNQem8teGhQZkxPX2Y1VWxvZ1M5WFNqc1k1Xy1aREl6RzFtV0p1REU2bWN3Ty1sSUkwTkJueFdGLURsN3kzWXlEVlplRlFTMmZzYVlidy1XanFxTGFWcU1hU0hKU3lVamFwRHF5eHp4ODFoRjNOYlNMMGc4azZIbEJZcTZtSzFabmRMQmhR?oc=5"
+        },
+        {
+          "name": "AP",
+          "title": "Xi gives North Korea’s Kim a lavish welcome in Beijing, pledges closer economic ties",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPeFk4aXR3bVFaNkVMdF9MZVlWUk9UZkRZcVJBSnI4MGEwVVo1T2xkMzNLVlUtaUVud2FqVkg1U2txNnVUbG5ESUJUWFlsNnFNYkZQY3VkQ3NFM2xiQnNLQmhMTmRHbjJpaUpjNUhzazZIejR0RktlSFI1Y2RpbGY5MmVENFVFTkRWdi1XdkxwRDVRd3o3a1JF?oc=5"
+        },
+        {
+          "name": "NPR",
+          "title": "China and North Korea draw closer as Xi and Kim agree to deepen cooperation",
+          "url": "https://www.npr.org/2026/12/02/nx-s1-6061713/china-north-korea"
+        },
+        {
+          "name": "NBC News",
+          "title": "Kim Jong Un enjoys tea and a tour in China as neighbors vow to deepen cooperation",
+          "url": "https://www.nbcnews.com/world/asia/kim-jong-un-china-xi-tea-tianjin-cooperation-north-korea-nuclear-trump-rcna612323"
+        },
+        {
+          "name": "DW",
+          "title": "North Korea's Kim Jong Un seeks stronger strategic ties with China",
+          "url": "https://www.dw.com/en/north-korea-s-kim-jong-un-seeks-stronger-strategic-ties-with-china/a-80113986?maca=en-rss-en-all-1573-rdf"
+        }
+      ],
+      "rank": 2
+    },
+    {
+      "headline": "Supreme Court hears cases challenging bans on AR-15-style assault rifles",
+      "summary": "The U.S. Supreme Court is hearing oral arguments on the constitutionality of state and local bans on AR-15-style semiautomatic rifles.",
+      "source_count": 4,
+      "sources": [
+        {
+          "name": "Reuters",
+          "title": "US Supreme Court to hear challenge to bans on assault rifles",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZmVaejZwYVViZGlvN1hvNjZEMFNyLUh4Q3l4LU1ySE9taE9XT3FmeFRuMHhmVWd1NXF4cXNpTG5PcnhTeEhaQ2FmdlpSNG5tb0U3UG1wNE90cC1WOXcxT0VCaWpCR2dPOWZZWWdldFJPVk4tUUlzTTRTaUVZRlBqYndmcEdzZklvXzFvOGtyaTFGa1FOX2Zyc3gzODJNeXZ4eDNKYWZVZw?oc=5"
+        },
+        {
+          "name": "NPR",
+          "title": "Supreme Court  tackles its latest gun controversy in test of AR-15-style weapons bans",
+          "url": "https://www.npr.org/2026/12/02/nx-s1-6037796/supreme-court-ar-15-semi-automatic-weapon-ban"
+        },
+        {
+          "name": "NBC News",
+          "title": "Supreme Court hears major gun cases challenging bans on AR-15s",
+          "url": "https://www.nbcnews.com/politics/supreme-court/supreme-court-hears-major-gun-cases-challenging-bans-ar-15s-rcna610289"
+        },
+        {
+          "name": "The New York Times",
+          "title": "Supreme Court to Consider Constitutionality of Bans on AR-15-Style Rifles",
+          "url": "https://www.nytimes.com/2026/12/02/us/politics/supreme-court-semiautomatic-rifles.html"
+        }
+      ],
+      "rank": 3
+    },
+    {
+      "headline": "Michael Caine, Oscar-winning actor with 8-decade career, dies at 93",
+      "summary": "British actor Michael Caine, renowned for his extensive film career and multiple Oscar wins, has died at age 93.",
+      "source_count": 3,
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Sir Michael Caine 'blew the doors off life', Royal Family says in tribute message",
+          "url": "https://www.bbc.co.uk/news/articles/cr89487pl9xyo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "AP",
+          "title": "Michael Caine, the Oscar-winning actor whose career spanned nearly 8 decades, dies at 93",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZFQtaUNPbFVTRXhqRUpqYjJ2a05TdDVjbjJ2Nm9yc0VwVkNhRnoxNHlUMllyMGxnTzV2ckwyWk5SWGZKMTd3eXRwS0xVS3BaQkhYMzRSdUlQX3RtRmtKNklkTWdLWU5pLW5FamZSLXRNVDFhY3pNOFlMemptR0p5bmpXWk8?oc=5"
+        },
+        {
+          "name": "DW",
+          "title": "Oscar winner Michael Caine dies aged 93",
+          "url": "https://www.dw.com/en/oscar-winner-michael-caine-dies-aged-93/a-80110632?maca=en-rss-en-all-1573-rdf"
+        }
+      ],
+      "rank": 4
+    },
+    {
+      "headline": "Massive storm causes flooding and mudslides in Southern California",
+      "summary": "A major storm system brought heavy rainfall, widespread flooding, and mudslides to Southern California, forcing emergency rescues.",
+      "source_count": 3,
+      "sources": [
+        {
+          "name": "AP",
+          "title": "Massive Southern California storm unleashes mudslides and widespread flooding",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZzdIQUpXdmxJTGRnYUNGRklHX0I4UHBROE5RRVlUa2RZQUMyZ0s0dklPNkZBYkRXdmRKOEJ1elNDRWhuZHJ6elBrVzdlMko2bktvR3NQWUpSdFVOZVlkMUhQa1ZNenFsN1NvMlRlSFpKcmNGdzhLUWV2Y1RuWjJEYXZrVjl4QjkwcEFrRUdnVDc0dDlnOEd3b01GeFB4eUxSMlFJMnlwVVNuTzQ?oc=5"
+        },
+        {
+          "name": "NBC News",
+          "title": "California Storm Prompts Emergency Rescues as Floods Escalate",
+          "url": "https://www.today.com/video/relentless-rain-pummels-southern-california-more-on-the-way-274489925677"
+        },
+        {
+          "name": "The New York Times",
+          "title": "What to Know About the Storm That Pummeled Southern California",
+          "url": "https://www.nytimes.com/2026/12/02/us/la-rain-floods-california-storm.html"
+        }
+      ],
+      "rank": 5
+    },
+    {
+      "headline": "California officials vote to strip John Wayne's name from airport",
+      "summary": "Orange County officials voted to remove John Wayne's name from the county airport due to his past racist remarks.",
+      "source_count": 3,
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "California officials vote to strip John Wayne's name from airport",
+          "url": "https://www.bbc.co.uk/news/articles/cqe85ngn8g7mo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Reuters",
+          "title": "John Wayne's name stripped from California airport over racist remarks",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxObVZXTGVydUxlVnBoVkNJWTh6eTkxTEJoMWZoSkFYdEoyYWtDUHZrUDNGUGVaNFM4cHNfc1R0YUY5NFhNYUhmMWc1VENaNU9SY2x0QnIwejNaYnZHTjFRVUs3TGJVRGpTajEyX2lRMUt6a1VxTXVQX3l2aUNBY0U2em0wLWo0bzlkNUlEd3V0OXJaNjJxaV90c284NzFxX2JVcjFfclJPVllPb25GTDVZ?oc=5"
+        },
+        {
+          "name": "AP",
+          "title": "Officials vote to strip John Wayne’s name from California airport over actor’s racist comments",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNX3NNNkVBcUluU2Joa1h4X3FmYUc5VWZrcGRfZUc3SFJhcW5tMXMwUHBCQkRuWU0xNUVqemc5aWgyVFlzLVVXaGl0QkdjalhFRE1yN2FkOTV4SThweDVoYUt0aUd3b2pNczA4NThuWTVqOHFwd3ZoemJneEQzUFBzNDVYX2RlbG1Kc2V2SlBVaTlZdXNrb3VBU2ZCSHNvZkd2YXlxQlM2WQ?oc=5"
+        }
+      ],
+      "rank": 6
+    },
+    {
+      "headline": "Nvidia CEO Jensen Huang questioned by lawmakers over alleged security concerns",
+      "summary": "U.S. lawmakers grilled Nvidia CEO Jensen Huang during closed-door questioning about potential security breaches and his alleged relationship with a Chinese woman.",
+      "source_count": 3,
+      "sources": [
+        {
+          "name": "NBC News",
+          "title": "Jensen Huang’s Devices ‘Left Alone’ With Alleged Spy: Lawmakers",
+          "url": "https://www.today.com/video/jensen-huang-s-devices-left-alone-with-alleged-spy-lawmakers-274488389761"
+        },
+        {
+          "name": "DW",
+          "title": "Nvidia CEO Jensen Huang grilled by US lawmakers over China links",
+          "url": "https://www.dw.com/en/nvidia-ceo-jensen-huang-grilled-by-us-lawmakers-over-china-links/a-80112862?maca=en-rss-en-all-1573-rdf"
+        },
+        {
+          "name": "The New York Times",
+          "title": "Nvidia’s Jensen Huang Tells Congress He Doesn’t Think He Revealed Secrets During Affair",
+          "url": "https://www.nytimes.com/2026/12/01/us/politics/congress-jensen-huang-hearings.html"
+        }
+      ],
+      "rank": 7
+    },
+    {
+      "headline": "MLB announces lockout in salary cap dispute, threatening 2027 season",
+      "summary": "Major League Baseball locked out its players amid a contract dispute over salary cap issues, putting the 2027 season at risk.",
+      "source_count": 3,
+      "sources": [
+        {
+          "name": "AP",
+          "title": "MLB locks out its players in salary cap fight that risks 2027 season",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9PMzNXdEJld3J0cXJPQ0hVUkw3dlB0cnZXRW9QeUpxQk03cWhDZHg1YVkzQ3haY19lUEY4aUVGa0JOdG9JN3V4VmFWNy13TnpVamw0bzJySUhVZVBrUWM1dmZoVjJfVTB5M0w5bHc2R1JPR3hzQ1VEUXV2Yw?oc=5"
+        },
+        {
+          "name": "NPR",
+          "title": "MLB locks out its players in salary cap fight that risks 2027 season",
+          "url": "https://www.npr.org/2026/12/02/g-s1-156560/mlb-lockout-salary-cap"
+        },
+        {
+          "name": "NBC News",
+          "title": "Fans Strike Out After MLB Officially Announces Lockout",
+          "url": "https://www.today.com/video/fans-strike-out-after-mlb-officially-announces-lockout-274489413757"
+        }
+      ],
+      "rank": 8
+    },
+    {
+      "headline": "House passes bill to streamline permitting for energy and infrastructure projects",
+      "summary": "The House of Representatives passed the BAAJA permitting bill to expedite review processes for energy and infrastructure development projects.",
+      "source_count": 3,
+      "sources": [
+        {
+          "name": "AP",
+          "title": "House passes bill to speed up permitting reviews for energy and infrastructure projects",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbUgwV19rSkRSYzIzQllqbTg2UWtTNjNIX2dJY3hmR0ZubmlDbGlST3Fmb19UUnVYSndjWW9QM0JqZEN0VUlQNF9OZVpLeEJxQXh4TnlXc0VaVHcxNUJCUjhzeEtlZ182Qk5sLW4wbnRGOVFOUEVSRTJCaU1FRHFOUkxHd1RweXBfZFUzaHRSVktXNlYxUVd6WDVXTE9XcTB3Sjh4WUNPazQ?oc=5"
+        },
+        {
+          "name": "NBC News",
+          "title": "House passes major bill to make it easier to build energy projects, sending it to Trump",
+          "url": "https://www.nbcnews.com/politics/congress/house-passes-major-energy-projects-infrastructure-permitting-reform-rcna612247"
+        },
+        {
+          "name": "The New York Times",
+          "title": "House Passes BAAJA Permitting Bill, Sending to Trump to Sign",
+          "url": "https://www.nytimes.com/2026/12/01/climate/house-pass-baaja-permitting-energy.html"
+        }
+      ],
+      "rank": 9
+    },
+    {
+      "headline": "India parliament votes to expand size and reserve third of seats for women",
+      "summary": "India's parliament passed a bill to increase its size and reserve approximately one-third of seats for women.",
+      "source_count": 3,
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "India wants a bigger parliament but who wins and who loses?",
+          "url": "https://www.bbc.co.uk/news/articles/c60qjpp72l3go?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "NBC News",
+          "title": "India passes bill to expand Parliament and reserve a third of seats for women",
+          "url": "https://www.nbcnews.com/world/india/india-passes-bill-expand-parliament-reserve-third-seats-women-rcna612321"
+        },
+        {
+          "name": "DW",
+          "title": "India news: Rajya Sabha debates parliament expansion after Lok Sabha nod",
+          "url": "https://www.dw.com/en/india-news-rajya-sabha-debates-parliament-expansion-after-lok-sabha-nod/live-80112968?maca=en-rss-en-all-1573-rdf"
+        }
+      ],
+      "rank": 10
+    }
+  ]
+}
