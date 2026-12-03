@@ -1,0 +1,300 @@
+{
+  "date": "2026-12-03",
+  "crawled_at": "2026-12-03T22:05:23+09:00",
+  "feeds": [
+    "BBC",
+    "Reuters",
+    "AP",
+    "NPR",
+    "NBC News",
+    "DW",
+    "The New York Times"
+  ],
+  "items": [
+    {
+      "headline": "Russia strikes Kyiv with deadly wave of attacks killing civilians",
+      "summary": "Russian military launched multiple strikes on Kyiv and Kharkiv, hitting a shopping mall and other civilian targets and killing at least 14 people in a continuing campaign of deadly attacks.",
+      "source_count": 6,
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
+          "url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Reuters",
+          "title": "Russian strike on Kyiv shopping mall kills four, after days of deadly attacks",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPUENxWHl2ZU0tV3Z4NHZHdnVQRXRKTmFXNkxhUkxidHhENDhlTFBaUkxxckJtN2R1V0JWRGNyS0x5dlpjdEg3a3l2eERNOWg4X3pGWDRhQXlqRVI3VlBTMF8tR0hnc21hcnI4VHJqS212QnhKSnBJcUdLRmZ6cWs4SFQydXVkNmp3VGw5bU1RM3B4ODlVRnRKZmpjOXZrUkNpdGVFaWpNWXhjU29mZmxHYzlhbG5qWnc4Z0pn?oc=5"
+        },
+        {
+          "name": "AP",
+          "title": "Russian attacks in Kyiv and Kharkiv kill 14 people, Ukrainian officials say",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQMHZHdDVrM05jN3JUZ0pncVJma3JpV0xDS2dMSU5xQzNFLVY0U2tvUWtXeXVVYk5zNExTelpMdzgyQ1p0YnhOUXVWT1dFR1NKR3lQVWRMREl4cEJFandlem9oSUFfd19US2lWaFg3R3ZkWW1BX1dyV3NUS3oxc2NmYnpybEJwWE9KYklCVldsREtVcDQxNG9oUw?oc=5"
+        },
+        {
+          "name": "NBC News",
+          "title": "Russia hammers Kyiv with a wave of deadly daylight strikes: ‘Every blast is a lottery’",
+          "url": "https://www.nbcnews.com/world/ukraine/russia-attacks-kyiv-daylight-strikes-ukraine-war-putin-zelenskyy-drone-rcna612572"
+        },
+        {
+          "name": "DW",
+          "title": "Ukraine: Germany summons Russian ambassador over Kyiv embassy damage",
+          "url": "https://www.dw.com/en/ukraine-germany-summons-russian-ambassador-over-kyiv-embassy-damage/live-80126045?maca=en-rss-en-all-1573-rdf"
+        },
+        {
+          "name": "The New York Times",
+          "title": "Russian Strikes, Including on Opera House, Kill Civilians in Kyiv",
+          "url": "https://www.nytimes.com/2026/12/02/world/europe/kyiv-russian-strikes-civilians.html"
+        }
+      ],
+      "rank": 1
+    },
+    {
+      "headline": "Nvidia CEO Jensen Huang faces scrutiny over China dealings and testimony",
+      "summary": "Jensen Huang testified before Congress about Nvidia's China dealings, with lawmakers noting contradictions between his testimony and that of Nvidia's lawyer Tim Teter regarding chip sale guardrails and agreements with Chinese tech companies.",
+      "source_count": 5,
+      "sources": [
+        {
+          "name": "Reuters",
+          "title": "Key takeaways from Nvidia's testimony in Congress",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQMldfYVgxbWtOT2ktYTdsaVpjY1RFeXQ3eUdnVXVxWkhRZkFhVkd0bjNmcV9sQUV3ckhDc015cGhpRl9Dbm1jdFZMeVE2ZGJCNEp2dDJTeUx3b0dRZ1EtS3pOQWdRRWhwbDNiLUdBRnZzNFh0bU9zN1VFZGRPZ1E2Y2I2LUxKRU5yZkpmdzBIc3JyZw?oc=5"
+        },
+        {
+          "name": "AP",
+          "title": "Nvidia’s top lawyer contradicts CEO Jensen Huang testimony in widening inquiry",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPbmthQWNvVjdqVzg5d3pXMm9sS2JOamk1VFBwNER4R256SHd1UGJqTnA3S1RLR0xaak42TGJEY25ITmtraUN4VWw5ZEdic0hoOGN4V0N0OXRiNEEwNkNKWnl2dDBiUnZtV3hGR24xQTJpN0lnLUhzQV9jQWV0M1hWeVBqS0dILWVXYjU2Q3hpUGZ0SElWbG5xSXZ5ZWo4cjJXMDhYZmpDZUM?oc=5"
+        },
+        {
+          "name": "NPR",
+          "title": "Nvidia's Huang to tell Senate he 'did not see clearly' China's geopolitical risks",
+          "url": "https://www.npr.org/2026/12/03/nx-s1-6058837/nvidia-jensen-huang-senate-hearing"
+        },
+        {
+          "name": "NBC News",
+          "title": "Lawmakers say Nvidia’s top lawyer ‘absolutely’ contradicted CEO Jensen Huang’s testimony",
+          "url": "https://www.nbcnews.com/video/lawmakers-say-nvidia-s-top-lawyer-absolutely-contradicted-ceo-jensen-huang-s-testimony-274563653584"
+        },
+        {
+          "name": "The New York Times",
+          "title": "Nvidia Scandal Prompts Focus on How Best to Counter China on A.I.",
+          "url": "https://www.nytimes.com/2026/12/03/us/politics/nvidia-china-ai-huang.html"
+        }
+      ],
+      "rank": 2
+    },
+    {
+      "headline": "El Niño phenomenon reaches record strength, expected to persist into 2027",
+      "summary": "The United Nations and World Meteorological Organization declared El Niño the strongest since records began, with forecasts that it will continue through March 2027, prolonging extreme weather risks globally.",
+      "source_count": 5,
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "'It's completely off the charts': El Niño phenomenon is strongest since records began, UN declares",
+          "url": "https://www.bbc.co.uk/news/articles/cklyexwdev96o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Reuters",
+          "title": "Supersized El Niño to persist into 2027, prolonging extreme weather risk, WMO says",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNbzVpOTlUTW5xRlVyRXB4d1JPakt1UGwwSUptSkdRSnRjQjJOc0M3dWZ1V2xUSkhxWE41N095cHQ1WWxEZklwQ2wtSFVGSFBsRmoxY2hZVWFLd2JvTjk4QjZLZ1VOcHhyNzBUTDBCTURhc0FZMXhoOWR3SG50eWlkN0xuOFJBSldPbVI2YjBod3R1Z0UyWTYwajFhQ3pENkRTakJJMjgtcmtiN0duS2RHNXdRVGNsdXZtMk1ZU3FjNTQtQmhGWVlNNjI3aktnZw?oc=5"
+        },
+        {
+          "name": "AP",
+          "title": "'Crazy' November record heat was so far above normal, it hit levels not expected until the 2030s",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQNGZMUXZWclVIdHdBT2VpZXNLQ2xxU1dpN1o3MndaMHd2c0h6bGF2c0IyTWo0VGdHSy1mMUpZdDlpcEhDR3N0ZlI4VmdwbEIycHRRdkJMdldmM3JOTEhzejAyekJGYkhRZ21mSTlMOFc4TkFCRjlEQ2dmb0tBQXIxSV9nV1NpUHFWeXltQzdkMnZBdlNNQ2Rfb1AwOE9lSXNRLXpkOURUZw?oc=5"
+        },
+        {
+          "name": "NPR",
+          "title": "'Crazy' November record heat hit levels not expected until the 2030s",
+          "url": "https://www.npr.org/2026/12/03/g-s1-156750/climate-november-record-heat"
+        },
+        {
+          "name": "DW",
+          "title": "Record-breaking El Nino to last through March 2027",
+          "url": "https://www.dw.com/en/record-breaking-el-nino-to-last-through-march-2027/a-80127028?maca=en-rss-en-all-1573-rdf"
+        }
+      ],
+      "rank": 3
+    },
+    {
+      "headline": "Tech companies urge advanced encryption adoption to counter AI security threats",
+      "summary": "Major technology companies including Amazon, Anthropic, and Google issued urgent calls for adoption of advanced encryption and post-quantum security measures as AI capabilities advance.",
+      "source_count": 4,
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Tech companies issue urgent call for advanced security over AI threat",
+          "url": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Reuters",
+          "title": "Crypto prices tumble as US tech companies warn on quantum security",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSDNBNUxMNnZKR3NKa09zU0N6VndmOG80d1VOYi12WHA3cHhTbGxsRHVzRzMtQk95all3YXBSTWpYVVJoVmRmdERUZE1tN0dKWGs0YkFFdk1wSF9EaGpqMEc5cElGMTJQU0doaFlvX2hCSExtQ3JlOVUxek5NdUJaT0dlRDdOdFZIc2o5UGdKODU0cmhQckFibXZBOVFEVHBUaVhFOEtoYVZMMzFxWUJIcmItV0RuYmduM2c?oc=5"
+        },
+        {
+          "name": "NBC News",
+          "title": "‘Do not ignore this’: Tech giants issue urgent call to upgrade security over AI threat",
+          "url": "https://www.nbcnews.com/tech/tech-news/tech-giants-statement-upgrade-encryption-ai-advances-anthropic-nsa-rcna612556"
+        },
+        {
+          "name": "The New York Times",
+          "title": "Amazon, Anthropic, Google and Others Urge Encryption Updates Over AI Concerns",
+          "url": "https://www.nytimes.com/2026/12/03/business/cybersecurity-encryption-ai-nsa.html"
+        }
+      ],
+      "rank": 4
+    },
+    {
+      "headline": "Supreme Court hears arguments on whether assault weapons bans violate Second Amendment",
+      "summary": "The Supreme Court heard oral arguments in a major gun rights case, with justices appearing divided on whether state and federal assault weapons bans are constitutional under the Second Amendment.",
+      "source_count": 4,
+      "sources": [
+        {
+          "name": "Reuters",
+          "title": "In US Supreme Court 'assault weapons' case, Justice Scalia's legacy endures",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQcWMzT29MOWV0aExoX0hnMnRoekp3eUZOWGlkUkdSelJ4Y3M3Q3haeFpsVktKVUI3QXZQUVplM0pneTRSTnF4OUdlUkFkYnNtSFFrRWlySHc2dUcxR0I0Ymo3dHlTT3REQVRqVDNwOEZkaFBSc1lKTkhEdGg2ZzhHUkx1aGxTbTI4dmdMbXByeEpzeVJtNVAxR1BzckJTdno0WTNxTzF2OS0tQmxJR19TWjNSNUtZSU1tQjNPZ1Z3?oc=5"
+        },
+        {
+          "name": "AP",
+          "title": "Supreme Court seems split on whether assault weapons bans violate the Second Amendment",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQYjdTTkJCN2txanVXb0hjWEFmZ1ZmSGRFQWlVdVg2RmZLV3U4TEJjbENGZmsyajQydFRoZVVfS3c0MVpUSnhpQ1NNRVItdGFwV3lmUFJNeEVMRWtIdFpXb0xYa0FLUUVTSHNJT3ZpdkUxVDhCVUtaa2pMeU81RVNVTHRKMzEwZ0p2bWNsT1lOeVVoeHlFcnBBUUVsM1FueDBlQUVXaWhocWJjc3gxU29tU0ZJMm50dw?oc=5"
+        },
+        {
+          "name": "NPR",
+          "title": "SCOTUS skeptical in gun case. And, Nolan Wells' parents discuss fight for answers",
+          "url": "https://www.npr.org/2026/12/03/g-s1-156758/up-first-newsletter-ar-15-scotus-faa-duffy-jensen-huang-nolan-wells"
+        },
+        {
+          "name": "The New York Times",
+          "title": "Could a Supreme Court Case Revive Gun Control as a Political Issue?",
+          "url": "https://www.nytimes.com/2026/12/03/us/politics/ar15-assault-rifle-ban-supreme-court.html"
+        }
+      ],
+      "rank": 5
+    },
+    {
+      "headline": "Trump administration proposes new school lunch rules and ultraprocessed food definition",
+      "summary": "The Trump administration introduced proposed changes to school lunch programs and provided a research definition of ultraprocessed foods for regulatory purposes.",
+      "source_count": 4,
+      "sources": [
+        {
+          "name": "AP",
+          "title": "Trump administration proposes new school lunch rules and a definition of ultraprocessed food",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPc0VjN1J4UERJRFVpQmFPY1g1c25MTTlnQ1lmMmR4MlQ3UnF1bW9UY0FFcVNyM2ZDV2xtSElxSEFDZWU4ZjVRWHFOQTN6RTZKeC1oWUE2d1QwV0oxQTFaVmxHblIzZ3JLTmQweW1xcGF2cDI3VEU3TmZ6STk5WHpGXzY2X0NJMWFLa1NyNllqUFdJVkhNR0FhTDRBSTh5LVhDWk5rLQ?oc=5"
+        },
+        {
+          "name": "NPR",
+          "title": "Trump administration proposes new school lunch rules and a definition of ultraprocessed food",
+          "url": "https://www.npr.org/2026/12/02/nx-s1-6062911/trump-administration-proposes-new-school-lunch-rules-and-a-definition-of-ultraprocessed-food"
+        },
+        {
+          "name": "NBC News",
+          "title": "Major new school lunch changes",
+          "url": "https://www.nbcnews.com/nightly-news/video/major-new-school-lunch-changes-274545733617"
+        },
+        {
+          "name": "DW",
+          "title": "Trump administration proposes new school meal rules and a research definition of ultraprocessed foods",
+          "url": "https://www.dw.com/en/trump-administration-proposes-new-school-meal-rules-and-a-research-definition-of-ultraprocessed-foods/a-80124561?maca=en-rss-en-all-1573-rdf"
+        }
+      ],
+      "rank": 6
+    },
+    {
+      "headline": "Fort Hood gunman Nidal Hasan's execution proceeds after court delays",
+      "summary": "The Supreme Court rejected a last-minute appeal from Fort Hood shooting suspect Nidal Hasan to delay his execution, which the Army indicated would proceed on Saturday.",
+      "source_count": 4,
+      "sources": [
+        {
+          "name": "AP",
+          "title": "Fort Hood gunman asks Supreme Court to delay his execution that Army says will happen Saturday",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUmxzNVU3a1BmQ0RYaldDS3BYZ0wtMHZReEVFeVA4TTZ1dzc2N0ZMRG1rVjZYNTB5OXVtX0lmTy1TWWx6bXJjYTZYV1VwTjhadUhqejJNUFNRQkFRXzRyRm40Y0JvRkF2RGcyZUpTVHowdkdPd3YwRWktdzdxMkpuUEc0RmhDVjhYanJYWnd1NnNXUzVrVU5DRV93QXY2ekxfR2dnVTBNQQ?oc=5"
+        },
+        {
+          "name": "NBC News",
+          "title": "Fort Hood gunman appeals to Supreme Court after Army delays execution to Saturday",
+          "url": "https://www.nbcnews.com/politics/national-security/federal-appeals-court-rules-firing-squad-execution-nidal-hasan-back-rcna610968"
+        },
+        {
+          "name": "DW",
+          "title": "US court clears way for Nidal Hasan's execution by firing squad",
+          "url": "https://www.dw.com/en/us-court-clears-way-for-nidal-hasan-s-execution-by-firing-squad/a-80125184?maca=en-rss-en-all-1573-rdf"
+        },
+        {
+          "name": "The New York Times",
+          "title": "Court Overturns Decision to Delay Execution of Nidal Hasan, Fort Hood Shooter",
+          "url": "https://www.nytimes.com/2026/12/02/us/politics/nidal-hasan-execution-death-sentence.html"
+        }
+      ],
+      "rank": 7
+    },
+    {
+      "headline": "China and North Korea deepen cooperation as Kim Jong Un visits Xi Jinping",
+      "summary": "North Korean leader Kim Jong Un met with Chinese President Xi Jinping, with both countries agreeing to deepen cooperation and Kim signaling focus on economic development.",
+      "source_count": 3,
+      "sources": [
+        {
+          "name": "Reuters",
+          "title": "Takeaways from North Korean leader Kim's second and third days in China",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcTRScWxRZ1dQUWFRekZQNmNxNGl0X2d2TjgzSy1ybUdVUFgwVVQ5YlAxTVNzdVIxLWJYWWtGSmk4VF8zVGtoQzJTaGQ2bThNWFUzODVseWNUTDNjSGk5U055YjRzRnpuRkR0M1Q4NjJwZ19PZS1tNk5PLU91ZlhPOElxem5nOXZjaEFKQlRiM2YwLXN5RkpjNmVRUFd5bGYxYW5xWndmenNEUQ?oc=5"
+        },
+        {
+          "name": "AP",
+          "title": "What to know about North Korean leader Kim’s summit with Chinese President Xi",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNN0p5MnJ5MXZNTUdTU0N2ckZjOXlUY0RVWUtKejlQZEtOTS1feHFSdlJSZTF2YmtYbzdzaDhKZnZ3Ry0zUXRyX2ZxcFhpM3BGcG92UHdDZm91TnlBX2dFZk9aRThUODYyTkhDdjN3ZkEwN3NMNHBRXzBRTU83QXE0QURhUTd1ODEyVHQ3WnpnYWRlMW81TldubllKOXdkYVk?oc=5"
+        },
+        {
+          "name": "DW",
+          "title": "Kim Jong Un signals focus on economic development during China visit",
+          "url": "https://www.dw.com/en/kim-jong-un-signals-focus-on-economic-development-during-china-visit/a-80126194?maca=en-rss-en-all-1573-rdf"
+        }
+      ],
+      "rank": 8
+    },
+    {
+      "headline": "Nepal declares thousands missing in August floods officially dead",
+      "summary": "Nepal officially declared thousands of people missing since devastating August floods dead, clearing the way for formal death certificates and closure for families.",
+      "source_count": 3,
+      "sources": [
+        {
+          "name": "Reuters",
+          "title": "Nepal declares dead thousands missing since August floods",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPeVZHWWwzZWxzS1h1Rm02WlpwWGJ0Q3NyQ1FfQmo0STRBZEVKZzkxVTZWYlJxWC1QazFtSU9pQ2xFb0gtS2dBaENuV1dEZG5MWnoxSEJjdjVQMWFfY2FEWHlQYmZGZmtRTUxXTWt3d3JfTUR4RmhjZm1US2VjNW53bGdGR0dPcHZ2MVRsdV9LR0lpVDhtbm4yMzhiVWpNamVoQ3o4RWFRNGZ5N3ZFOTlBdExtVW4?oc=5"
+        },
+        {
+          "name": "AP",
+          "title": "Nepal declares thousands missing in August floods dead, clearing way for closure, death certificates",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOVjltMDJUaWhyeXB1TEljUTR5NWFwcEhZb2c5OU1PRlVQYkwtSzNaVzB4WEhEYzlOS0I2OFozU3E1NmRiY1lWd09GUXp3Wkdwb05QSW1VN2MtVEhRY282ZzhNWWdoTVRkX0kxRFRQY2Jqa3FqNWtuT2F6ZGp1b1NRcGMwYjZOTFFVbkE?oc=5"
+        },
+        {
+          "name": "DW",
+          "title": "Nepal declares 3,915 people dead more than three months after a flash flood devastated its Himalayan border region",
+          "url": "https://www.dw.com/en/nepal-declares-3-915-people-dead-more-than-three-months-after-a-flash-flood-devastated-its-himalayan-border-region/a-80125183?maca=en-rss-en-all-1573-rdf"
+        }
+      ],
+      "rank": 9
+    },
+    {
+      "headline": "Warren Buffett's death and legacy in philanthropy and wealth management",
+      "summary": "Coverage examined Warren Buffett's approach to philanthropy, investing, wealth, and his personal life, with analysis of how his death may affect Berkshire Hathaway.",
+      "source_count": 3,
+      "sources": [
+        {
+          "name": "Reuters",
+          "title": "How Warren Buffett made philanthropy the billionaire endgame",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOUFFOaS00UXdJNndaMXhwcnUtdkdDR3VYVEpCeGVFOGFCZWY5c29EVHFuTDhOOGJKV3pMYXl2di1TcjZDcjdLLXZMdjVnc29TTE4tUVptRG90aW94T3lwS0EzTW9FbENaZUZfSFM4TUpYNWtpQUlQRlJyVVhWNkhfNWhVUHNXelpUemN1cjU4QmJTT1IwVUJYMndxcHV0TmNzMXQzSnp3QWk1VGtaWFhMc2ZmNFN1Zw?oc=5"
+        },
+        {
+          "name": "AP",
+          "title": "In his words: Warren Buffett’s advice on investing, wealth and giving back",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSUdzUVRlUHYwa3lJbmhPYmZmOWk3R3p5Q3Fyd0szM0VpcjhUVE9vYjZzUFZoQmMtZ2prT2RfckcwYjZQMURTNHRxTkVvWjdFd05LYTNjNl9TX3ZaOV9rUHVnOVFmUE1LdXl2SGxfUUdJYktZNEZnNFpMMTBOVEJkNU9NTjF6cWFV?oc=5"
+        },
+        {
+          "name": "The New York Times",
+          "title": "Warren Buffett’s Unconventional Approach to Marriage, Before Open Relationships Hit the Mainstream",
+          "url": "https://www.nytimes.com/2026/12/02/style/warren-buffett-astrid-menks-susie-buffett-marriage.html"
+        }
+      ],
+      "rank": 10
+    }
+  ]
+}
