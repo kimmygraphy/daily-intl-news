@@ -1,0 +1,265 @@
+{
+  "date": "2026-12-04",
+  "crawled_at": "2026-12-04T22:05:20+09:00",
+  "feeds": [
+    "BBC",
+    "Reuters",
+    "AP",
+    "NPR",
+    "NBC News",
+    "DW",
+    "The New York Times"
+  ],
+  "items": [
+    {
+      "headline": "Five killed in explosion at Russian nuclear research center",
+      "summary": "An explosion at Russia's Sarov nuclear weapons research facility killed five staff members, with officials saying no radiation leak occurred.",
+      "source_count": 6,
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Five killed in explosives accident at Russian nuclear centre, officials say",
+          "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Reuters",
+          "title": "Five staff dead at Russian nuclear arms research facility in unspecified incident",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQWjRRZU9oOWdBVjluaUtFUjRKYWctR25lQ1R0SFp2bXVnbWhiRUNxd1Y5dlFSa05XbmxpSFZOVjNuWFp2TUludzJmQkVyY3IwSExxaWgxM2QwRUJZaGN5OUtNTDhBZmtWT0hlUWZsWmU1ZmQyR3ZkVGUwVm5ZNWhMblhnMmNlenBBRFRudW1jdUhYU05ZSEh5cEhhRWlRd09BMldxc2hjaFI3S3BveXJQZFh4NGQ0V2dDTkwtaw?oc=5"
+        },
+        {
+          "name": "AP",
+          "title": "Blast inside Russia’s main nuclear research center kills 5, with officials saying no radiation leak",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQnl5LXlEZGI0bERSN3owTUJEeHpidk95UzNhYzlSaFE0XzZ4VnNXekY4NURUYmNEMjZPZ3BnVkdfYjZpcHFPUUpJT3BodnRwdzFYdmlodG1LVXR0SUY5SVZPb2sxanZIU3VWZVFEd0JqbHlFRWxrWFJodE1UU2xMYy0yU2VJcDJ3?oc=5"
+        },
+        {
+          "name": "NBC News",
+          "title": "Blast at Russia’s main nuclear research center kills 5",
+          "url": "https://www.nbcnews.com/world/russia/russian-nuclear-research-center-sarov-nizhny-novgorod-emergency-fire-rcna612771"
+        },
+        {
+          "name": "DW",
+          "title": "Explosion at Russian nuclear research center kills 5 employees",
+          "url": "https://www.dw.com/en/explosion-at-russian-nuclear-research-center-kills-5-employees/a-80138476?maca=en-rss-en-all-1573-rdf"
+        },
+        {
+          "name": "The New York Times",
+          "title": "Blast at a Top Russian Nuclear Weapons Center Kills 5, Officials Say",
+          "url": "https://www.nytimes.com/2026/12/04/world/europe/russia-sarov-nuclear.html"
+        }
+      ],
+      "rank": 1
+    },
+    {
+      "headline": "Jensen Huang faces Senate scrutiny over Nvidia chip smuggling and affairs",
+      "summary": "Nvidia CEO Jensen Huang testified before the Senate about chip smuggling allegations, security clearance issues, and his personal affairs amid broader congressional scrutiny of the company.",
+      "source_count": 5,
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "AI chip smuggling and the other biggest revelations of Jensen Huang's week in Washington",
+          "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "AP",
+          "title": "What Nvidia’s CEO told senators about his affair and his security clearance",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMXV5YnFkUE10NXl3SjktNHV6dmVoeVBkd3puRjl3V3F1TVM3NVhFNWxHSnY5ckJHNkdfeFA2MEN0R1Y3UVduaUZuZWdDOXRKTll4UkhJLWhlMnRpTE9DWC0wVXFVb1UySmdXYjh4WW1Vd1oteWtScGREOHhUSHBjTEUzUnQ4ajlGQjZnalNtYmxkeU5DSkpVVTNHOUx5QjRLaXFEcFhhZ2NLZm5Ca2d3?oc=5"
+        },
+        {
+          "name": "NPR",
+          "title": "Senators subpoena Nvidia's board. And, the Gulf war could expand after recent strikes",
+          "url": "https://www.npr.org/2026/12/04/g-s1-157031/up-first-newsletter-jensen-huang-ai-encryption-syria-iran-us-israel-war"
+        },
+        {
+          "name": "NBC News",
+          "title": "Democrats and Republicans grill Nvidia CEO Jensen Huang in Senate hearing",
+          "url": "https://www.nbcnews.com/nightly-news/video/democrats-and-republicans-grill-nvidia-ceo-jensen-huang-in-senate-hearing-274636357751"
+        },
+        {
+          "name": "The New York Times",
+          "title": "Nvidia’s Future Is One of Unrelenting Scrutiny",
+          "url": "https://www.nytimes.com/2026/12/04/technology/nvidia-jensen-huang-future.html"
+        }
+      ],
+      "rank": 2
+    },
+    {
+      "headline": "Bitcoin tumbles to two-year low amid AI encryption concerns",
+      "summary": "Bitcoin dropped to a two-year low as investors worried about AI threats to encryption security, causing shifts to quantum-safe assets.",
+      "source_count": 4,
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Bitcoin hits two-year low over AI encryption fears",
+          "url": "https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Reuters",
+          "title": "Bitcoin slides towards $50,000 as AI threat to encryption sends investors into quantum-safe assets",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPWEVabDRsbER2a3VzWDZEYldjZVRUYll4U2xLUEtGZFpSaEhXNVgzT0F1SHVINW5RcWxOVXpYOWY2ZFNsWWNjSmdDc0JBa1B0enh2YVZORE5oMlQxY3ZJdUhQRkF6dVZhazhha05PVDgwR0Nuck04VGhjUWthOXhUaTh2X0ZnTVRKMklFMmwwV19XYk1leExORWFuWGQ0TmJjVGpOYjlLRktidWwyNDBzajFDZl81dXNDbFFqcWpkR2owNTlVUnc?oc=5"
+        },
+        {
+          "name": "AP",
+          "title": "World shares are mixed, while bitcoin tumbles on worries over encryption risks",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNODdSRUpPYzQ1SGF1T01UVU8xaUVkYXFka1RfSUdnelBpYWFnVEhxOEo2c3dNRjdkaUlvY1AyclM2Wms3dE5jQlZJaTQzTzgwQndJQS1JME9YQzdTVk5iQUpBQXdmdmRJZWFfSEhPM0hWeVJZYkFpeGtHZkhMWnlmczBJeUR0YTFVeWpVMV9nN2tPUFBRY2g0?oc=5"
+        },
+        {
+          "name": "DW",
+          "title": "Bitcoin, crypto shares tumble after AI giants' encryption warning",
+          "url": "https://www.dw.com/en/bitcoin-crypto-shares-tumble-after-ai-giants-encryption-warning/a-80129587?maca=en-rss-en-all-1573-rdf"
+        }
+      ],
+      "rank": 3
+    },
+    {
+      "headline": "Tech companies agree to AI development rules with UK leadership",
+      "summary": "Tech giants signed up to ten principles for responsible AI development after meeting with the King and US administration officials.",
+      "source_count": 3,
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Tech giants agree to 10 rules for AI development after meeting with the King",
+          "url": "https://www.bbc.co.uk/news/articles/cq4gnw481y3mo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Reuters",
+          "title": "US administration officials met with signers of AI accord on Thursday",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQmlCZHBmU05kcnBVeU9TNXhCem93Si1feHRMN1FtN2JIRlVjbW1vTVROTzQ0MkVtVjhFMkl3S1Y5ZG1oX1RWZTN6aWR6bmZCNVFLbWNmODRzdHR4dXUybzUxR3YyYVRVSnFYZWFKQndEb2tiME1WQ1ZXTVZ1RV91LXNLbUNiM0FYZVpTQ09JWkZoMktQZHI3TDhHYkRxUW1BeHFsTFNDSmg?oc=5"
+        },
+        {
+          "name": "AP",
+          "title": "Tech companies back US call to upgrade digital security systems as AI fears mount",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcjdOTUpyMmFnMFhCYVBoeTR4QW5jTmdOY2FhUXJHQlNPTWRaekdTclZfcnQxdE1VRzZzX2VIYkJNTjV6YjU0VnAweTNRSndSM3daMWRzUTg4dDVzVlFmOUt4dTF1T2JSSGRVWG5kYWFUMmFPelcxMmcwaUc1cGdXTjVrX01KQ2VySU1QX2V5akRkRHdLNkFLeTZsaV9TREdRS2tKdUppTjdjUQ?oc=5"
+        }
+      ],
+      "rank": 4
+    },
+    {
+      "headline": "Venezuela's opposition leader Edmundo González returns from exile",
+      "summary": "Edmundo González, widely recognized as Venezuela's presidential election winner, returned from exile in Spain after months abroad.",
+      "source_count": 3,
+      "sources": [
+        {
+          "name": "AP",
+          "title": "Edmundo González, widely recognized as Venezuela’s presidential election winner, returns from exile",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVWdtS2hQRThXUmcxUG1wWlhsc2FSWjh5aktidW5OVGRjcUtRTGhZUjBtMndudmowdkJDSTJLZnhzZTlJSEdmdEY0Y0tCMGkzclo5Ml9kS1E0WGpCaE9iSlQ0bFN5UUFDeW0ta29IdmZ2YWpEdW5abHpVMF9wa05nLW5ETjdIbkh2bUhiWDBoUmdQcHpJRHA0QlVZSF96ZlNjX1VjcEU5UW5xeXd1VWJNVEZpcVo3NXot?oc=5"
+        },
+        {
+          "name": "NPR",
+          "title": "Edmundo González, Venezuela's election winner, returns from exile in Spain",
+          "url": "https://www.npr.org/2026/12/04/nx-s1-6064742/edmundo-gonzalez-venezuela-return"
+        },
+        {
+          "name": "DW",
+          "title": "Venezuela opposition leader Urrutia returns after 27 months in exile",
+          "url": "https://www.dw.com/en/venezuela-opposition-leader-urrutia-returns-after-27-months-in-exile/a-80137558?maca=en-rss-en-all-1573-rdf"
+        }
+      ],
+      "rank": 5
+    },
+    {
+      "headline": "Russell Brand appeals rape and sexual assault convictions",
+      "summary": "British comedian and actor Russell Brand launched an appeal after being convicted of rape and sexual assault allegations.",
+      "source_count": 3,
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Russell Brand lodges appeal after rape and sexual assault convictions",
+          "url": "https://www.bbc.co.uk/news/articles/c63egd49k3x5o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "NBC News",
+          "title": "Russell Brand appeals his conviction and prison sentence for rape and sexual assault",
+          "url": "https://www.nbcnews.com/pop-culture/pop-culture-news/russell-brand-appeal-conviction-prison-sentence-rape-sexual-assault-rcna612775"
+        },
+        {
+          "name": "DW",
+          "title": "UK: Russell Brand to appeal rape, sexual assault convictions",
+          "url": "https://www.dw.com/en/uk-russell-brand-to-appeal-rape-sexual-assault-convictions/a-80137557?maca=en-rss-en-all-1573-rdf"
+        }
+      ],
+      "rank": 6
+    },
+    {
+      "headline": "Democrat Jake Johnson wins Minnesota House seat after recount",
+      "summary": "Democrat Jake Johnson won his House race following a recount in Minnesota, flipping a GOP-held seat and pushing Democrats to 260 House seats.",
+      "source_count": 3,
+      "sources": [
+        {
+          "name": "AP",
+          "title": "Democrat Jake Johnson wins Minnesota US House district following recount, flipping GOP-held seat",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPalk1WUdSQ0FQTFlhN1VVaUlKVFB1dnkzaFB0UDZBT0daQkI5bGdUTnFqaVJid3c0S216ZFk1STdldUVkYkRBUVhKVmZ4cUk4SV9JQjJCdDN6VDVINTJJdHJWRTdQYTVoZEh0TVVpNFB5ZEZvVUlieUhIUnRsdFRDTk5xaERRb3Z6SnRFVmJsMVdBdlFRNWd5YUNaUDlSRk9y?oc=5"
+        },
+        {
+          "name": "NBC News",
+          "title": "Democrat wins after House recount in Minnesota, pushing the party’s majority to 260 seats",
+          "url": "https://www.nbcnews.com/politics/2026-election/democrat-wins-house-recount-minnesota-pushing-partys-majority-260-seat-rcna612407"
+        },
+        {
+          "name": "The New York Times",
+          "title": "Democrats Reach 260 House Seats as Jake Johnson Wins Minnesota Recount",
+          "url": "https://www.nytimes.com/2026/12/03/us/politics/democrats-260-house-seats-minnesota-jake-johnson.html"
+        }
+      ],
+      "rank": 7
+    },
+    {
+      "headline": "World billionaires surge past 3,000 as wealth hits nearly $20 trillion",
+      "summary": "The global number of billionaires hit a record high, surpassing 3,000 people with combined wealth approaching $20 trillion.",
+      "source_count": 3,
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Number of billionaires hits record high, banking giant says",
+          "url": "https://www.bbc.co.uk/news/articles/cm742wxl49p1o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "AP",
+          "title": "The number of billionaires surges past 3,000 as their wealth hits nearly $20 trillion",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPWWxaLVROLWwybDRWeTZnaURRcFU1RFRfNHFWejR2ZmVvblhPeWJRU3o1YUdqbFRoQmI3dlhCUGRITlM3TEhEZVkxSGN1Y2FNYkVXM0R0TkZqajVNN2FzYy0wbkZ2VGIxek1KSG9EeWVqREFOTElqOU0ta21lZVJEMmpkSW52LWdHbGFfZU9EVjVkN1ZwTDJBMw?oc=5"
+        },
+        {
+          "name": "DW",
+          "title": "Billionaire numbers and wealth on rise, Swiss bank finds",
+          "url": "https://www.dw.com/en/billionaire-numbers-and-wealth-on-rise-swiss-bank-finds/a-80136557?maca=en-rss-en-all-1573-rdf"
+        }
+      ],
+      "rank": 8
+    },
+    {
+      "headline": "Three convicted in Hong Kong model Abby Choi's brutal murder",
+      "summary": "A Hong Kong court found three people guilty of murdering influencer Abby Choi in a gruesome case involving her ex-husband and in-laws.",
+      "source_count": 2,
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her brutal murder",
+          "url": "https://www.bbc.co.uk/news/articles/ckm2my74gn6ro?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Reuters",
+          "title": "Hong Kong court finds three guilty of model's gruesome murder",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQb3NfSENienlzQ282RVBCekY3bktMSEJYSEstai1sZ09ENnJYS09zSHBzYXR0enRuLTIwQXZGclBHSWIyTnJtN0VEQjdEOUJYY1JSVzhGaHh6NVdwR3NrTWhVUU9FTEVpMHJUMS1rZGZZeWhQS0stWG93MHVSOFNSN2VXLWJrQkRCckw3bEpaci12UTlkZzNqYThRaG56WjI1TkhnenZqbUw?oc=5"
+        }
+      ],
+      "rank": 9
+    },
+    {
+      "headline": "OECD upgrades UK and global economic growth forecasts",
+      "summary": "The OECD lifted its growth outlook for the UK and global economy, though inflation risks remain and energy shocks continue.",
+      "source_count": 2,
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "OECD upgrades UK growth outlook but  says inflation risks remain",
+          "url": "https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Reuters",
+          "title": "OECD lifts global growth forecasts as economy weathers energy shock",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdkJ6WHByLUdJM0dHYlVOWndCQjdwMFZCelNzVnZjLUx5dmRkNmtrbmZsd210UHNsNFFNd1ctSEYwY3lGbjJfeHl4X0dkeERBTDh6TTBQQ2dsTlBYZDFxODBLRGJBTHhnWUZidVNCdVJ1czFHS2VtemVJQ0tBNjdaYzVMLW1fQk9kOXFhSHBZVWFKZE40Q3JZY3pCVkt6bm1RV2RJZUoweVYzY1BfUTRkX0Rn?oc=5"
+        }
+      ],
+      "rank": 10
+    }
+  ]
+}
