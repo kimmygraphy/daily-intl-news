@@ -1,0 +1,305 @@
+{
+  "date": "2026-12-05",
+  "crawled_at": "2026-12-05T22:05:27+09:00",
+  "feeds": [
+    "BBC",
+    "Reuters",
+    "AP",
+    "NPR",
+    "NBC News",
+    "DW",
+    "The New York Times"
+  ],
+  "items": [
+    {
+      "headline": "Trump appoints Mike Waltz as White House press secretary",
+      "summary": "President Trump named UN Ambassador Mike Waltz as his new White House press secretary, following the Signalgate incident involving a journalist added to a Signal chat.",
+      "source_count": 7,
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
+          "url": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Reuters",
+          "title": "Trump appoints Michael Waltz as White House press secretary",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPampjQmRXWk5ScnphblpmNGgzNURzRm1aR09MZVRmUTQtakFBNFRXblRROTdjZjUwdktjNFlBSG9zRXdfTkR0dkVhaE5MNkV2ellwQU5kOTAxbTlUd01WUVJRNEpLSU5CNlMwV19mQkI2VUhNY0ZWUXRsWnBZd0dfUlE1aGQxeGF2QUFmU000RWViWXh2ZlVldXVoYnlBbDNKV0NN?oc=5"
+        },
+        {
+          "name": "AP",
+          "title": "Trump picks UN Ambassador Mike Waltz, who added a journalist to a Signal chat, as press secretary",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPaXJ2blZWamxoZVA0Qy14VF9ERTB2Q3l1ekdzRG5LZlpPUldrTGtRYXNQRWpEbUNBRkJOMHJScmt0SzFCMlJiVzZxdWtHZ3RtekpjT0R0Nk53TEpoajdzUmJPeXVua00tRzVtaHoyWVBjaFhYM3RMWW5wQ0JfLVFoOVFwYV8xSDZVR1ZpdVNSbFVwdGk4eTlkUlNGSQ?oc=5"
+        },
+        {
+          "name": "NPR",
+          "title": "Trump picks UN Ambassador Mike Waltz, who added a journalist to a Signal chat, as press secretary",
+          "url": "https://www.npr.org/2026/12/05/g-s1-157657/trump-picks-un-ambassador-mike-waltz-who-added-a-journalist-to-a-signal-chat-as-press-secretary"
+        },
+        {
+          "name": "NBC News",
+          "title": "U.N. ambassador Mike Waltz named as new White House press secretary",
+          "url": "https://www.nbcnews.com/politics/politics-news/un-ambassador-michael-waltz-press-secretary-rcna612944"
+        },
+        {
+          "name": "DW",
+          "title": "US: Trump appoints UN ambassador Mike Waltz as press secretary",
+          "url": "https://www.dw.com/en/us-trump-appoints-un-ambassador-mike-waltz-as-press-secretary/a-80147589?maca=en-rss-en-all-1573-rdf"
+        },
+        {
+          "name": "The New York Times",
+          "title": "Trump Chooses Michael Waltz to Be White House Press Secretary",
+          "url": "https://www.nytimes.com/2026/12/04/us/politics/trump-michael-waltz-white-house-press-secretary.html"
+        }
+      ],
+      "rank": 1
+    },
+    {
+      "headline": "Nvidia CEO Huang testimony before Congress on AI and business practices",
+      "summary": "Nvidia CEO Jensen Huang faced congressional questioning about his testimony and disclosures, saying he did not recall or didn't know over 200 times during closed-door House testimony.",
+      "source_count": 6,
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
+          "url": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Reuters",
+          "title": "Takeaways from Nvidia CEO Huang's US House testimony",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQRlY4cDloNEtnc2Y2WElGbnhndDhCSHlOZV9Gb3dSRU50SjFUcG1LdGdRdWJFSVVKemNzMThyRU1qcmcwZGJqM3dfOVJLRjJmWWZreGNuaUpJa3F0LXhkc0lwOHhldjNfUmtyY2Z6Ynk1TUh3YlRfbFBpTjJHOGNqRmZHSFpZMEtEMkh4MkpNNEJEYnFocTJGWkdB?oc=5"
+        },
+        {
+          "name": "AP",
+          "title": "Sharp drops for Nvidia and other AI stocks wipe out Wall Street’s gain for the week",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNODdSRUpPYzQ1SGF1T01UVU8xaUVkYXFka1RfSUdnelBpYWFnVEhxOEo2c3dNRjdkaUlvY1AyclM2Wms3dE5jQlZJaTQzTzgwQndJQS1JME9YQzdTVk5iQUpBQXdmdmRJZWFfSEhPM0hWeVJZYkFpeGtHZkhMWnlmczBJeUR0YTFVeWpVMV9nN2tPUFBRY2g0?oc=5"
+        },
+        {
+          "name": "NPR",
+          "title": "Nvidia's Huang said 'I do not recall' 138 times when questioned by the House",
+          "url": "https://www.npr.org/2026/12/04/nx-s1-6066030/jensen-huang-nvidia-house-testimony"
+        },
+        {
+          "name": "NBC News",
+          "title": "Jensen Huang testimony transcript released by House",
+          "url": "https://www.nbcnews.com/video/jensen-huang-testimony-transcript-released-by-house-274694725757"
+        },
+        {
+          "name": "The New York Times",
+          "title": "Nvidia C.E.O. Said He Met With Alice Huang After Trump’s May Visit to China",
+          "url": "https://www.nytimes.com/2026/12/04/technology/jensen-huang-congress-testimony.html"
+        }
+      ],
+      "rank": 2
+    },
+    {
+      "headline": "Fort Hood shooter Nidal Hasan execution by firing squad approved",
+      "summary": "The U.S. Supreme Court cleared the way for the execution of Fort Hood mass shooter Nidal Hasan by firing squad, who killed 13 people in 2009.",
+      "source_count": 6,
+      "sources": [
+        {
+          "name": "Reuters",
+          "title": "US Army prepares to execute Fort Hood shooter Nidal Hasan",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZEJoNFlvd3Z4Sll6elBVcDRnYmZiSzdFend3ejdmX0l6NTRqdk9WU25MRHgzTXpxcEZqY3JWX3d1endKR0RiVEZFSVVQU0ZwdTVWRTBzTjAxZXVzeWMzQmhwLXJWbVpqNXVzMXE4S3hjZzJmaTMzc29qckloRWtaYzNoNC1YZ2xTUzdPOUFUUVhxS1o1RVRLbml1U283endD?oc=5"
+        },
+        {
+          "name": "AP",
+          "title": "Supreme Court won’t halt firing squad execution of Nidal Hasan, who killed 13 people at Fort Hood",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNOU1OU213cGJwWXdycFBsT1R6VXcwR0paX2Zza0J2c3Q1d2RxSVA5M2ptMWJidDlJNmlqTnRwQjZ6QjJpMGNwN0oxTm5aQ0VTWkZsMC0xaWN2X2QwWi1OQlFhNE9ycmI2dWluQWQxMkozNGFjZDBVZjczOFlhbzlMVlFXUEQ2Y1kzblhRUVpsblltX3l4RVdILTNEMl96Z1F2OTcxcWlSUHA4OUt3Q3laMlU1clBnaXRySGc?oc=5"
+        },
+        {
+          "name": "NPR",
+          "title": "Supreme Court upholds execution of Nidal Hasan, Fort Hood shooter",
+          "url": "https://www.npr.org/2026/12/04/nx-s1-6063981/fort-hood-execution-nidal-hasan-scotus"
+        },
+        {
+          "name": "NBC News",
+          "title": "Fort Hood mass shooter's execution set for Saturday",
+          "url": "https://www.nbcnews.com/nightly-news/video/fort-hood-mass-shooter-s-execution-set-for-saturday-274697797756"
+        },
+        {
+          "name": "DW",
+          "title": "US Supreme Court refuses to halt Nidal Hasan's firing squad execution",
+          "url": "https://www.dw.com/en/us-supreme-court-refuses-to-halt-nidal-hasan-s-firing-squad-execution/a-80125184?maca=en-rss-en-all-1573-rdf"
+        },
+        {
+          "name": "The New York Times",
+          "title": "Army Set to Execute Nidal Hasan, Fort Hood Shooter, by Firing Squad",
+          "url": "https://www.nytimes.com/2026/12/05/us/politics/execution-nidal-hasan-firing-squad-fort-hood.html"
+        }
+      ],
+      "rank": 3
+    },
+    {
+      "headline": "US F-16 fighter jet downed near Strait of Hormuz, pilot rescued",
+      "summary": "A U.S. F-16 fighter jet was shot down near the Strait of Hormuz and the pilot was rescued in good condition by a U.S. drone boat.",
+      "source_count": 5,
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+          "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Reuters",
+          "title": "Iran's military blames friendly fire for US F-16 crash, Mehr retracts claim Iran downed jet",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOaHhYU2NwVE90SDg5M2owU3EtRmRjZkhEaTVIc1JRQXlzNjhVa3AySVJuU1Y2WFNBRW9NODU0cFZKZEQ2cHY2MHJvWVhlRldXSE1wY0NOR253YzZXeG03ejlxSVpqZ1JkQ04tbEMtZkM2QXIwRFgzUjNZV1ZVa1VIM0J0dWpXa3MwbWxaM0tWbHdUeVF3MU9FYVhEZ3U1VnlTSmY2cWZnbllUTnAtdUJBeEZUU2JUTVVZRE03LTlDaE83OFNKWEoxYlQ5d1RLVldWTDUw?oc=5"
+        },
+        {
+          "name": "AP",
+          "title": "F-16 fighter jet goes down over the Strait of Hormuz and a drone boat helps rescue the pilot",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQRnJwQTluWDN3NW53dmFIM1A5X2VzRU5hbU9oSjJEaXhVbUNSbm1QM05SSl9Nd210eWc5V19rRVdiY3Y2Rl9JbF9MVW9STWh2QzFHQUhKRDVYaDRONGZBM0F3TGlyMHV4aFYyZ0tEWXZjdlMwdk8yVU42Q3ZzaTY2bk40Nm1VUGtMdzgwZ2NlSUxIb2oxZ1E?oc=5"
+        },
+        {
+          "name": "NBC News",
+          "title": "U.S. pilot rescued by drone boat",
+          "url": "https://www.nbcnews.com/nightly-news/video/u-s-pilot-rescued-by-drone-boat-274691653919"
+        },
+        {
+          "name": "DW",
+          "title": "US F-16 fighter jet goes down near Strait of Hormuz",
+          "url": "https://www.dw.com/en/us-f-16-fighter-jet-goes-down-near-strait-of-hormuz/a-80147208?maca=en-rss-en-all-1573-rdf"
+        }
+      ],
+      "rank": 4
+    },
+    {
+      "headline": "Militants kill 5 at Pakistani gold mine, foreign hostages held",
+      "summary": "Militant attackers stormed a Barrick gold mining facility in Pakistan's Balochistan province, killing five people and taking foreign workers hostage.",
+      "source_count": 5,
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
+          "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Reuters",
+          "title": "Militants kill 5 at Barrick's Pakistan gold mine, foreign hostages held, 950 rescued",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOVWhiWXlnV1RSUGppTkFRSDEteUdMeGJhWkhSaHlqWUwwSE5pdGtFeUdlM3E5X0tnVkE4alpGMTBCWG1qZEFfRW9sMGxHUlZqU2E2Ty1pdW1NdFNVbnc3elc3NE53cTNoQzdDM29sdndfMy1OcEV3QnZJUXJXeVVRWDl6Mlk3YVplM1BXbkFVWkFHZVRvZEJwdEtQWlNSRWlyYjBXS25IRHl0dW1WVmdoWHZ6SUZJbW5Vd3I2WQ?oc=5"
+        },
+        {
+          "name": "AP",
+          "title": "Pakistani official says 5 killed in Balochistan mine camp attack; about two dozen still hostage",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNT3MydXBWdmlKUDhHYVl4bXZoUmdxYnc5YU94eWw2RUFMd1p4aTIwRjRMZjZXREludHBhWC04ODRuZ3JCbFhlenF0OHJVdzJVTzZteC1aMWFBV19kZmVMdUFPVGRaYXRxU255VVUxZlctWjF2YmtNenZUVUJEdmxmZnc0b0VRMS1qUGdSVzNud1NfZnFZam4xRno0eVN1OVpVS2MyZTJsckVDTmNCR2c?oc=5"
+        },
+        {
+          "name": "NPR",
+          "title": "Pakistani official says 5 killed in Balochistan mine camp attack and many held hostage",
+          "url": "https://www.npr.org/2026/12/05/g-s1-157664/pakistani-official-says-5-killed-in-balochistan-mine-camp-attack-and-many-held-hostage"
+        },
+        {
+          "name": "DW",
+          "title": "Pakistan: Militants storm mining project and take foreign hostages",
+          "url": "https://www.dw.com/en/pakistan-militants-storm-mining-project-and-take-foreign-hostages/a-80147501?maca=en-rss-en-all-1573-rdf"
+        }
+      ],
+      "rank": 5
+    },
+    {
+      "headline": "Truck fire in China kills 26 in Fujian highway tunnel",
+      "summary": "A truck fire inside a highway tunnel in China's Fujian province killed 26 people.",
+      "source_count": 3,
+      "sources": [
+        {
+          "name": "Reuters",
+          "title": "Truck fire in China kills 26 in Fujian highway tunnel, CCTV reports",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWGF5YWIwZkM4anVSVjZTVWx0eS15UF9PX0hwT3QtUlR4bHFjQXJrdlNWSkhtejNLMWxraHpPZF9pMEpqQ2tLY2VET2VWTjVPMllVZWQ3ZURPaWxBMWZBY0M5RUFncVdqeXJmWUJTcVJFSm1WTTlRM09jdXZ4c3RDWVI2M2dTWGRhNmREancydVVrckxSVGZyWlFWNC13VW1LcmZGRHFlQ1VZQkhISWZoaWFFdFFFYXM?oc=5"
+        },
+        {
+          "name": "NBC News",
+          "title": "Fire breaks out in Chinese traffic tunnel, killing 26",
+          "url": "https://www.nbcnews.com/world/china/fire-breaks-chinese-traffic-tunnel-killing-22-rcna612932"
+        },
+        {
+          "name": "DW",
+          "title": "China: Dozens killed as truck catches fire inside tunnel",
+          "url": "https://www.dw.com/en/china-dozens-killed-as-truck-catches-fire-inside-tunnel/a-80147833?maca=en-rss-en-all-1573-rdf"
+        }
+      ],
+      "rank": 6
+    },
+    {
+      "headline": "Trump renames California national forest after John Wayne",
+      "summary": "President Trump signed an executive order renaming a California national forest and peak after actor John Wayne, following removal of his name from an airport.",
+      "source_count": 3,
+      "sources": [
+        {
+          "name": "Reuters",
+          "title": "Trump signs orders renaming California forest, peak after John Wayne airport dispute",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPcVdibFI1d1lFZFBRREhzVnJ0R0lMNE9mRFgtU2lGa0g5Yzl1eWVGNDMxNFRhOUZfMmZJd09pTTdFbnpvb2JxY0FWd1A2akdDSHUwT2Z6NURndTlLZnBIM2lvNHU2WGlmb0Zad3NsMGtIX0xrQUwwUkZVR3hPUlFRSzl3RHJwZE1hdUNLYkJ1Q01Jd3VKVV9vU09PcFlqQUotNTZyb2JncktZS29Jc3VxeTE4SHl4eHZYS2l3Tw?oc=5"
+        },
+        {
+          "name": "AP",
+          "title": "Trump renames California national forest after John Wayne days after airport removal",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNY2c0RlZxaDRWS0F1ME1RZ1p5aVhDYmlyOFhSdjVvcWQ1RGg1OV9URkxENmFBcE9fdTl6R0F4TWxKUl9WZ1BZQW5IVUZmUzJxZXI0T0ZvM0dmbXZWNExRQS1NU0tJUUVzVU1ybmdDbUNSQzlmaWVnSFdMSzduWWJuNmdYOW55VXMzZmY4Qjc2Z3lDVHNPR2E4bGhJUFQ3VzlBWUVhWnRn?oc=5"
+        },
+        {
+          "name": "NBC News",
+          "title": "Trump fires back with executive actions after John Wayne’s name removed from airport",
+          "url": "https://www.nbcnews.com/politics/trump-administration/president-san-bernardino-national-forest-john-wayne-airport-santiago-p-rcna612928"
+        }
+      ],
+      "rank": 7
+    },
+    {
+      "headline": "Kennedy Center allowed to close for Trump renovations",
+      "summary": "A U.S. judge allowed the Kennedy Center to close but not immediately demolish the building for Trump's planned renovations.",
+      "source_count": 3,
+      "sources": [
+        {
+          "name": "Reuters",
+          "title": "US judge allows Kennedy Center to close for Trump's renovations",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNeC1aQ0tVLVFBMldtYTNMcGR3dUUyLXI1V2ZlcjhOVHRIVFVlQnpuMVgtNjJaOTYtYUtxMUZ0ZTg0S0F6RDR0SHdld0g1MVBJX2E5YWkxX3RVLUd2eXFPR1FNT2pzb1R5MjdjdUQ5WkZ0OFg4OW9pUFd2RjViOFNyYmxuZFUwaEVUMXpJY0JZUEZqczhmSVlz?oc=5"
+        },
+        {
+          "name": "AP",
+          "title": "Judge allows Trump to close — but not immediately demolish — Kennedy Center",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOcHUyRy1LUUJ1bENyd2hfYi1RSFFFeUhfRFNneVNGRGZZRmNCVmRvRHdzbVo2RkFZa1ZzNzNQNnJoT0J0UEswX0hWWTI2QmloWTBZZ1JMR3cyXzl6aDh2MEN2QVZfNS1wcG0yRTVlOEtneTRfT3k5YU9lelFpS1NpSV9mdVdaTGVsa3ZrN1QwVEc?oc=5"
+        },
+        {
+          "name": "NPR",
+          "title": "Federal court allows Kennedy Center's main building to close for renovations",
+          "url": "https://www.npr.org/2026/12/04/nx-s1-6065248/kennedy-center-closure-renovations"
+        }
+      ],
+      "rank": 8
+    },
+    {
+      "headline": "Cryptographic standard to be ditched after NSA warning",
+      "summary": "Google and Mozilla announced they will move to abandon a widely used cryptographic standard following a warning from the NSA.",
+      "source_count": 2,
+      "sources": [
+        {
+          "name": "Reuters",
+          "title": "Google, Mozilla move to ditch widely used cryptographic standard after NSA warning",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPdlhrUk1LMmZsTE0zbDVVZzQzNlhRTmVBNE5QVkVnd3VlS1RCSXBKYnRhOXlnUGhmWWpzWGZhajRzM0JXOUVrM19uVnJCeVp3aWJkR2xTM1N4NVpuZHdLSktiOXRfaWhXX1RLVE5sTVZLbks4OU5aSEt2UWt4UWtIWEJzZ2t2alV3eXJTUHlBd1VhZnlQSU1EMVJKeVdlc0hhTXBOVFpUdG1aZ1EtaGlONHk5Z1pwSWd6RW85RUxudnZOVlk?oc=5"
+        },
+        {
+          "name": "AP",
+          "title": "Why a cybersecurity scare sent bitcoin and other cryptocurrencies down sharply",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNVy01SG1kUGJSN2xYYkt6bVN4bUdJWjJhM2x5bTMzeUlIN2VJSTQyM216UTRfTkNyUUFEc09oSW1hMFl0bDVSZUdINXM5dFJ1bVFkazRtMzdLaUdMbWk3N1BnRUNGYW9HSlU3ajlXMlJ4cDVIRDNkeGlPWmswU0xtVzFmQ09RcGsycUJYcXFqTkNTaXFNakEtN2c0dzdXUTNLOWh6WXA4SmY5MkQ4U3ZIUEZFNWd2MEZKYXc?oc=5"
+        }
+      ],
+      "rank": 9
+    },
+    {
+      "headline": "MI6 chief warns of Russian sabotage, assassinations and cyber attacks",
+      "summary": "The head of MI6 accused Russia of conducting sabotage operations, assassinations, and cyber attacks.",
+      "source_count": 2,
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "MI6 chief accuses Russia of sabotage, assassinations and cyber attacks",
+          "url": "https://www.bbc.co.uk/news/articles/c63rgz4d957qo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Reuters",
+          "title": "UK MI6 spy chief warns of AI peril, says conflict with Russia not 'inexorable'",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObkg0cHZNSmtDckdTejkzM1lNU1ZUOGtaME0yOXRGcmlGRVpldDlBU1FmVzJfaGMzMG8wZE56N2NGSWR4b1d3ZGVNWklnNVljMmpTRnY1VXp0QU1VMlNDZDBJT09KNmo2Z3BHdHFvN0JvQmE1UDRBOGVpRUVTanZkUEFrbFhZUS00b1lYbmFOcDU5ZXVEOU9LY2VlVXRwMUhWdXIyeEU3V0YwMmJFZ0djekdOdi1YLUMt?oc=5"
+        }
+      ],
+      "rank": 10
+    }
+  ]
+}
