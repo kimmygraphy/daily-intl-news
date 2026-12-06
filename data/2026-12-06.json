@@ -1,0 +1,208 @@
+{
+  "date": "2026-12-06",
+  "crawled_at": "2026-12-06T22:05:27+09:00",
+  "feeds": [
+    "BBC",
+    "NPR",
+    "NBC News",
+    "DW",
+    "The New York Times"
+  ],
+  "items": [
+    {
+      "headline": "Chuck Schumer announces he will not seek reelection in 2028",
+      "summary": "Democratic Senate leader Chuck Schumer announced he will not seek re-election in 2028, ending his nearly half-century political career.",
+      "source_count": 4,
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Democratic Senator Chuck Schumer will not seek re-election in 2028",
+          "url": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "NPR",
+          "title": "Senate Democratic leader Chuck Schumer says he will not seek reelection in 2028",
+          "url": "https://www.npr.org/2026/12/06/g-s1-157724/senate-democratic-leader-chuck-schumer-says-he-will-not-seek-reelection-in-2028"
+        },
+        {
+          "name": "NBC News",
+          "title": "Sen. Chuck Schumer says he will not seek re-election in 2028",
+          "url": "https://www.nbcnews.com/politics/politics-news/chuck-schumer-not-seek-re-election-2028-rcna613058"
+        },
+        {
+          "name": "The New York Times",
+          "title": "Schumer Will Retire in 2028, Ending a Nearly Half-Century Run",
+          "url": "https://www.nytimes.com/2026/12/06/us/politics/chuck-schumer-retiring-2028.html"
+        }
+      ],
+      "rank": 1
+    },
+    {
+      "headline": "U.S. military executes Fort Hood mass shooter Nidal Hasan",
+      "summary": "The U.S. military executed Nidal Hasan, the Fort Hood attacker, by firing squad after 18 years, with documentation of the execution.",
+      "source_count": 4,
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "US military executes Fort Hood attacker by firing squad",
+          "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "NBC News",
+          "title": "U.S. military executes Fort Hood gunman Nidal Hasan",
+          "url": "https://www.nbcnews.com/nightly-news/video/u-s-military-executes-fort-hood-gunman-nidal-hasan-274727493539"
+        },
+        {
+          "name": "DW",
+          "title": "US military executes Fort Hood shooter by firing squad",
+          "url": "https://www.dw.com/en/us-military-executes-fort-hood-shooter-by-firing-squad/a-80151053?maca=en-rss-en-all-1573-rdf"
+        },
+        {
+          "name": "The New York Times",
+          "title": "Military Execution of Mass Shooter Brings Closure, Opposition in Fort Hood",
+          "url": "https://www.nytimes.com/2026/12/05/us/fort-hood-execution-victims-families.html"
+        }
+      ],
+      "rank": 2
+    },
+    {
+      "headline": "Israel says it killed Hamas military leader as political deadline looms",
+      "summary": "Israel announced it killed the latest Hamas military chief in an overnight Gaza strike as a deadline approaches for efforts to oust Netanyahu.",
+      "source_count": 3,
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Hamas military chief killed in overnight Gaza strike",
+          "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "NBC News",
+          "title": "Israel says it killed latest Hamas leader as deadline looms for push to oust Netanyahu",
+          "url": "https://www.nbcnews.com/world/israel/israel-hamas-leader-gaza-deadline-looms-netanyahu-rcna613056"
+        },
+        {
+          "name": "The New York Times",
+          "title": "Israel’s Eisenkot Makes Last Push to Form a Government as Deadline Looms",
+          "url": "https://www.nytimes.com/2026/12/06/world/middleeast/israel-eisenkot-netanyahu-government.html"
+        }
+      ],
+      "rank": 3
+    },
+    {
+      "headline": "AI regulation debate: UK opposes speed restrictions, California considers standards",
+      "summary": "The UK business secretary warned against laws to slow AI development while California moves toward being the first state to require standards for powerful AI models.",
+      "source_count": 3,
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Business secretary warns against laws to slow AI development",
+          "url": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "NPR",
+          "title": "California could be the first state to require standards for powerful AI models",
+          "url": "https://www.npr.org/2026/12/06/nx-s1-5094150/california-could-be-the-first-state-to-require-standards-for-powerful-ai-models"
+        },
+        {
+          "name": "DW",
+          "title": "'Act now' on AI weapons threat, warns UK spy chief",
+          "url": "https://www.dw.com/en/act-now-on-ai-weapons-threat-warns-uk-spy-chief/a-80149332?maca=en-rss-en-all-1573-rdf"
+        }
+      ],
+      "rank": 4
+    },
+    {
+      "headline": "Pakistan mining attack kills 8 including foreign nationals",
+      "summary": "Militants killed 8 people including foreign nationals in an attack on mining operations in Pakistan, prompting Barrick to suspend operations.",
+      "source_count": 2,
+      "sources": [
+        {
+          "name": "NPR",
+          "title": "Canada's Barrick suspends Pakistan mining operations after militants kill 8",
+          "url": "https://www.npr.org/2026/12/06/g-s1-157719/canadas-barrick-suspends-pakistan-mining-operations-after-militants-kill-8"
+        },
+        {
+          "name": "DW",
+          "title": "Pakistan: 3 foreign nationals among 8 killed in mine attack",
+          "url": "https://www.dw.com/en/pakistan-3-foreign-nationals-among-8-killed-in-mine-attack/a-80147501?maca=en-rss-en-all-1573-rdf"
+        }
+      ],
+      "rank": 5
+    },
+    {
+      "headline": "Human remains found after shark attack on Australian surfer",
+      "summary": "Human remains were discovered following a shark attack on a surfer in Australia, with a memorial gathering at Bondi Beach.",
+      "source_count": 2,
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
+          "url": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "DW",
+          "title": "Human remains found after shark attack on surfer in Australia",
+          "url": "https://www.dw.com/en/human-remains-found-after-shark-attack-on-surfer-in-australia/a-80151431?maca=en-rss-en-all-1573-rdf"
+        }
+      ],
+      "rank": 6
+    },
+    {
+      "headline": "Ukraine drone attack on Christmas gathering raises war crime concerns",
+      "summary": "Video captured a drone blast hitting a Christmas tree gathering in Ukraine's Zaporizhzhia, with the EU saying recent Russian attacks could amount to war crimes.",
+      "source_count": 2,
+      "sources": [
+        {
+          "name": "NBC News",
+          "title": "Video captures drone blast hitting Christmas tree gathering in Ukraine’s Zaporizhzhia",
+          "url": "https://www.nbcnews.com/world/ukraine/video-captures-drone-blast-hitting-christmas-tree-gathering-ukraines-z-rcna612966"
+        },
+        {
+          "name": "DW",
+          "title": "Ukraine: Recent attacks by Russia could amount to war crimes, EU says",
+          "url": "https://www.dw.com/en/ukraine-recent-attacks-by-russia-could-amount-to-war-crimes-eu-says/live-80149246?maca=en-rss-en-all-1573-rdf"
+        }
+      ],
+      "rank": 7
+    },
+    {
+      "headline": "Tornado threats put millions on alert across Texas and Oklahoma",
+      "summary": "Severe weather warnings issued for tornado threats in Texas and Oklahoma with additional heavy snow expected in the Rockies.",
+      "source_count": 1,
+      "sources": [
+        {
+          "name": "NBC News",
+          "title": "Dangerous tornado threat puts millions on alert",
+          "url": "https://www.nbcnews.com/nightly-news/video/dangerous-tornado-threat-puts-millions-on-alert-274723909817"
+        }
+      ],
+      "rank": 8
+    },
+    {
+      "headline": "Man shot by ICE officer in San Antonio reported in critical condition",
+      "summary": "A man shot by an ICE officer in San Antonio is in critical condition according to his lawyer.",
+      "source_count": 1,
+      "sources": [
+        {
+          "name": "NBC News",
+          "title": "Man shot by ICE officer in San Antonio in critical condition, lawyer says",
+          "url": "https://www.nbcnews.com/news/us-news/man-shot-ice-officer-san-antonio-critical-condition-rcna612997"
+        }
+      ],
+      "rank": 9
+    },
+    {
+      "headline": "Fire in Chinese traffic tunnel kills 26 people",
+      "summary": "A fire broke out in a Chinese traffic tunnel, resulting in 26 deaths.",
+      "source_count": 1,
+      "sources": [
+        {
+          "name": "NPR",
+          "title": "Fire breaks out in Chinese traffic tunnel, killing 26",
+          "url": "https://www.npr.org/2026/12/06/g-s1-157722/fire-breaks-out-in-chinese-traffic-tunnel-killing-26"
+        }
+      ],
+      "rank": 10
+    }
+  ]
+}
