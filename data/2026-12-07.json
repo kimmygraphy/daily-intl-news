@@ -1,0 +1,270 @@
+{
+  "date": "2026-12-07",
+  "crawled_at": "2026-12-07T22:05:26+09:00",
+  "feeds": [
+    "BBC",
+    "Reuters",
+    "AP",
+    "NPR",
+    "NBC News",
+    "DW",
+    "The New York Times"
+  ],
+  "items": [
+    {
+      "headline": "Gadi Eisenkot set to become Israel's next prime minister",
+      "summary": "Israeli former military chief Gadi Eisenkot announced he has formed a new government and is working to gather coalition support to unseat Prime Minister Benjamin Netanyahu.",
+      "source_count": 6,
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM",
+          "url": "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "AP",
+          "title": "Israel’s Eisenkot says he has formed a new government for parliament approval",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQdENRT3pKN2RXUmxlRzFHaDN4WUU4SDRLekhZWkhpWUM0bGVMeXUyZnp3c0xGNGwyLXBxMUNLZWV1UzFlQnRCTmN5LTBUT1VMdUREbXFvdnJUdFNIY2pKVjNKbElMcHRZUWNaMXl6QW05bEN2NVd2N3NDVUl1YlN5Ym42dHRPMUlWdFRtRlFaRkx5b2xaMWdRZWY5LUtCU1dHYUZCX3pyRm94aUdvZzFtazlEakQ?oc=5"
+        },
+        {
+          "name": "NPR",
+          "title": "Gadi Eisenkot set to become Israel's new PM. And, Chuck Schumer won't seek reelection",
+          "url": "https://www.npr.org/2026/12/07/g-s1-157811/up-first-newsletter-gadi-eisenkot-israel-chuck-schumer-government-shutdown-nvidia-mike-waltz"
+        },
+        {
+          "name": "NBC News",
+          "title": "Israel’s Gadi Eisenkot Moves to Oust Benjamin Netanyahu",
+          "url": "https://www.today.com/video/end-of-benjamin-netanyahu-era-looms-in-israel-274763845711"
+        },
+        {
+          "name": "DW",
+          "title": "Gadi Eisenkot: A former IDF general and Israel's next prime minister",
+          "url": "https://www.dw.com/en/gadi-eisenkot-a-former-idf-general-and-israel-s-next-prime-minister/a-80119153?maca=en-rss-en-all-1573-rdf"
+        },
+        {
+          "name": "The New York Times",
+          "title": "Eisenkot Faces Battle to Get Israel’s New Government Over the Line",
+          "url": "https://www.nytimes.com/2026/12/07/world/middleeast/israel-eisenkot-netanyahu-government-knesset.html"
+        }
+      ],
+      "rank": 1
+    },
+    {
+      "headline": "Chuck Schumer announces retirement from US Senate",
+      "summary": "Senate Democratic leader Chuck Schumer announced he will not seek reelection in 2028, ending his nearly 50-year political career.",
+      "source_count": 5,
+      "sources": [
+        {
+          "name": "AP",
+          "title": "Senate Democratic leader Chuck Schumer won't run in 2028, ending a career that's shaped his party",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPVFhvaXhBd3BJTURkUlZ5cE4zOE1IbmVBWmFINzNsV2JMb1V2UGFQbk9CNms1YVVPY2hzWF85M2MteTF4TEhnX2ZqOHg3V0g4ZnQ4eWNMY3UzcTN6Z3NGU2gwZkNoaGVfUC1WUW84VWJ2YmtuQ0Fpajd4NFN5N3o5Vl9kUEZDU2t3eUE?oc=5"
+        },
+        {
+          "name": "NPR",
+          "title": "Gadi Eisenkot set to become Israel's new PM. And, Chuck Schumer won't seek reelection",
+          "url": "https://www.npr.org/2026/12/07/g-s1-157811/up-first-newsletter-gadi-eisenkot-israel-chuck-schumer-government-shutdown-nvidia-mike-waltz"
+        },
+        {
+          "name": "NBC News",
+          "title": "Sen. Chuck Schumer to Retire in 2028 After Nearly 50 Years",
+          "url": "https://www.today.com/video/sen-chuck-schumer-retirement-sets-up-succession-battle-274763845676"
+        },
+        {
+          "name": "DW",
+          "title": "Chuck Schumer to retire from US Senate in 2029",
+          "url": "https://www.dw.com/en/chuck-schumer-to-retire-from-us-senate-in-2029/a-80153184?maca=en-rss-en-all-1573-rdf"
+        },
+        {
+          "name": "The New York Times",
+          "title": "For American Jews, Chuck Schumer Leaves a Proud and Complex Legacy",
+          "url": "https://www.nytimes.com/2026/12/06/us/chuck-schumer-american-jewish-legacy.html"
+        }
+      ],
+      "rank": 2
+    },
+    {
+      "headline": "Tesla and SpaceX call off merger talks over valuation",
+      "summary": "Elon Musk's Tesla and SpaceX ended discussions about a potential mega-merger due to disagreements over valuation.",
+      "source_count": 4,
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
+          "url": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Reuters",
+          "title": "Tesla, SpaceX call off merger talks over valuation deadlock",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTW1FcjQ2X05zd2t2bWJFTnBmNzRtYkFUcWVQeDEtaW5yNElTQlhZNjFjV29RR01pSFlTNEJ5VUVCRkotVk82aWlqOFN5a1FEeWhaNURibDhINEVITF9ZRnJvYVM2TEZLSDVzcDlMRlhHc1F0T1otNVhncDZpNGJ6QzhwdEctcTdEdFRUS256emhuQQ?oc=5"
+        },
+        {
+          "name": "NBC News",
+          "title": "Tesla and SpaceX end talks over merger that would’ve resulted in largest deal ever",
+          "url": "https://www.nbcnews.com/business/corporations/tesla-spacex-end-merger-talks-largest-deal-time-rcna613248"
+        },
+        {
+          "name": "The New York Times",
+          "title": "Tesla and SpaceX Abandon Merger Talks",
+          "url": "https://www.nytimes.com/2026/12/07/business/tesla-spacex-merger-talks-musk.html"
+        }
+      ],
+      "rank": 3
+    },
+    {
+      "headline": "Thomas Begay, last Navajo Code Talker from WWII, dies",
+      "summary": "Thomas Begay, one of the last surviving Navajo Code Talkers from World War II, died at age 101.",
+      "source_count": 4,
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "One of last WW2 Navajo Code Talkers dies",
+          "url": "https://www.bbc.co.uk/news/articles/cqvg20m43ld3o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "AP",
+          "title": "Thomas Begay, one of the last surviving Navajo Code Talkers from World War II, has died",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxORzVXNDVzQWRoXzBlRVJELXp0NUE4cWp4WjktaUdVYzhKcndlMFF1Y0kwX1ROY213TVZ4ZndoR0czVF9XRnZQeDNWUk0wSVJXamNDYVU5VUxpd0FrUGxyczdTMzRDem9GNkRucjJDdm9WY1VBT3dGbHd5SDgyUjZTMU4zWmU4MXcweG1ZSUE2MkktYWpDR0xQUW81cFQ?oc=5"
+        },
+        {
+          "name": "NPR",
+          "title": "Thomas Begay, one of the last surviving Navajo Code Talkers from WWII, has died",
+          "url": "https://www.npr.org/2026/12/07/nx-s1-6067814/thomas-begay-navajo-code-talker-obit"
+        },
+        {
+          "name": "The New York Times",
+          "title": "Thomas H. Begay, Who Used Navajo to Help Win World War II, Dies at 101",
+          "url": "https://www.nytimes.com/2026/12/07/obituaries/thomas-begay-dead.html"
+        }
+      ],
+      "rank": 4
+    },
+    {
+      "headline": "US F-16 mistakenly shot down near Iran by own side",
+      "summary": "A US F-16 aircraft crashed near the Strait of Hormuz after being incorrectly targeted by another American aircraft.",
+      "source_count": 3,
+      "sources": [
+        {
+          "name": "Reuters",
+          "title": "Another American aircraft brought down US F-16 jet near Strait of Hormuz, US military says",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPVzVVcGFqTmltRmM3UnN1eEZyYVhLUlRaLVUtamtsNWJ5SGFPZjk0NlZwdG1YWDJ5WEdNZXJtLW9zX3c5NjBQMFc3bHpIbWhjQU9IeUF0dnZHN1BYN1FEekU3RGJIdzJZQkVMQVctMWdPTVM1MDBvSFpDMGJDVXo2YzQ0WTExdmtvQVlQQ3Y0TTVLcU15ODBmLXY2WlRURGMwc05oa2plT2tqMlJtdHAzS3FOUVlROW5vMlppcGxONWNBNU80OV83d1Fhc0hlenBP?oc=5"
+        },
+        {
+          "name": "AP",
+          "title": "F-16 crashed in the Middle East after ‘incorrect targeting’ by another US aircraft, military says",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPdW13dmkwQ0xGWl81SlRTMXZxZmVnTGhoTy1mTXJsWWwyaUI0alZUMmFGR1kyMU50OFpoenhibTJSWElKTE9TMHV1bUdFcElGWUEzQTlsaEhqNlZEYm9NLW1kUlltUGFkSjRNWVVXZjRGNGxMYURXbnFPS1cxVF9CTDJURVJXRF9VeEdjd0c1RWVlLW8?oc=5"
+        },
+        {
+          "name": "DW",
+          "title": "US F-16 downed near Iran mistakenly targeted by own side, US says",
+          "url": "https://www.dw.com/en/us-f-16-downed-near-iran-mistakenly-targeted-by-own-side-us-says/a-80154172?maca=en-rss-en-all-1573-rdf"
+        }
+      ],
+      "rank": 5
+    },
+    {
+      "headline": "Wall Street launches 23-hour-a-day trading session",
+      "summary": "US stock markets began overnight trading, extending trading hours to nearly 24 hours daily.",
+      "source_count": 3,
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "New 23-hour-a-day Wall Street trading kicks off",
+          "url": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Reuters",
+          "title": "Morning Bid: Great, now we have to watch Nvidia 23 hours a day",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9pMVZfY29yYzNodGpEYXRVVF85TE52LXRSRURtdmVoVGpmNnotSXFJSzdtX3YweDdrZ0VLUG1mLUNvY1lURW5ZdUc4QzkyU2x5Ri15cVp1Q21ub3BUeGoyZWNxV0dqeHl3VVBtaVlJVEVubGc2QUR0R2IzdXJVc3M?oc=5"
+        },
+        {
+          "name": "AP",
+          "title": "US stock markets to launch overnight trading late Sunday",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZnRTRGpHZUN2TUhuQ3lmZWJuZ2FpTUNNMDh2cDRuRXVXTnUyNnh1NVJaMDU5WXJHbDZ5Wi1sWGRPVjdHR1c4MmYzaDMySDNDS0dseW1UZXM4Q0pqdkZrV2hLRFR3NGd0TWpacXFKenBhd0lJZWVhTGFHeDJKdWhoakJWRm1FR0NvLW41eno2SnR1TExDSVI1WXVR?oc=5"
+        }
+      ],
+      "rank": 6
+    },
+    {
+      "headline": "Zelenskyy meets UK leaders to strengthen Ukraine cooperation",
+      "summary": "Ukrainian President Volodymyr Zelenskyy visited London to meet with UK officials and discuss strengthening bilateral cooperation and ending the war with Russia.",
+      "source_count": 3,
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "PM calls for end to 'brutal' Ukraine war ahead of meeting Zelensky in London",
+          "url": "https://www.bbc.co.uk/news/articles/cwm2m90e470zo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Reuters",
+          "title": "In London, Zelenskiy says Russia wants to destroy UK's financial centre",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQMGlFUkNnQkxfcmNPVHJzYzVIMXVGN1ZVZlFxZ1pwZjBVRXVBYTd1cE11dDNvRngxYUJuRVYwaHZJVmJvS3ZHV2ZRRkh0cUJDem9nNDRHZkdlN1A1Z3pHbjJRTFA1UTFmcHpVWlRicFE4Z3lFYXlKelJwaHpUTm5pUWQ3QjU4VDBvUW94WW1Nb3NxcE1xc1Y1bnFmbEE1ZTRhU19Sc05OUjZPWDZYQWN0UTQ4UXdYRnM4NmNhblFqRQ?oc=5"
+        },
+        {
+          "name": "DW",
+          "title": "Ukraine: Zelenskyy to meet with UK's Andy Burnham in London",
+          "url": "https://www.dw.com/en/ukraine-zelenskyy-to-meet-with-uk-s-andy-burnham-in-london/live-80155178?maca=en-rss-en-all-1573-rdf"
+        }
+      ],
+      "rank": 7
+    },
+    {
+      "headline": "Violence in Somalia's Baidoa kills dozens in renewed fighting",
+      "summary": "At least 40 to 80 people were killed in renewed fighting and military operations in the Somali city of Baidoa.",
+      "source_count": 3,
+      "sources": [
+        {
+          "name": "Reuters",
+          "title": "At least 40 killed in renewed fighting in Somali city of Baidoa, residents say",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOS2FsVW1vNlduRmxnblZPdkxxekZVc0dLd1VsM0F5WFBZOTZTQUE0ek52QTYyZ2tnOG02YlVvd3EzQUxpQ0JMT2lzaEhnRTk2SnBueERGeTk3b19CNVNUS2ZhSGRzY2JZRUx4REtIZ1BNUTNrdmh0bUVjWUZvZTE5TlRmcnB6ajhrYXBlYXc4YmtGbEdYNXNTdy1KXzVJai1vUWZfQnExa3lZWFZyd093?oc=5"
+        },
+        {
+          "name": "AP",
+          "title": "Hospital hit as fighting in Somalia’s Baidoa kills 1 and wounds 28",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZFAyUkFBX2FKOWhwRy1WbUlCb2R1TXBnWFFaeUlMbXJTaUYweWpVUks5VmxvdWp4YWFISEc0eW9MMFQzbF9NbG4zOWJTbHFlN3loR0J1eHByZ0doMUZjSFAtSHI1d2JvenFxOHhQN2pKXzNuY0ZfSWZSbF9VRGRnTDBTTTRwUFNyblNMdmhIZURMVjEyMXk4enQtMUV5RGJw?oc=5"
+        },
+        {
+          "name": "DW",
+          "title": "Nigeria: At least 80 killed in attacks in Plateau State",
+          "url": "https://www.dw.com/en/nigeria-at-least-80-killed-in-attacks-in-plateau-state/a-80153240?maca=en-rss-en-all-1573-rdf"
+        }
+      ],
+      "rank": 8
+    },
+    {
+      "headline": "Ukraine's battlefield losses fell 25% after reinforcements",
+      "summary": "Ukraine's military commander reported that troop losses decreased by a quarter after implementing reinforcement changes while holding back Russian advances.",
+      "source_count": 2,
+      "sources": [
+        {
+          "name": "Reuters",
+          "title": "Ukraine cut troop losses by a quarter while holding back Russia, commander says",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOWDFWS0padlFuMjlCVGJUQS0xRHpQcUNNbU5PRldQME95NHZzQ0FGcmkzR21RdklhcmduVlJIZVhRQXM1cm9zR1VWV0ZQYlNtbXljSU1jajgyclQxeEI0SzV1TWlTOXZrczFYUkJ5R0NOWkg5UUdLblpVU254U3pWNDVwN0ZxWjc1Y0NyeW9wNy1MY1hWZDRZUXJCWThjRWp2N0lVWXVlZ1AyREViSjM2YTMzQlBnZG9LN0g4cWRydG52S3R2dEZoaDM3ZU9lRWtlZnlkcFpn?oc=5"
+        },
+        {
+          "name": "AP",
+          "title": "Ukraine’s battlefield losses fell 25% after reinforcement changes, army chief says",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNTk04UkZwUkU3cTZlQ3Q3aDBCWVMyTjdwMThaQnBfLXRNQndtZHRfb1puOUpMdEFXWU9vbVl2RnhSQmhiNnFHSGM5eGxvOGxCM19QU1c1V0RkNHZHcnRDSmJEZXpCbzZoT1J2blNiU3R0N3oycHZZUkNBcXpqMnJHMm1aWElqbHRqcUFnRHpHSUpMVm9MdnNVOTR0S0RVODg?oc=5"
+        }
+      ],
+      "rank": 9
+    },
+    {
+      "headline": "Houthis attack Saudi Arabia skyscraper in escalating violence",
+      "summary": "Iran-backed Houthi militants attacked a skyscraper in Saudi Arabia's capital as regional tensions continue to rise.",
+      "source_count": 2,
+      "sources": [
+        {
+          "name": "AP",
+          "title": "A skyscraper in Saudi Arabia’s capital is hit by Iran-backed Houthis as regional tensions rise",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNeGxJWUF1S3NDSmlvTUUyNV9CclY5T2NOTFl4RlB0eldEXzA2bmM5bW4xckdGYlBzbkpqMl80NE9ha0h5VFRxeHE1RUJIUmhIazVEeGJMcVg0MGQwVFVVOUJmR2dSXzdyTFlsbHJtR0RNUDhTSnZtbFB4OVJxMWQtOE5icU1BV1ZHb3dHVGxadVEtR0tCUkE4WHpZeHNmbEVfZjVyNFRTaw?oc=5"
+        },
+        {
+          "name": "NPR",
+          "title": "A skyscraper in Saudi Arabia's capital is hit in attack claimed by Iran-backed Houthis",
+          "url": "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis"
+        }
+      ],
+      "rank": 10
+    }
+  ]
+}
