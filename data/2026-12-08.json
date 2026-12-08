@@ -1,0 +1,275 @@
+{
+  "date": "2026-12-08",
+  "crawled_at": "2026-12-08T22:05:22+09:00",
+  "feeds": [
+    "BBC",
+    "Reuters",
+    "AP",
+    "NPR",
+    "NBC News",
+    "DW",
+    "The New York Times"
+  ],
+  "items": [
+    {
+      "headline": "Far-right party leads German state government for first time since Nazi era",
+      "summary": "The far-right AfD party won leadership of Germany's Saxony-Anhalt state, marking the first time a far-right party has led a German state since World War II.",
+      "source_count": 7,
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Far right takes power in German state for first time since World War Two",
+          "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Reuters",
+          "title": "Far-right candidate becomes premier in Germany's Saxony-Anhalt",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUkJqeUR3LWNiN0N2Uno0UHNIb1R2NHdrcEJwVDhGQWZOOGJUOWJQVy1oaGhXN1JTX3Y3cU12ay1rVmw2V0E3UVp2dm9WVmsyTF9KaERrUWxiaURRMTYxbFlST2VON1dma19WeUpmQlZ4Rk82emg1V2tRVndWbFNIV2kxS0YyLUNqdTFRV0pfRzVIYWZfcDdqc3FMd2h1YUFBYkhFVEI3OVVKZ1E?oc=5"
+        },
+        {
+          "name": "AP",
+          "title": "A far-right party will lead a German state for the first time since the Nazi era",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZks0b3JXOUY4QzZyMHNfZTB2RTBiQlBnWHA1dDBzeVVjT2NINHVzWkdaNmYtdnN0VnBSd0lrb3hTclZsYlkxR0xvWVlEdHdqalRjWDhJTTZXRTg4bjlnRjhkYnNFN0FXV1J5aGZLdkR0bUZPQTJPLXV4ejBpektGb1B2RExCWjBHcEpha19kdjhWX2hRTlo4Q2ludUFxS2tkaGtUX2ZXX1I?oc=5"
+        },
+        {
+          "name": "NPR",
+          "title": "A far-right party will lead a German state for the first time since the Nazi era",
+          "url": "https://www.npr.org/2026/12/08/g-s1-158050/germany-far-right-party"
+        },
+        {
+          "name": "NBC News",
+          "title": "German state elects first far-right premier since World War II",
+          "url": "https://www.nbcnews.com/world/germany/alternative-for-germany-afd-win-far-right-state-government-wwii-rcna613455"
+        },
+        {
+          "name": "DW",
+          "title": "Germany's AfD becomes first far-right party to lead a state since WWII",
+          "url": "https://www.dw.com/en/germany-s-afd-becomes-first-far-right-party-to-lead-a-state-since-wwii/live-80147209?maca=en-rss-en-all-1573-rdf"
+        },
+        {
+          "name": "The New York Times",
+          "title": "The Far Right Took Power in Saxony-Anhalt. This Is Its Plan.",
+          "url": "https://www.nytimes.com/2026/12/08/world/europe/afd-saxony-anhalt-far-right-germany.html"
+        }
+      ],
+      "rank": 1
+    },
+    {
+      "headline": "Nvidia's top lawyer reveals non-public agreements with China on chip technology",
+      "summary": "Nvidia's chief legal officer testified to Congress about non-public conditions and agreements the company made with China to sell advanced technology.",
+      "source_count": 5,
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Nvidia made 'non-public' agreement with China, top lawyer tells Congress",
+          "url": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Reuters",
+          "title": "Takeaways from Nvidia lawyer's testimony on China chip sales",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNclNLckZyVHhYbU5rVWVPNjFVNWYtbXA4VW1xUGdDNnRPeGJCTElWWEpvSG1YNHhDRDJLLTk3OWVxRFg5QS1uWDJMUFFFZ0laeGFuVVRyOERRN3cwd0cxU19vaHVBcV9WSWtKZ01mNGhiUEVEVXZORUF1Nmdha0xYRHpPaTBzQi1aVl9Qa01MSzNwbEpSU2VVOFl6MVlTWW5G?oc=5"
+        },
+        {
+          "name": "AP",
+          "title": "Nvidia agreed to ‘non public’ conditions with China to get key technology, testimony shows",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPOUhCU2hGa1gxM3N1OE9QNG9yYjNZc19MdC16dUI3OUpaN1QtTXFRRWQwZ0lmQkRhTm9uU0xSdXlhVzVONlJ3Z00ya092UEctaXRoSng1Uk0wYnNOcHZmdjBiRWtfWDljb1hPX0h5Mk03a250eWtmRWV1YWVsejZxQk5DWmp3YnppMGFUYVMxZV9qQQ?oc=5"
+        },
+        {
+          "name": "NBC News",
+          "title": "Nvidia’s top lawyer told lawmakers he can’t explain why Jensen Huang took personal devices to China",
+          "url": "https://www.nbcnews.com/business/corporations/nvidias-top-lawyer-dont-know-jensen-was-thinking-taking-devices-china-rcna613331"
+        },
+        {
+          "name": "The New York Times",
+          "title": "Nvidia’s Top Lawyer Says He Wonders if Affair Colored Jensen Huang’s Decisions",
+          "url": "https://www.nytimes.com/2026/12/07/technology/tim-teter-nvidia-lawyer-testimony.html"
+        }
+      ],
+      "rank": 2
+    },
+    {
+      "headline": "Pentagon prepares to halt Ukraine aid and withdraw troops if government shuts down",
+      "summary": "The Pentagon is preparing contingency plans to halt aid to Ukraine and reduce US military presence in Europe if the US government fails to reach a budget agreement.",
+      "source_count": 4,
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+          "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Reuters",
+          "title": "Pentagon readies Ukraine aid halt, European troop drawdown if no budget deal in Congress, memo says",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPSndyRHM2VllvM1VBNGFHSHJELTNHTDBmSENlUENreUJSRHl5QTFzdXliUFFmNDFVeTJ5ZW5IY3V1WjVLNVgxZXRfU0ZUYU5yWEJFUzYyQkN0V0Z6eW01RUJGa2dUU3JlOXZxTU1ldjFYdFNyQ3pMQkxQT3RNcmUxcUFrRXc2ajZJa19vbkdBMUt4U1lyVlJaakxBMkY0MXpQd1lpRGZUM2UyWnVlUVZMUVFyOE90Z3FVb1ltRTlsVDRBdw?oc=5"
+        },
+        {
+          "name": "NBC News",
+          "title": "Trump threatens to pull troops, Ukraine aid if Congress doesn’t avoid government shutdown",
+          "url": "https://www.nbcnews.com/world/ukraine/trump-threatens-pull-ukraine-aid-government-shutdown-rcna613445"
+        },
+        {
+          "name": "DW",
+          "title": "Trump threatens Ukraine aid cuts if US government shuts down",
+          "url": "https://www.dw.com/en/trump-threatens-ukraine-aid-cuts-if-us-government-shuts-down/a-80163841?maca=en-rss-en-all-1573-rdf"
+        }
+      ],
+      "rank": 3
+    },
+    {
+      "headline": "NASA's Roman Space Telescope releases first images of the universe",
+      "summary": "NASA published the first images captured by its new Nancy Grace Roman Space Telescope, revealing unprecedented views of the cosmos.",
+      "source_count": 4,
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Nasa publishes first images of the Universe from new space telescope",
+          "url": "https://www.bbc.co.uk/news/articles/cq782zn2p104o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "AP",
+          "title": "First pictures from NASA’s Roman Space Telescope reveal the vast beauty of the universe",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQaU1MVjF1SkF0TVhsMVBVTEg2TUlEd09jX0JBbUxNRjVBOC1qY3MycVRIS2dVMTJteWpRQzZyMm5WQ0wwYU9UN3VsMV9kY2pnbExoY0xUdzRNbmgwN3k5YzJScVdCRE8zQTlTN2Q2WWJ5aXJUZ0hiWUdmdk9hTEk1VjZ6UnRiaTlZdk8xdFdwc1I2QkU4NUs0?oc=5"
+        },
+        {
+          "name": "NPR",
+          "title": "First images from NASA's Roman Space Telescope capture the universe like never before",
+          "url": "https://www.npr.org/2026/12/07/nx-s1-6062505/nasa-roman-space-telescope-first-seven-images-cosmos"
+        },
+        {
+          "name": "NBC News",
+          "title": "See the long-awaited first images from NASA’s Nancy Grace Roman Space Telescope",
+          "url": "https://www.nbcnews.com/science/space/nasa-images-nancy-grace-roman-space-telescope-rcna610088"
+        }
+      ],
+      "rank": 4
+    },
+    {
+      "headline": "Supreme Court hears cases on voter registration and transgender youth policies",
+      "summary": "The Supreme Court heard arguments on Arizona's voter registration citizenship requirements and Washington state's transgender youth support laws.",
+      "source_count": 4,
+      "sources": [
+        {
+          "name": "AP",
+          "title": "Supreme Court weighs whether parents can challenge Washington law intended to help transgender youth",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOcDRyZnlUZTlnT2pjNWxqTTNLR2lUQ1NNYzlnU0lsZHZNQnFVaE96SWhuS3JwN2lncUVNVFFxTlBmLThQaGNDdDhua0lMNmNtMWNHUW16UkFjVG9aYndsVFdybWdWbXBvVUVKTmNqRGRHRkJ2SUQtX1ZJY08wNXBOTUgwR0dOOTcxMkprYVRldWNEOXB3c1dQSmt6QllEak03b0JMZUg0aXpOYU9LaTVBTjZzR1FYTzZfSVE?oc=5"
+        },
+        {
+          "name": "NPR",
+          "title": "A Supreme Court case tests the limits of a state's power over voter registration",
+          "url": "https://www.npr.org/2026/12/08/nx-s1-6065568/supreme-court-rnc-mi-familia-vota-republican"
+        },
+        {
+          "name": "NBC News",
+          "title": "Supreme Court weighs proof of citizenship to register to vote in Arizona",
+          "url": "https://www.nbcnews.com/politics/supreme-court/supreme-court-weighs-proof-citizenship-register-vote-arizona-rcna610229"
+        },
+        {
+          "name": "The New York Times",
+          "title": "Supreme Court to Hear Challenge to Arizona Voter Registration Laws",
+          "url": "https://www.nytimes.com/2026/12/08/us/politics/supreme-court-arizona-voter-registration.html"
+        }
+      ],
+      "rank": 5
+    },
+    {
+      "headline": "Ethiopian runner Frehiwot Gesese found killed at home, husband named suspect",
+      "summary": "Ethiopian athlete Frehiwot Gesese, age 20, was found dead at her home with her husband named as a suspect in her death.",
+      "source_count": 3,
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Ethiopian athlete Frehiwot Gesese found killed at home",
+          "url": "https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Reuters",
+          "title": "Ethiopian runner Gesese dies at 20; husband named as suspect",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbGRvbTlybi1FMWZyOWZIcmNVczJieXMxX20zeW5mdVB5a29IaVhmVGZxcEVvcVQ4QTlTMkV1X2U0eHhhcDFLbERkMVhtVUVuSDBoa1lsSFlxM2QyamtzNVN4RWk4b3RmYzFxb29pY0VvUUlIWEIxaVBJY2hWampRU2hsZ2kyQnJpVnNBUVR5cndPSk5WdmZYODNLOUo?oc=5"
+        },
+        {
+          "name": "DW",
+          "title": "Ethiopian athlete, 20, dies with husband named as suspect",
+          "url": "https://www.dw.com/en/ethiopian-athlete-20-dies-with-husband-named-as-suspect/a-80166772?maca=en-rss-en-all-1573-rdf"
+        }
+      ],
+      "rank": 6
+    },
+    {
+      "headline": "Pakistan attacks Afghan site after terror attack kills workers at mine",
+      "summary": "Pakistan conducted military strikes against targets in Afghanistan in response to a terrorist attack that killed Australian and South African workers at a Barrick gold mine.",
+      "source_count": 3,
+      "sources": [
+        {
+          "name": "Reuters",
+          "title": "Pakistan says it killed dozens in Afghanistan after Barrick mine attack",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOTmQzaTEtcnVJQm1YUGpNVjVoVGpicFk1OXM5Y3Aya05CTFZuY29qNTFEOWFnWXpWVlV5RmVWbEdfczB1WXI2UmJWSlhyWTA3YmlSdGw4dTJwN19oVW80V2MtMXJiYkxPb2pfV1VnV29QaFJ2T3JzeWJTNjVyT0I0UU5QOXA1UFZEc3pZS2xFYjJzUjI2STRuLWZTMzhVOWNHNDJYQnphdVlWLWpSZkZOa3RXMGVMUERtOHVzcGozUkhRakZtVEx6S3RGeFhOWW50?oc=5"
+        },
+        {
+          "name": "DW",
+          "title": "Pakistan attacks Afghan site after terror attack on mine project",
+          "url": "https://www.dw.com/en/pakistan-attacks-afghan-site-after-terror-attack-on-mine-project/a-80166675?maca=en-rss-en-all-1573-rdf"
+        },
+        {
+          "name": "AP",
+          "title": "Pakistanis hold candlelight vigil for Australian and 2 South Africans killed in mining camp attack",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcm1za0JqV2VUWHBYenhCaDBkTmtrYWpxek9jdTVyUko4a0lBdlVERjNUWGZHajJ5dFl0VEQ5S3FsV1lvdF9JS3d1N3ZfOHNBNTJfVnktbEZrb244aEdRS1Q5aHgyeTZxYmNheG5TQ2I3Q1dkUnlSbU5PczYtaXdsMC1RSzU0NkUzdU54dVF5VkVfQXl4c3hHbnNxR3ZMdmNoblF4UzZZVHVfUkxLSzRWd2M0NHYzSWpH?oc=5"
+        }
+      ],
+      "rank": 7
+    },
+    {
+      "headline": "China's record trade surplus raises stakes for Xi-Trump negotiations",
+      "summary": "China posted a record trade surplus in November with soaring exports, increasing pressure ahead of potential negotiations with the Trump administration.",
+      "source_count": 2,
+      "sources": [
+        {
+          "name": "Reuters",
+          "title": "China's $1.16 trillion trade surplus raises stakes for Xi-Trump summit",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcjNFU0hLaVd4VWFkRjhKMWlkUExQRlQ4XzFMV0ViZVdvMEhZRFJkejRheFp4N3JBbW9NSUJyNzZtQlVCdld0clFnVXdKWm5MeE9vN1N5c0ZvWUxyRUFmaHpPS0pVSWw0eXFyY08xS2RrU3FEUlRwajduWmF0R2NuWG1IT2VqQkZ2dEtTcGI0S1U0aFBRdEhyWUdKSi1oUGhSWE1OVDNKSXBoYjZablE?oc=5"
+        },
+        {
+          "name": "AP",
+          "title": "China’s trade surplus is on track for a record year as November exports soar",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUmNzaEV3Vjc4c1VONU5xZ0JhdUlpb25PM2JZaUN3c2RqZFhQcmxfa28waVNZNVhvQ0lvQlhOZTJwX00yeVZmenRaUXk5akY2N19TODZlRUdzYnR0TGJ5S0FvMm1uUlpVT1E1WkZQMDJITXQxMmZyY0JQaWdCT29Uc0cxNFFzQzZPNndPZVpoS2JqaFE3REgtbw?oc=5"
+        }
+      ],
+      "rank": 8
+    },
+    {
+      "headline": "Britain pledges more long-range missiles to Ukraine as Zelenskyy visits",
+      "summary": "British officials announced additional long-range missile support for Ukraine during President Zelenskyy's visit to the country.",
+      "source_count": 2,
+      "sources": [
+        {
+          "name": "AP",
+          "title": "Britain to give Ukraine more long-range missiles, Burnham says as Zelenskyy visits",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQRF9HRjIzN283ZDBySW1vQUVVcm9OUUd1SVIyaTNhTGxCR2haQnliQmhBb01OTlpKaXBfN3VTMTlqcENZTF8zS1EwQVNZLUxWYVBlaWJ3V1hBTDJ4LWprVWYxeHBXa2sxM3hQeEhQYXJNNHNUTFVQVEI0ZUNpSWF6U3g2ZWNtdDFhODQtYjAwWVhWSmFPWFVqNklwZHhyazg?oc=5"
+        },
+        {
+          "name": "NBC News",
+          "title": "Britain to give Ukraine more long-range missiles, Burnham says as Zelenskyy visits",
+          "url": "https://www.nbcnews.com/world/united-kingdom/britain-give-ukraine-long-range-missiles-burnham-says-zelenskyy-visits-rcna613414"
+        }
+      ],
+      "rank": 9
+    },
+    {
+      "headline": "Cyberattacks hit major retailers across Australia and South Africa",
+      "summary": "Australia Post, Woolworths, and South Africa's ports operator suffered cyberattacks exposing customer data and disrupting operations.",
+      "source_count": 2,
+      "sources": [
+        {
+          "name": "Reuters",
+          "title": "Australia Post says hack exposes data of 5 million customers",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPb3Z6VVdzZ1Z1NFlYNzVjOHBfVGYzdHJVY2lHRVFEdWtqYTh2WWgwcjRCenh4NXQ0bThZcWxZUlBWc2xmRmludXd6WlZVT2QzQ1RXc01MV2toOXR1ZlNjWjk5NWhqeUZ5a1FsNHBhRk12aGw5eUo1dk9TbGxkVVh5LVh2NVFaUmRxZnpGNlZPUjVfaXJMclJ2SFRXWmZlOTNzQ3dmOWRhWm5VdmtHMVlJ?oc=5"
+        },
+        {
+          "name": "AP",
+          "title": "South Africa’s ports operator races to restore container terminal operations after cyberattack",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOLUlUYXlRTlVNa3gwSHV5R3dETkNScEFLbVZvREx5MmY1SkJabEc4Z0d2emhzaHk2NURiX0dFQl9LMk9aM0IyV1lGekxxRy03UGpkOF9yYlZ1OHlXTjZ6VWRGRTNBMW1sU2Y4emR5TDIyWExxTHVMMWs2d0QyNm1RdmlITXRVcXRHZE1MWmdyaVVTbHJaanZ0eFJIQzFPVGk2ZmpRQUtmQlpwUkk?oc=5"
+        }
+      ],
+      "rank": 10
+    }
+  ]
+}
