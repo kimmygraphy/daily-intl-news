@@ -1,0 +1,255 @@
+{
+  "date": "2026-12-09",
+  "crawled_at": "2026-12-09T22:05:35+09:00",
+  "feeds": [
+    "BBC",
+    "Reuters",
+    "AP",
+    "NPR",
+    "NBC News",
+    "DW",
+    "The New York Times"
+  ],
+  "items": [
+    {
+      "headline": "Houthi attack on Saudi Arabia's Kingdom Tower injures 13",
+      "summary": "Iran-backed Houthi rebels struck a skyscraper in Riyadh, causing injuries in the second attack on the capital in less than a week.",
+      "source_count": 6,
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
+          "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "AP",
+          "title": "Iran-backed Houthi rebels strike skyscraper in Saudi capital, second hit in less than a week",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOS2ZxQ1dqcWtYTzQ1QUpIaXdCUVVzeDdlMTNLSzZIbTY0cmVDcG9ELXk4TnAycjk2OEF5Z2FmbGtRRWY4SkJxQ2dUYVQyZGVHN1B3SExGQ2lQQzNncWR5NWF5ejBjbThwOGVnU2g4azU2WUJ6d2FwbTZRMzF0VlllZV9yZVl1U2JSLXFvT0JWTm9GVmZEdGcya2liXzVUVERJTE4tVjVTeEZFdw?oc=5"
+        },
+        {
+          "name": "NPR",
+          "title": "Iran-backed Houthi rebels strike skyscraper in Saudi capital",
+          "url": "https://www.npr.org/2026/12/09/nx-s1-6070451/houthi-strike-skyscraper-saudi-capital"
+        },
+        {
+          "name": "NBC News",
+          "title": "Houthi Attack on Saudi Arabia Skyscraper Leaves at Least 13 Hurt",
+          "url": "https://www.today.com/video/houthi-attack-on-saudi-arabia-skyscraper-leaves-at-least-13-hurt-274933317894"
+        },
+        {
+          "name": "DW",
+          "title": "Houthis hit Saudi Arabia's iconic Kingdom Tower, 13 injuries reported",
+          "url": "https://www.dw.com/en/houthis-hit-saudi-arabia-s-iconic-kingdom-tower-13-injuries-reported/a-80174459?maca=en-rss-en-all-1573-rdf"
+        },
+        {
+          "name": "The New York Times",
+          "title": "Houthi Attack on Kingdom Tower in Saudi Arabia Injures 13, Officials Say",
+          "url": "https://www.nytimes.com/2026/12/08/world/middleeast/saudi-arabia-kingdom-tower-houthis.html"
+        }
+      ],
+      "rank": 1
+    },
+    {
+      "headline": "Supreme Court weighs Trump third-country deportation policy",
+      "summary": "The Supreme Court is considering the constitutionality of Trump's policy to deport migrants to countries where they have no ties.",
+      "source_count": 5,
+      "sources": [
+        {
+          "name": "Reuters",
+          "title": "Supreme Court weighs Trump deportations to countries where migrants have no ties",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNbGtiQkZTclkzRWF3eXVxT2FlRVJRcWJ6a05zMWVoTERwMHVZUWoxekNMOFYySjc4Q1dvWEZ5alZVbHpqbHdnQmJubnVoMzFzZ2k5ZlF4bWJWd0NTRXpPaGZGcHhVZU0tbW00VjduZnFFMFdwdDFDTjhPTDdqNnNWdC16NzdhdTBHRGZPMXhNQTFxNmEybjhKSVVMSmMzcVZJaVRNejhRUEFJRjh6N05uZlRuNXlPaHNwR3k4bEVCQnVMMkhpY055YlBn?oc=5"
+        },
+        {
+          "name": "AP",
+          "title": "Supreme Court will consider deportations of people to countries other than their own",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNaWZZbklQLTZfVkpibmxRLVJrUk1RUEZPVmNNVHBRNWFFNnlZUEV0eGhKX1hnX05heTBnUnJTRmhrS0x0TXB5SF8wS09TNHgyQ1ZRNnZsd0dna0pUbDk3Zk9KdFFKMWxMaUQ3bDdZN1FFZjgzMkxxa1I5eG9vV0dqRERpVzVyTm8yV2Q5UlczcW5YZjRqOVNxalFYMlhVSU9yQXJ2anJQRGszWEN6bElmMVp3?oc=5"
+        },
+        {
+          "name": "NPR",
+          "title": "SCOTUS to weigh third-country deportation policy. And, CEO accused of helping Megaspeed",
+          "url": "https://www.npr.org/2026/12/09/g-s1-158286/up-first-newsletter-megaspeed-nvidia-third-country-removals-fed-rates-alexandria-ocasio-cortez"
+        },
+        {
+          "name": "NBC News",
+          "title": "Supreme Court scrutinizes Trump’s policy of deporting people to ‘third countries’",
+          "url": "https://www.nbcnews.com/politics/supreme-court/supreme-court-scrutinizes-trumps-policy-deporting-people-third-countri-rcna610235"
+        },
+        {
+          "name": "The New York Times",
+          "title": "He Invited Neighbors Over to Pray. Now It’s a Supreme Court Case.",
+          "url": "https://www.nytimes.com/2026/12/09/us/ohio-prayer-gathering-supreme-court.html"
+        }
+      ],
+      "rank": 2
+    },
+    {
+      "headline": "Federal Reserve expected to hike interest rates in December meeting",
+      "summary": "The Federal Reserve is poised to announce a rate increase as inflation remains persistent, with policymaker projections to be updated.",
+      "source_count": 4,
+      "sources": [
+        {
+          "name": "Reuters",
+          "title": "Fed poised to unveil rate hike, updated policymaker projections",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNa0RHcS00ZkNJeWRWMlpTN1kzUnpYT1U1WHJtLWtmdDVKcEpyVXl0dk1xUllKajVtMjNhbmI1ZGlWX1RIVEpYQmppWGpVaThGaXQ1aEtKVTdnWG1ONDR0UGJfYmhick56NmZXdHd0OTBCbDFLZnU0aS1ZUDZ4OG1PMnFKUjZqMTFzR3oxdU1saU5mOFJZS1cwWnhFd2liVUhtQXBZT3EzQQ?oc=5"
+        },
+        {
+          "name": "AP",
+          "title": "Fed interest rate hike anticipated with inflation remaining stubbornly persistent",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRXR2YUp5QlBSUElXcVZGb3hTM3lHUlFuSXdfUFhOMlg5LTNpVkFQTEhCMHJ2MFBvYTM0Q2VLUmxfNVlMY2hUQ0hFclpiSXNHejFqTU04YmU5cXBEMXFDY2tHV0RqX3hXc0NHQ19rMThUUXFmUUZiUmlGMVZfN2xGaUdId0ZXZ3JZeEVhYmhyR05UZ0xfMGc?oc=5"
+        },
+        {
+          "name": "NBC News",
+          "title": "All Eyes on Federal Reserve’s Final Interest Rate Decision of 2026",
+          "url": "https://www.today.com/video/all-eyes-on-federal-reserve-s-final-interest-rate-decision-of-2026-274933829900"
+        },
+        {
+          "name": "The New York Times",
+          "title": "What to Watch at the Federal Reserve’s December Meeting",
+          "url": "https://www.nytimes.com/2026/12/09/business/fed-meeting-interest-rates.html"
+        }
+      ],
+      "rank": 3
+    },
+    {
+      "headline": "Anthropic restricts Claude AI from being used for security cracking",
+      "summary": "Anthropic is implementing measures to prevent its Claude AI model from being misused to crack security systems as AI safety concerns mount.",
+      "source_count": 3,
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Anthropic tries to block Claude AI from being used to crack security systems",
+          "url": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Reuters",
+          "title": "Claude helped find dwarf planet candidate, Anthropic says",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUnJiT2p5dlM3cGxvQ3R3S0ZSZTN6dzk4WmJxQkYtT0pQZ0o1NXdCbjhEWml1Ym5FWWMzMUQ1Q0kyZ25NbmVaQTRyYVVud0xoTTlKdlBPZFNOZXBMY1E0Z2JXM0d4ZlAyOE12YmMxYVhEck1rMjJDUFdfbGZZZ3d6R3c3X29SMVhNYm5GSHl5WUJoVmRQN2phY3U3MnA5Y2IxMHc?oc=5"
+        },
+        {
+          "name": "AP",
+          "title": "Anthropic restricts Claude’s cryptography work as concerns mount over AI's rapid development",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRjFnXzlhN2ozM25jaDFzQUtwYWlidlpqcE11R1oyU2RDenE4QWtuUU9MSE02d3dobzJ3dVVNclRkTzBnSlFPVGZKZXJfdmFwT3gwYkNMSHNSenVFRkpNdVZTNFYxUkYxbWRPWS1TdFRnOW8xWW8zUkItN2FKa0F4RFdBdURBNkFLZTB4LVExb2hzTlAtcG80SUxrOWQ3RE1BZG9DOEg2em9PZW8?oc=5"
+        }
+      ],
+      "rank": 4
+    },
+    {
+      "headline": "Iran shuts down public facilities over fuel shortages and flu outbreak",
+      "summary": "Iran has closed public facilities in response to simultaneous fuel shortages and a flu outbreak affecting the country.",
+      "source_count": 3,
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Iran in public shutdown over flu outbreak and gas shortages",
+          "url": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "DW",
+          "title": "Iran shuts down public facilities over fuel shortages, flu outbreak",
+          "url": "https://www.dw.com/en/iran-shuts-down-public-facilities-over-fuel-shortages-flu-outbreak/a-80176996?maca=en-rss-en-all-1573-rdf"
+        },
+        {
+          "name": "The New York Times",
+          "title": "Iran Shuts Down to Contend With Flu and Energy Crisis",
+          "url": "https://www.nytimes.com/2026/12/09/world/middleeast/iran-shutdown-flu-energy-holiday.html"
+        }
+      ],
+      "rank": 5
+    },
+    {
+      "headline": "Australia fines TikTok under new social media ban for under-16s",
+      "summary": "Australia has issued its first fine under new social media legislation, with TikTok penalized for violations of age restriction rules.",
+      "source_count": 3,
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "TikTok first company to be fined under Australia's social media ban",
+          "url": "https://www.bbc.co.uk/news/articles/c64gn0jqnp09o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Reuters",
+          "title": "Australia hits TikTok with first fine over social media ban",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQc2F5eWJpUFZwdzZBaDFlRGZvUjl6OWxJSWdkazJMRmt2czdBeVByOVlSMVVNZFh3RGQ1VTdLQmM1ZE5FOGUzejMzdGg4NGxTa1poaDF3SWNnRS05c0JZdFRpNUJKakthMVRfem5LVXBoNDFhSkhqRkdIaWdZb19RWUJDd3JSYW15VUNsMGhGZnRyc3pxTHg1WEgtd3RuRkVwU2xUTnM2UjJraTNpcE5nZEZFS0I?oc=5"
+        },
+        {
+          "name": "AP",
+          "title": "UK to ban social media for under 16s from May",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNNGs1allBaEhMTVVBdlpPSjlFZ0YwSnU3T2tZQ182NFNIS2FmemxaOTU4cWF4RGdUN2VJNEI4eXZVTjhZWnplN1BhaXNncWUxazVmbTIwdThBZDRYNVVXTmRsSnFscVlYNW5FMUNPV08xUEhUcmVXYTY0WDFmcWFndF91N2k2Rmg3Mklyekd5SVNYbmM?oc=5"
+        }
+      ],
+      "rank": 6
+    },
+    {
+      "headline": "Far-right AfD takes power in German state for first time since WWII",
+      "summary": "Germany's far-right Alternative for Germany party has won leadership of a state government for the first time since World War II.",
+      "source_count": 2,
+      "sources": [
+        {
+          "name": "AP",
+          "title": "What to know about the Alternative for Germany and how it broke the firewall against the far right",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZG5EcHk5VFJoWUtIT01sbGcwUVAxaTJmRm1ZbFlLVF9oU3JfWnpfOUVLWnZ6VTJLZVFEZldHNDNQaUE0RW90VUVoYzlMTXVsWXZTbl84OEUzOG4xRi01aDJpSVR2YlBIaU9QcGVQV2RoM1J4amd3WDhhamhOQUc3ZXBBQUJENEZieVlCZ2NhQnVIcTU2dDNWd1ZCMnB0N3hE?oc=5"
+        },
+        {
+          "name": "DW",
+          "title": "Germany: Merz faces questions after Ulrich Siegmund's victory",
+          "url": "https://www.dw.com/en/germany-merz-faces-questions-after-ulrich-siegmund-s-victory/live-80174550?maca=en-rss-en-all-1573-rdf"
+        }
+      ],
+      "rank": 7
+    },
+    {
+      "headline": "Meta loses EU court battle against targeted advertising ban",
+      "summary": "Meta has lost its legal challenge against an EU ban on targeted advertising, with the court upholding the restrictions.",
+      "source_count": 2,
+      "sources": [
+        {
+          "name": "Reuters",
+          "title": "Meta loses court fight against EU ban on targeted advertising",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxObkNUalkyRDRzSmlQdHZHSU1CT3VfZ0dSY0wtbjdSSVRPRkd1eTVsaVVDbWh0a1ZVTWd3czhoUWMtS001QTVDQ2pBZ2V3MTI1SkF3LVR5VGY1dFdqOEJkNk1yWFJBRmRtTnc1VG8zMERTTDdFdHVQQ016R05kZlZqaDlESVdXS0hhWTdtanlqbEJ6el8yVzFQWS1PaXJZd0dvYXd2YlBIV2RIVEd2RW14WDNZRmx5Ni1NZG1HVTVXSk5LT1BkV3ZV?oc=5"
+        },
+        {
+          "name": "DW",
+          "title": "Meta loses appeal against EU's ban on targeted advertising",
+          "url": "https://www.dw.com/en/meta-loses-appeal-against-eu-s-ban-on-targeted-advertising/a-80179087?maca=en-rss-en-all-1573-rdf"
+        }
+      ],
+      "rank": 8
+    },
+    {
+      "headline": "AOC announces 2028 Senate campaign, forgoing presidential run",
+      "summary": "Alexandria Ocasio-Cortez has announced she will run for Senate to replace Chuck Schumer rather than pursue a presidential bid.",
+      "source_count": 2,
+      "sources": [
+        {
+          "name": "AP",
+          "title": "AOC isn't running for president. Which other Bernie Sanders loyalists are stepping into the void?",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWFowTUJndV9wb1NDOGkzYVZueHNCR2d5cEY5enlYWVoybm9MSmM5d3VKV0FYTEVIaUxOUTZCSm1XU0haNm9OR1BLN3NEaGpqZGhrNTV1dmxzcm9wNk5oM0NZU05NV0pBTk9KbEU3MV9jUHJxNGNwLVJpdkQzbldjX0ZpUFZLcTM3djhGd25BUTQzVVh3RnVHQmlWQkR5SHlGWEl3?oc=5"
+        },
+        {
+          "name": "The New York Times",
+          "title": "How AOC Decided to Run for Senate Instead of for President",
+          "url": "https://www.nytimes.com/2026/12/08/us/politics/aoc-senate-president-decision-2028.html"
+        }
+      ],
+      "rank": 9
+    },
+    {
+      "headline": "Stock markets rebound as investors await Federal Reserve decision",
+      "summary": "Global and US stock markets rebounded as investors await the Federal Reserve's interest rate announcement.",
+      "source_count": 2,
+      "sources": [
+        {
+          "name": "Reuters",
+          "title": "Global stocks steady ahead of Fed, AI jitters persist",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPa1pEQXRRWEVodDc3WlRrYVQ4YnZrcWoyd2tMYW1CYXdiZklmVEVEVU9QdjRZM01xbnA2VjNmLWhRQkFFeTBxaFBoVXdadlgxS0RwYk5ZSjZoX0FKU0c0dGpFRGF1MkExNXg2d25XWTBwU1RGSi1tX1J4azllVWVsb01sUQ?oc=5"
+        },
+        {
+          "name": "AP",
+          "title": "World stocks are mixed after a rebound on Wall St ahead of the Fed’s rate decision",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPUldzR2tSNlVxNUtCd1paQUxqMlc0Zzk1aHk2a0tqRE1fX0U5bWtXWnpqa1M2Y0V1X21rcF9DbnZHMWIzV2Y3SXVsS1JFbFBnV0c1Nk0zUUREdFpQUEV3cFBpSWtVWXhUaW8wMXVjNEZ5ZUxqc1NmXzVyVENxRThDMGVhTTA1azE2U1RQLTBhTjZKQk0?oc=5"
+        }
+      ],
+      "rank": 10
+    }
+  ]
+}
