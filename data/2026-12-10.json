@@ -1,0 +1,270 @@
+{
+  "date": "2026-12-10",
+  "crawled_at": "2026-12-10T22:05:22+09:00",
+  "feeds": [
+    "BBC",
+    "Reuters",
+    "AP",
+    "NPR",
+    "NBC News",
+    "DW",
+    "The New York Times"
+  ],
+  "items": [
+    {
+      "headline": "Israeli parliament votes to approve new government with Eisenkot replacing Netanyahu",
+      "summary": "Gadi Eisenkot struck a deal with the ultra-Orthodox party and faced a crucial parliamentary vote to become prime minister, replacing Benjamin Netanyahu.",
+      "source_count": 6,
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Israeli parliament expected to approve new government with Eisenkot replacing Netanyahu as PM",
+          "url": "https://www.bbc.co.uk/news/articles/ck868dxzxpgyo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Reuters",
+          "title": "Netanyahu on the brink with Israeli parliament set to vote in new government",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQOU9jSkxVakxGTjZZSmllRTRHSEpYcFNtZU1VTlc4d3VJSEVObURDenA1OV9lRUdwVm1EakYzRDFTZTRERUEtamdsNXV5LUY4dU9NWGVkLVhHOHpfZmtXRGJ3OUtzbUFCVlVGZ3p3dFB0dlZGem1jb0k4VlF4czJ3OENkQXhqLXdVLWhmTzFQc2FlcFVnY2k5d2ZqRFdjQlpCSkRzQ2VweWNRWFVyRTBmYUh0R0R4Y2JV?oc=5"
+        },
+        {
+          "name": "AP",
+          "title": "Israel’s Gadi Eisenkot strikes deal with ultra-Orthodox party, boosting bid to become prime minister",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOS0k2b2o1eEpSanJ0OGpmSnltVHZxVHdzUWtyX0d2ZmZXbnZNNFZ6TEphRWxUZkpXU2EybjFwYmdFSXRvdUFuTUZrN3N3NUU3QjBBa3ViX1Jjd1l1dTVXaXBFbUNmUHJqdEhEZ3l1WDRSc0ZIVTE3RC0xYzk4YUt1di1ya0lWTDlDb1BlUFYwVmEzekwyRmY5d0x4YTZaQUdvMHpXQkQ2d3VfbWdFUi0zajF5LWdhSmg4aXF2TTlB?oc=5"
+        },
+        {
+          "name": "NPR",
+          "title": "GOP leaders at odds on how to fund government. And, Israel to swear in a new government",
+          "url": "https://www.npr.org/2026/12/10/g-s1-158611/up-first-newsletter-government-funding-inflation-interest-rates-gadi-eisenkot-israel"
+        },
+        {
+          "name": "NBC News",
+          "title": "Eisenkot faces crucial vote to oust Netanyahu and form new Israeli government",
+          "url": "https://www.nbcnews.com/world/middle-east/prewrite-eisenkot-wins-key-vote-ensuring-will-israels-new-leader-bring-rcna612331"
+        },
+        {
+          "name": "DW",
+          "title": "Israel: Eisenkot strikes deal with ultra-Orthodox party",
+          "url": "https://www.dw.com/en/israel-eisenkot-strikes-deal-with-ultra-orthodox-party/a-80184874?maca=en-rss-en-all-1573-rdf"
+        }
+      ],
+      "rank": 1
+    },
+    {
+      "headline": "Putin holds annual press conference boasting of Ukraine advances and nuclear arsenal",
+      "summary": "Russian President Putin held his year-end news conference and phone-in, declaring the conquest of eastern Ukraine inevitable and emphasizing Russia's nuclear capabilities.",
+      "source_count": 6,
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Putin says conquest of east Ukraine 'inevitable' despite slow advance in war",
+          "url": "https://www.bbc.co.uk/news/articles/cxvg2mq375leo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Reuters",
+          "title": "Putin takes questions on Ukraine war at annual press conference and phone-in",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWS1CTXFIYmw5RkcyWGlqWjF4c3pRZHVVOW1Bd3JyZEJtNHdFdEVsVXcxUFdaM1dESWVYdjJxeHVvdldPdFcxaFdSbDMyQlNQaUxSeGZjcDhWMU90dnJILUxjdXRyZDQ4T2QxbFR4M20xb1VpXzdQc1g5cG1QSV9LdGJ1OEtNX1Jqem9mMGlEdzF2VlQ3LVhReWVVSEkzZW5KOXVUVGhWZk84aGw4Smk2MG5LU0pwN212TC1mVEFQU3JaTkI4SnI5OA?oc=5"
+        },
+        {
+          "name": "AP",
+          "title": "Putin boasts about Russia's position in Ukraine and nuclear arsenal in his year-end news conference",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVzNOMVg3SHFCTzAwclhncW5hbHRiU3hhTDJOVW9sZlNRR2NDZjlzSUVCMDAxb3dfeDhzU1NzMjJPNUpVTndQY3hOMXJaS2dqU2UwSTVoZUVuOXpNN1MxZVNuMnY0UTRQZHZyTmlpT081bmFEVXlnNXl2ZmpFYVVrZ0xzMUFrMUtrOWFBb29xcGNPM2hhaUNiTFQzVFZON1BFYnJn?oc=5"
+        },
+        {
+          "name": "NBC News",
+          "title": "Putin boasts of nuclear might and Ukraine advances at annual news conference",
+          "url": "https://www.nbcnews.com/world/russia/russia-putin-direct-line-press-conference-ukraine-war-kremlin-rcna613650"
+        },
+        {
+          "name": "DW",
+          "title": "Russia's Putin responds to questions in annual press conference",
+          "url": "https://www.dw.com/en/russia-s-putin-responds-to-questions-in-annual-press-conference/a-80187081?maca=en-rss-en-all-1573-rdf"
+        },
+        {
+          "name": "The New York Times",
+          "title": "As Ukraine War Weighs on Russians, Putin Holds Marathon Annual News Conference",
+          "url": "https://www.nytimes.com/2026/12/10/world/europe/putin-news-conference-russia-war.html"
+        }
+      ],
+      "rank": 2
+    },
+    {
+      "headline": "Federal Reserve raises interest rates, signals more hikes despite Trump pressure",
+      "summary": "The Federal Reserve raised its key interest rate and signaled additional rate hikes in the future, maintaining an inflation-fighting stance despite pressure from President Trump to cut rates.",
+      "source_count": 4,
+      "sources": [
+        {
+          "name": "AP",
+          "title": "Federal Reserve lifts key interest rate, signals more hikes to come, despite Trump’s pressure",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMHJGODlsSE4xOHZmVGRKVzEyODYxNTY1VmhhV2Z0ZDFOcGFDeGpxcnU1V0hEUmFESHViX0FFcjRjUDNKSlBPSlR1ZFctekFUcU5RS3IwZmZGdFlOeWNidC1BVFJTTVd4eEtPRm03WExzWWFMZkt6ZFRSWDhfUE1mMGtBTHRGNnlTaXhGZXVITEVVcnZfT2NVTzZNX0F2UQ?oc=5"
+        },
+        {
+          "name": "NPR",
+          "title": "The Federal Reserve raises key interest rate despite pressure from Trump to cut",
+          "url": "https://www.npr.org/2026/12/09/nx-s1-6068232/federal-reserve-trump-interest-rate-inflation"
+        },
+        {
+          "name": "NBC News",
+          "title": "Trump Speaks out After Fed Raises Interest Rates to Slow Inflation",
+          "url": "https://www.today.com/video/trump-speaks-out-after-fed-raises-interest-rates-to-slow-inflation-275016261905"
+        },
+        {
+          "name": "DW",
+          "title": "Trump lashes out at Fed after US interest rate hike",
+          "url": "https://www.dw.com/en/trump-lashes-out-at-fed-after-us-interest-rate-hike/a-80185881?maca=en-rss-en-all-1573-rdf"
+        }
+      ],
+      "rank": 3
+    },
+    {
+      "headline": "Nvidia CEO Jensen Huang's salary cut to $1, faces congressional intelligence hearing",
+      "summary": "Nvidia CEO Jensen Huang had his compensation reduced to $1 and was set to testify before the House Intelligence Committee in a classified briefing regarding export compliance and Taiwan chip deliveries.",
+      "source_count": 4,
+      "sources": [
+        {
+          "name": "NPR",
+          "title": "Nvidia cuts Jensen Huang's pay to $1 after affair and return to AI chipmaker",
+          "url": "https://www.npr.org/2026/12/09/nx-s1-6071012/nvidia-jensen-huang-salary"
+        },
+        {
+          "name": "NBC News",
+          "title": "Jensen Huang to Testify Before House Intelligence Committee",
+          "url": "https://www.today.com/video/jensen-huang-returns-to-capitol-hill-for-classified-hearing-275016261828"
+        },
+        {
+          "name": "DW",
+          "title": "Nvidia chief Jensen Huang's salary slashed to $1",
+          "url": "https://www.dw.com/en/nvidia-chief-jensen-huang-s-salary-slashed-to-1/a-80186297?maca=en-rss-en-all-1573-rdf"
+        },
+        {
+          "name": "The New York Times",
+          "title": "Nvidia CEO Jensen Huang to Testify Before House Intelligence Panel in Closed-Door Hearing",
+          "url": "https://www.nytimes.com/2026/12/10/technology/jensen-huang-house-intelligence-committee-hearing.html"
+        }
+      ],
+      "rank": 4
+    },
+    {
+      "headline": "Cyberattack impacts unemployment insurance systems across multiple US states",
+      "summary": "At least 17 US states' unemployment insurance websites were hit by a suspected cyberattack, with at least 7 states taking their portals offline.",
+      "source_count": 3,
+      "sources": [
+        {
+          "name": "Reuters",
+          "title": "Unemployment insurance websites down in several US states after suspected cyberattack",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOVFZJNjQwWjE0V2lQYTkwenhISjNtdXNhSTkxc2dMRVdJYnd3SURQcDdzUUt4bEItN0RGN0tTOXZUejJsLU1lTVJ0NHZvdU9Lei1qdlhaYzV2VVF0OWs0MnhGYVBBeVViZTV5VEZlRmptZW5BbTdFSDNpVEwxQ3pWTFBCSUVRclZrczNLMUlLR25RQVRmYW92Y2hzbS0xZm0yNS1MMkpyUjlfWVBZUTcxSHh5U29rVXdyenVIbnJ5R1Y?oc=5"
+        },
+        {
+          "name": "AP",
+          "title": "AI attacks hit at least 17 states’ unemployment systems and 7 take portals offline, AP source says",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNT3Z4MldNSkdsVkFMZ0loWmZNRTByUW9zLXNrMGdOLVI5YTNFVS1hV0VDcjBESzZja0p3VS1NN0QyQW9rZ3RfYlh3RzNXOVIzb2F6MnRsQ24yZDdHVnVBdEgwdVBQc1JHSmdmTkxPR3VDYVhaYjhJd2lUbDI2QjA2cVBrR01xTFkxcklpbGtzWEtaTTZpR0ZNV3ZDazBlQWM5WDRn?oc=5"
+        },
+        {
+          "name": "NBC News",
+          "title": "Massive Cyberattack Impacts Unemployment Sites Nationwide",
+          "url": "https://www.today.com/video/massive-cyberattack-impacts-unemployment-sites-nationwide-275016261788"
+        }
+      ],
+      "rank": 5
+    },
+    {
+      "headline": "Far-right AfD wins first state governor position since Nazi era in Germany",
+      "summary": "Germany's far-right Alternative for Germany (AfD) party won a state governor position for the first time since the Nazi era, marking a significant political shift in the country.",
+      "source_count": 3,
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "What Germany's far-right AfD can do with its new power in east",
+          "url": "https://www.bbc.co.uk/news/articles/cm2d92w5ze3do?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "AP",
+          "title": "Germany shaken as AfD wins post as state governor, a first for a far-right party since Nazis",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNOHB6OGRoa19aTjQyWEVsTjJNTVNuYzlEd1Vjd0pmUG0tX2d1NXFKZnQtWm8tSTh3cDF1c3RRR0Z6RmhqQmx6VVlfLWhxZVdHVHlsMExJdWlDeDJEc1pQVFRuUUZqeGlNNHRydS14dmRoOS00SzZqLU54dTBhdWxSQm9ZX0hZeGxZd2pZd25UVDNZVUtzeEJFc2szSGxHdw?oc=5"
+        },
+        {
+          "name": "DW",
+          "title": "Germany news: Far-right state premier makes Berlin debut",
+          "url": "https://www.dw.com/en/germany-news-far-right-state-premier-makes-berlin-debut/live-80186628?maca=en-rss-en-all-1573-rdf"
+        }
+      ],
+      "rank": 6
+    },
+    {
+      "headline": "House passes bill banning lawmakers from trading stocks",
+      "summary": "The House of Representatives passed legislation that would prohibit lawmakers and certain government officials from buying and selling individual stocks.",
+      "source_count": 3,
+      "sources": [
+        {
+          "name": "NPR",
+          "title": "House passes bill that would ban lawmakers from buying stocks",
+          "url": "https://www.npr.org/2026/12/09/nx-s1-6070728/congress-stock-trading-ban"
+        },
+        {
+          "name": "NBC News",
+          "title": "House passes bill to ban stock purchases by the president and certain elected officials",
+          "url": "https://www.nbcnews.com/politics/congress/house-passes-bill-ban-stock-purchases-lawmakers-president-president-su-rcna613818"
+        },
+        {
+          "name": "The New York Times",
+          "title": "House Passes Bill Limiting Stock Trades Across the Government",
+          "url": "https://www.nytimes.com/2026/12/09/us/politics/house-stock-trading-government-officials.html"
+        }
+      ],
+      "rank": 7
+    },
+    {
+      "headline": "2027 expected to be world's hottest year on record, climate concerns intensify",
+      "summary": "The UK Met Office predicted that 2027 would be virtually certain to become the world's hottest year on record, raising questions about climate change.",
+      "source_count": 2,
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "2027 'virtually certain' to be world's hottest on record, says Met Office",
+          "url": "https://www.bbc.co.uk/weather/articles/c95y1ez21rmjo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Reuters",
+          "title": "Next year seen as Earth's hottest yet, UK weather office says",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNaldfVWhELWRGbE8zZHdwT0tfMTl0ZHhFVWRPTC1icWNFQjEzSW52WmJld0t2VGZ1NXFJTE55Z2dtb0xhQzVUaTI2WkFldExNZzE0X1RXQ196UjhETl9qSWtnOEtycjhoR0dVZ0NtSzJJRVdPZkZORTA3WDhJYXZIT0cxREhwVVdpZkRUNWFPNlJybmttM1ZMVThleWhhSFZBeEtKM1BIN1VMdU5iM0VjM0d4TG1GRmVfSXRySGdUdkhhNlFHOVFUV2dSbw?oc=5"
+        }
+      ],
+      "rank": 8
+    },
+    {
+      "headline": "Stock market falls after Fed rate hike and Nvidia concerns weigh on sentiment",
+      "summary": "Wall Street and global stock markets fell following the Federal Reserve's rate hike decision and concerns about Nvidia's business outlook and compliance issues.",
+      "source_count": 2,
+      "sources": [
+        {
+          "name": "Reuters",
+          "title": "Wall St futures drop as Nvidia warning, hawkish Fed sap sentiment",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWDdDZ2hodmNZQ3dVQmVNajJUalNUekI1anpPUUJhZDg2aENDRUl6dXVZVjAwemhDT0pBVUhiU0JZQ1VTVGdyeTV3bThRbk1ZLVBPMndZM3JTUWtzUllOZWVzb091V3Vwem5sSFN0LU5oSkJFME83TGQwUElITmlWcHgyUE1DSFROZllqd1d5OFJMVnJERmtQczkwWFp5VVVqUjVYVGV3Y29yQQ?oc=5"
+        },
+        {
+          "name": "AP",
+          "title": "Wall Street swings sharply on worries about interest rates but ends nearly exactly where it began",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPUldzR2tSNlVxNUtCd1paQUxqMlc0Zzk1aHk2a0tqRE1fX0U5bWtXWnpqa1M2Y0V1X21rcF9DbnZHMWIzV2Y3SXVsS1JFbFBnV0c1Nk0zUUREdFpQUEV3cFBpSWtVWXhUaW8wMXVjNEZ5ZUxqc1NmXzVyVENxRThDMGVhTTA1azE2U1RQLTBhTjZKQk0?oc=5"
+        }
+      ],
+      "rank": 9
+    },
+    {
+      "headline": "House passes short-term government funding bill to avert shutdown",
+      "summary": "The House of Representatives passed a short-term government funding bill to prevent a federal government shutdown, though the Senate continued to struggle on a deal.",
+      "source_count": 2,
+      "sources": [
+        {
+          "name": "AP",
+          "title": "The House passes a short-term government funding bill to avoid a looming shutdown",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcV9JUFhkY3pxSVJKWGN4cjJFcEpkQm9fMGZYQ25JdkFRU1o4cXRvSkc3c0JLaE8zLXFWUk80eVlLdXFpTHZ3LXRSZk5XWEZfbEZLaFlRSlFhb1hXb0hhVElMdklnQm9kSm5jdGhVTVNlMkVlVFo0UWxEZFRwYmY4VXhVREdUeG1ORWJCTjhfQkc3SlotRGVKMk5WZTlNalRzUnpoc2R0elYxRE1kZXc?oc=5"
+        },
+        {
+          "name": "NBC News",
+          "title": "House passes a short-term bill to avert a shutdown as the Senate struggles for a deal",
+          "url": "https://www.nbcnews.com/politics/congress/house-passes-short-term-bill-avert-shutdown-senate-struggles-deal-rcna613682"
+        }
+      ],
+      "rank": 10
+    }
+  ]
+}
