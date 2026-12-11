@@ -1,0 +1,270 @@
+{
+  "date": "2026-12-11",
+  "crawled_at": "2026-12-11T22:05:23+09:00",
+  "feeds": [
+    "BBC",
+    "Reuters",
+    "AP",
+    "NPR",
+    "NBC News",
+    "DW",
+    "The New York Times"
+  ],
+  "items": [
+    {
+      "headline": "Gadi Eisenkot becomes Israel's new prime minister, ousting Netanyahu",
+      "summary": "Gadi Eisenkot won a parliamentary vote to become Israel's new prime minister, replacing Benjamin Netanyahu after political changes in the country's leadership.",
+      "source_count": 7,
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
+          "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Reuters",
+          "title": "Netanyahu may face October 7 reckoning as Eisenkot lines up state probe",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNTng3SDF1LWp5WjNkbUZrYzFVT0xob0FnNGZNTzAybzF5eTRzSUJpSDVlVUd0Ymx0ZE9uZUVYZjh0M2RXc2hwU2JaQzVHRHloY0NsTHZZT2IwYm0wbm1UUXRFSDl0cjFrQ3UwVlNXUFMzVG9QcVJZM0s1dk9DVHIzN2lQNk5OcV8yN3VVMHlkckJmNzZqeEVTallhRlNqdGNEZXBUWmVrdTBubTVzTGdOOFhpNTFjNjVXRS1ZMWtKYw?oc=5"
+        },
+        {
+          "name": "AP",
+          "title": "The Latest: Gadi Eisenkot unseats Netanyahu to become Israel’s prime minister",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQa1FMVXdUeVpteFBZYlFSc3hnbUlfU2JVdXVoc3VQZEM0cFA2eE55Sjl1dWozXzJQd0RuaGZyengyR0R6b3kybzUtQTIteEQ3LXd2UTEwX1FWSVJJMjhZb3NYTXp6VmVBM255c2k5RWx0ZTNOckxWMXE1VzNFVUNkeGh5VHlBWlZlOElXSkFiUFRqTlBVSkF4cER2TWFyaXpOYkVETW1Qcm10aGhRdFE?oc=5"
+        },
+        {
+          "name": "NPR",
+          "title": "Eisenkot becomes Israel's new PM. And, why Diane Rehm wants a physician-assisted death",
+          "url": "https://www.npr.org/2026/12/11/g-s1-158867/up-first-newsletter-gadi-eisenkot-israel-jensen-huang-stock-market-ai-inflation"
+        },
+        {
+          "name": "NBC News",
+          "title": "Gadi Eisenkot Becomes Israel’s Prime Minister, Ousting Netanyahu",
+          "url": "https://www.today.com/video/gadi-eisenkot-becomes-israel-s-prime-minister-ousting-netanyahu-275093061525"
+        },
+        {
+          "name": "DW",
+          "title": "Gadi Eisenkot becomes Israel's new prime minister, ousting Netanyahu",
+          "url": "https://www.dw.com/en/gadi-eisenkot-becomes-israel-s-new-prime-minister-ousting-netanyahu/a-80193422?maca=en-rss-en-all-1573-rdf"
+        },
+        {
+          "name": "The New York Times",
+          "title": "Netanyahu’s Ouster May Purge Some of the Anger at Israel in Washington",
+          "url": "https://www.nytimes.com/2026/12/10/us/politics/netanyahu-israel-trump-congress.html"
+        }
+      ],
+      "rank": 1
+    },
+    {
+      "headline": "Car bomb kills Ukrainian general in central Kyiv",
+      "summary": "A car bomb exploded in central Kyiv, killing several people including a Ukrainian general, marking a new type of attack in Ukraine's capital.",
+      "source_count": 5,
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Car bomb kills Ukrainian general in centre of Kyiv",
+          "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Reuters",
+          "title": "People killed by car explosion in Kyiv, mayor says",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbndnY3VLazZ5OElvclRPN3dSdjdZUE9KLUMyVVZBZE9UR3B0eFhEU19kTzJIVzgtWnEyQ1hxVjNGQy0zSmMxeHpMNE1KX01HR1pZRlZJRkdmWnpKOTZGY0ZidkNmWW93dUpoNlhUWWg1Ul9kR2sxYXpEUVpUVTgtMGRURTdEWUZ3dTc0RnczQ2NuZzhFRVlIT1hNMA?oc=5"
+        },
+        {
+          "name": "NBC News",
+          "title": "Four dead after car blast and fire in central Kyiv, police say",
+          "url": "https://www.nbcnews.com/world/ukraine/four-dead-car-explosion-fire-kyiv-ukraine-rcna614037"
+        },
+        {
+          "name": "DW",
+          "title": "Ukraine: Kyiv car explosion kills several",
+          "url": "https://www.dw.com/en/ukraine-kyiv-car-explosion-kills-several/a-80200258?maca=en-rss-en-all-1573-rdf"
+        },
+        {
+          "name": "The New York Times",
+          "title": "Car Bomb Explodes in Kyiv, a New Type of Attack in Ukraine’s Capital",
+          "url": "https://www.nytimes.com/2026/12/11/world/europe/car-bomb-kyiv-ukraine-war.html"
+        }
+      ],
+      "rank": 2
+    },
+    {
+      "headline": "Don McLean, 'American Pie' singer-songwriter, dies at 81",
+      "summary": "Don McLean, the acclaimed singer-songwriter famous for writing and performing 'American Pie,' died at age 81.",
+      "source_count": 5,
+      "sources": [
+        {
+          "name": "AP",
+          "title": "Don McLean, who wrote the masterpiece eulogy ‘American Pie,’ dies at 81",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQMnFxeWV3RnZUcFRES21IT3lobFdSSDJLMnFUSDhrSmRoWmNja3pfbGtqY1VDVU5rcXZ1RGNOb0tSVFpvWWRsTy1zM1RNSHI4VXRKM2xvUjdhLXdxbF9CWUlydVRuOTlhZHFoamRFbmZGVGNHbXJqbERkMWZ4LXZWODdqRUEySWRLSl9XS3JkX0NPUQ?oc=5"
+        },
+        {
+          "name": "NPR",
+          "title": "Don McLean, singer-songwriter behind 'American Pie,' dies at 81",
+          "url": "https://www.npr.org/2026/12/11/nx-s1-6073012/don-mclean-dies-at-81"
+        },
+        {
+          "name": "NBC News",
+          "title": "Singer-songwriter Don McLean dies at 81",
+          "url": "https://www.nbcnews.com/nightly-news/video/singer-songwriter-don-mclean-dies-at-81-275075141963"
+        },
+        {
+          "name": "DW",
+          "title": "'American Pie' singer-songwriter Don McLean dies at 81",
+          "url": "https://www.dw.com/en/american-pie-singer-songwriter-don-mclean-dies-at-81/a-80195650?maca=en-rss-en-all-1573-rdf"
+        },
+        {
+          "name": "The New York Times",
+          "title": "Don McLean, Singer-Songwriter Famed for ‘American Pie,’ Has Died",
+          "url": "https://www.nytimes.com/2026/12/10/arts/music/don-mclean-dead.html"
+        }
+      ],
+      "rank": 3
+    },
+    {
+      "headline": "Grand Theft Auto VI sweeps Game Awards with eight wins",
+      "summary": "Grand Theft Auto VI won game of the year and eight total awards at the Game Awards ceremony.",
+      "source_count": 3,
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "GTA 6 sweeps 2026 Game Awards... and Lady Gaga makes a surprise appearance",
+          "url": "https://www.bbc.co.uk/news/articles/cwz0k2rrz3g3o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Reuters",
+          "title": "'Grand Theft Auto VI' caps record-breaking run with top Game Awards win",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPX0ZLSTk3eUh2eExuSFkwbVN3NVBycUdfdDU3UnBqMkRVeTI2Z1lPeUkxNHAtTFIxUXNUV1hpOVI3dmJDM19EUy0yOE9laGk3TGpmTmpUTnlOUDh2RWFZY2x6ZkxEelJJczgzcDJoLUU2ZXFkY1FaT3VHLTJDd1VJUTAwNGtVN1M0ZVpJdVl2SnY5SFViNld5Zjk5Mkp1ckJrVHMxVzF3d3N4ZTlwVzhMbGl5OUJmVHhKWlA3czlvQnd3RUZqWkhz?oc=5"
+        },
+        {
+          "name": "NBC News",
+          "title": "‘Grand Theft Auto VI’ sweeps Game Awards with eight wins, including game of the year",
+          "url": "https://www.nbcnews.com/pop-culture/pop-culture-news/grand-theft-auto-vi-sweeps-game-awards-rcna614018"
+        }
+      ],
+      "rank": 4
+    },
+    {
+      "headline": "Jensen Huang criticized by US lawmakers over chip export controls",
+      "summary": "Nvidia CEO Jensen Huang faced harsh criticism from US lawmakers during testimony regarding the company's new chip export controls.",
+      "source_count": 3,
+      "sources": [
+        {
+          "name": "AP",
+          "title": "Nvidia CEO Jensen Huang’s apology does little to calm roiling anger on Capitol Hill",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQd2h2bUd1Y1RXVGFKamp6My1BUmE4amlCRndub1pFdURoVEhFUWhfLTlHdTFrNG1oZFN5QVRUckFiWnlLa25rVXFyV1FzbkRuRzBNYmNub2VERVAxS3dRS1ZFZ3Z5WVcxWDYwbGRLVjVtMWZYajRBRVZ4djd2OTU0NG5RbG84cDMxT1NpSmE4LVlPeTQ5TXh1dUN3?oc=5"
+        },
+        {
+          "name": "NBC News",
+          "title": "‘Counterintelligence catastrophe’: Jensen Huang criticized by lawmakers after latest testimony",
+          "url": "https://www.nbcnews.com/politics/congress/lawmakers-not-satisfied-jensen-huangs-answers-closed-door-testimony-rcna614005"
+        },
+        {
+          "name": "DW",
+          "title": "US lawmakers blast Nvidia as it outlines new chip controls",
+          "url": "https://www.dw.com/en/us-lawmakers-blast-nvidia-as-it-outlines-new-chip-controls/a-80196000?maca=en-rss-en-all-1573-rdf"
+        }
+      ],
+      "rank": 5
+    },
+    {
+      "headline": "Punch, internet-famous monkey in Japan, dies aged one",
+      "summary": "Punch, an orphaned monkey that became famous online at a Japanese zoo, died at age one.",
+      "source_count": 3,
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Punch, the internet-famous monkey, dies aged one at Japanese zoo",
+          "url": "https://www.bbc.co.uk/news/articles/c3y0x4zqzrplo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "AP",
+          "title": "Punch, the orphaned monkey in Japan that moved many worldwide, has died",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQRVk4b1pwODNDYXFEVkI4Q0stNmRiLWNmOHpEUUItaXVvV3lzYUNTT3h3NEJZWE5iQVptZDVRRFJzT1BoQVRraUlwYlJGM25udzh1TWZUTFBxLUdjSmhmakdmaEJzUjRESkFicDhVMU5OakVmakFudDZzbXI3aEdmTndKX0dUSmRIVU4w?oc=5"
+        },
+        {
+          "name": "DW",
+          "title": "Punch the monkey, dies at Japan's Ichikawa zoo",
+          "url": "https://www.dw.com/en/punch-the-monkey-dies-at-japan-s-ichikawa-zoo/a-80197679?maca=en-rss-en-all-1573-rdf"
+        }
+      ],
+      "rank": 6
+    },
+    {
+      "headline": "Senate plans vote on stopgap spending bill to avoid government shutdown",
+      "summary": "The Senate prepared to vote on temporary government funding legislation to prevent a shutdown before the Friday deadline.",
+      "source_count": 3,
+      "sources": [
+        {
+          "name": "AP",
+          "title": "Senate poised to pass bill to avoid shutdown before midnight Friday deadline",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOR1JuWmd4WHBZMUkyT2JFQTEyeFRtVFpVMVhnVk9rOFkyMlNMb3JYUDlWZzVWSTVSZ1F3azU0c2VhSUlQT0NyWHBDQjd4Si01dnFBMUFFQmhtandnMk45SXlhTFpPczRqQUxBZTE0VWNpZlR0dXlrVUtKSFp3RkZUOW5zczdqN2I4clYxaXdBNUNKaHZNMXVKWFA2MA?oc=5"
+        },
+        {
+          "name": "NPR",
+          "title": "With a potential shutdown looming, Senate will vote on government funding bill",
+          "url": "https://www.npr.org/2026/12/11/nx-s1-6071977/government-funding-shutdown-deadline-senate-vote"
+        },
+        {
+          "name": "The New York Times",
+          "title": "Government Shutdown Threat Dims as Senate Plans Vote on Stopgap Spending Bill",
+          "url": "https://www.nytimes.com/2026/12/10/us/politics/shutdown-senate-spending-iran-farm-bills.html"
+        }
+      ],
+      "rank": 7
+    },
+    {
+      "headline": "India searches for escaped tiger with drones, elephants, special forces",
+      "summary": "Indian authorities deployed advanced technology and special forces including elephants to hunt for an escaped tiger.",
+      "source_count": 2,
+      "sources": [
+        {
+          "name": "Reuters",
+          "title": "India deploys drones, elephants and special forces in the hunt for an escaped tiger",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPQURXdTRBdnNuWDNtdFFwUm9DY3pudzlCaHhMUFdBbVR1YjJHalc4WXlZTDBEalRUV0ZyX2NUdF96UkZScTV4V3A3bXQ3dDNKWjI2dkJJNHRYQVgtc1dPU1I5ODl2N0s0YkxlR0YzQ1pmUDV3ZXR6eFNZY0RnMUpObXh0M09ESWV2R3I1UUFBazZla2FRbUswMGRMZnUwbVVwcVB3WDlldDcxOXZBTGc3R3BZWS1VQlpJMlZZM2kxbzVyZw?oc=5"
+        },
+        {
+          "name": "DW",
+          "title": "India searches for escaped tiger with drones, elephants and commandos",
+          "url": "https://www.dw.com/en/india-searches-for-escaped-tiger-with-drones-elephants-and-commandos/a-80196544?maca=en-rss-en-all-1573-rdf"
+        }
+      ],
+      "rank": 8
+    },
+    {
+      "headline": "US House votes to limit Trump's power to continue war with Iran",
+      "summary": "The House passed a measure to restrict the Trump administration's ability to continue military operations against Iran.",
+      "source_count": 2,
+      "sources": [
+        {
+          "name": "Reuters",
+          "title": "Oil falls over 5% after US House vote to curb Iran war, Netanyahu ouster",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYzdESk9pZUNLZ0JCMVBVLTNXQ2VyOTBCdFFyUEdZRkZseV95S2U2UFhtTjhKelp5aDF1ejVjeXFEXzlhMTB2VEVnbkZweGQ5bDcxbWZYdm53UWQ1eGZPT1F4YjJQSmJiNHlnOWYtUm5yZDBaejRRSWlsT3ZqSWNiMDhPTGlQMTRKSGxwTHBTZDUzNXJpX2ZiUFRDY3M1UWI1eGYtdDRKS3l2S0Vsc1hiZ0xvaHA?oc=5"
+        },
+        {
+          "name": "The New York Times",
+          "title": "Head of Nuclear Watchdog Calls War With Iran a ‘Waste of Time’",
+          "url": "https://www.nytimes.com/2026/12/10/us/politics/rafael-grossi-iran-war-nuclear-weapons.html"
+        }
+      ],
+      "rank": 9
+    },
+    {
+      "headline": "MLB and MLBPA hold first meeting since lockout, resolution not expected",
+      "summary": "Baseball's players and management met for the first time since the lockout ended, but reached no immediate agreement.",
+      "source_count": 2,
+      "sources": [
+        {
+          "name": "AP",
+          "title": "Players reject MLB’s proposal to shorten season in first meeting since lockout",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOWUFqOER3dGdUQ2ZuOXh6OWliVHM4M0Rtc3l3NzdLbnp6QzJuU1BKZFpSRDhtZi1RVmxaMkh3SzFKNFliOHhGYjduNnQ5cE1VaVkyR2RHMklDSmVxR2dwR3F2SzZWMzZIV2VRdnRvZTVqMUNhckx3NVl5dmppVW9KTm84RnVhU09iWldGN0RyMA?oc=5"
+        },
+        {
+          "name": "NBC News",
+          "title": "MLB and MLBPA hold first meeting since lockout, but a resolution is not expected soon",
+          "url": "https://www.nbcnews.com/sports/mlb/mlb-mlbpa-hold-first-meeting-lockout-rcna613595"
+        }
+      ],
+      "rank": 10
+    }
+  ]
+}
