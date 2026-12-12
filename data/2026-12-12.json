@@ -1,0 +1,290 @@
+{
+  "date": "2026-12-12",
+  "crawled_at": "2026-12-12T22:05:29+09:00",
+  "feeds": [
+    "BBC",
+    "Reuters",
+    "AP",
+    "NPR",
+    "NBC News",
+    "DW",
+    "The New York Times"
+  ],
+  "items": [
+    {
+      "headline": "Gunman kills 1, injures 1 in targeted attack on Milwaukee mosque",
+      "summary": "A 19-year-old gunman opened fire at a Milwaukee Islamic center, killing one person and injuring another before being shot dead.",
+      "source_count": 6,
+      "sources": [
+        {
+          "name": "Reuters",
+          "title": "Gunman bearing a swastika kills 1 at Milwaukee mosque, is then shot dead",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUzM2cDdDNi1meWFYbUV2ZzRtNEdTQndrLVIxbkVGY051a0NGNzI5ZmFsd1ZRSTB3YVF5dDhTSmFQeVo3d09uM01GalU0Zjh3cDY3bThQRFF1d0xzcnZCYlh2LVN1c2xyTnJsM2E3NHZGUHFrbnZRUEkwNHFKWVFqUndwVnNOLVVudlMzT1ZhdFl5NkR2YkRUanpYdnRkRnVJTEhBekVVdw?oc=5"
+        },
+        {
+          "name": "AP",
+          "title": "19-year-old man kills 1 and wounds another in a ‘targeted attack’ at a Milwaukee mosque, police say",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNNHFOeGJieHJ0VTIyTGlFQWNlWTJqMUxkRThSUDBsRzlhUzdSa25vMUlzT1hlMWFLcWpxR29LMjhSSXdhQjhkVEI1VHdhUVhZc3BOTi1sWW9nS04yYlV0d3FMLXhsYk9PcnhVdk9jWGswWkFaVDdLTmI2bF96dlBZSURqNUo2cjMydGNMa3phZ3ZDV2FQQWhwdw?oc=5"
+        },
+        {
+          "name": "NPR",
+          "title": "What we know about the Milwaukee Islamic center shooting",
+          "url": "https://www.npr.org/2026/12/11/nx-s1-6076311/two-people-dead-including-suspect-in-shooting-at-a-milwaukee-mosque"
+        },
+        {
+          "name": "NBC News",
+          "title": "One killed, another injured in targeted attack on Milwaukee’s Islamic Da’wa Center",
+          "url": "https://www.nbcnews.com/nightly-news/video/one-killed-another-injured-in-targeted-attack-on-milwaukee-s-islamic-da-wa-center-275143237858"
+        },
+        {
+          "name": "DW",
+          "title": "Milwaukee shooting: Gunman kills 1, injures 1 outside mosque",
+          "url": "https://www.dw.com/en/milwaukee-shooting-gunman-kills-1-injures-1-outside-mosque/a-80205992?maca=en-rss-en-all-1573-rdf"
+        },
+        {
+          "name": "The New York Times",
+          "title": "One Killed in ‘Targeted Attack’ at Milwaukee Mosque, Police Say",
+          "url": "https://www.nytimes.com/2026/12/11/us/milwaukee-islamic-center-shooting-mosque.html"
+        }
+      ],
+      "rank": 1
+    },
+    {
+      "headline": "Serbian explosives factory blast kills 7, injures over 1,300",
+      "summary": "A major explosion at a Serbian defence facility killed at least 7 people and injured more than 1,300 others.",
+      "source_count": 5,
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Moment blast rips through Serbia explosives factory",
+          "url": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Reuters",
+          "title": "Explosion at Serbia defence facility injures 700, official says",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMDgyYmtzcmZhOUoyd2FrWDRHRmRJX25iZzlCZzNib3Z4OWM3U0ROemtWOUM0SW1XSk0yMGJJVU9wVF9pLXhpZnhFLW9EVWdQbDBadVF4Y0JVM0hNMElwOTJGTDMwbjdrNnAwalI2dHFjUE1PLWdWWVZUWkE2ZThXUS1jeVBIRUNOMk52MWRkWjgxZVF1WldGaHRSeHQ2RzFvSmFhck11YzdPaTNw?oc=5"
+        },
+        {
+          "name": "AP",
+          "title": "Huge blast levels Serbian explosives factory, killing 7 and injuring over 1,300",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOT1NENlJnc0t2U2tLYVdERmcyMVBMblFMSWxkS2Z6cTZNT1RTaktBazNDVzFTUzJlS0JiaVd1aEstZUpfcXh6d1hGNDVNYU5zMEVXb0gwaEJQcENFM09QSW9tam5qNU1MdlI5U2pLRHRzb2VrR2s1SWxINkM4ejAtMTdoX2F1cmNRbG9ycnpCdy14YlBhUDhkSEJqRQ?oc=5"
+        },
+        {
+          "name": "NPR",
+          "title": "At least 7 dead and more than 1,300 injured in blasts at Serbian explosives factory",
+          "url": "https://www.npr.org/2026/12/12/g-s1-159042/a-huge-blast-at-a-serbian-explosives-factory-causes-fatalities-and-injures-hundreds"
+        },
+        {
+          "name": "DW",
+          "title": "Blast at Serbian explosives factory kills 7, injures 1,300",
+          "url": "https://www.dw.com/en/blast-at-serbian-explosives-factory-kills-7-injures-1-300/a-80206839?maca=en-rss-en-all-1573-rdf"
+        }
+      ],
+      "rank": 2
+    },
+    {
+      "headline": "World's oldest person Ethel Caterham dies at 117",
+      "summary": "Ethel Caterham, recognized as the world's oldest living person, died at age 117.",
+      "source_count": 4,
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Tributes to world's oldest person after death at 117",
+          "url": "https://www.bbc.co.uk/news/articles/c623j5g7d0xro?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Reuters",
+          "title": "World's oldest recorded person dies at 117",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWkx2S0FCOVFSZFZtN1R5WUh2QkRCLVdhYmtTXzNGeEVHSkQyR2liSXI2VWEycDdZZXdBTzRXX0JCOTVNY3BCV1NxZTdGUU5vZFVCRXc2aDJ3UHJ0OWlNRXEzaFVwVTBJWlMwbkZMdUpZQVRmTGVLM2J1VUlIbjRLNEFKNnJ2VmpSNkZN?oc=5"
+        },
+        {
+          "name": "DW",
+          "title": "Ethel Caterham, world's oldest person, dies at 117",
+          "url": "https://www.dw.com/en/ethel-caterham-world-s-oldest-person-dies-at-117/a-80207786?maca=en-rss-en-all-1573-rdf"
+        },
+        {
+          "name": "The New York Times",
+          "title": "Ethel Caterham, World’s Oldest Person, Dies at 117",
+          "url": "https://www.nytimes.com/2026/12/12/world/europe/oldest-person-dies-england.html"
+        }
+      ],
+      "rank": 3
+    },
+    {
+      "headline": "Catalan separatist Puigdemont returns to Spain from nine-year exile",
+      "summary": "Former Catalan president Carles Puigdemont returned to Spain from self-imposed exile following an amnesty ruling.",
+      "source_count": 4,
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Ex-Catalan separatist leader returns to Spain from self-imposed exile",
+          "url": "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Reuters",
+          "title": "Catalan separatist Puigdemont returns to Spain from nine-year exile after amnesty ruling",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTUQxY0RzbW45d25JYzlyMU10NEI4ckFQeklnZnBYMExMS2phaTFsSC1CSFNDR2pMTmRld0tYTHJWeXkyeGNHazEyZEtwaVNEMXJmS0VaTkxZWEVZenpNdGEzTDhqT3c4R2duLTFYRDZfeENtZUxIdzVWTVNDTXV3dzgyWUpGNjBkQk5IU1MxeW9VeFRTeG1zZWpJR00wUFhYUGhSeVFfMTVPNEZTSkd0Smt5cm5oRlE?oc=5"
+        },
+        {
+          "name": "AP",
+          "title": "Catalan separatist Puigdemont returns to Spain after 9 years in self-imposed exile",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOMmxMdVVGWlNDR0FrQWNpNmJKdWUwSE5vV19GZlBSWnRMUnNxbW51UWxiU1R0YUNhR1F0YmZ4QVYtT1UwN2tjM3JxSldSUWQ2dzc5dkk3ZGZINThVVHNUYU14RHNESTg2SVRYTE92V1doSHNGdy1IQjNjZEU0aXNOUGRZbnpHdmkyVXMwTzhuX0cxakdGeXEzUjlmbjNnWTJvS0EzLUo2RGlKWlB0dGRsVw?oc=5"
+        },
+        {
+          "name": "DW",
+          "title": "Catalan separatist Puigdemont lands in Spain as power shifts in Madrid",
+          "url": "https://www.dw.com/en/catalan-separatist-puigdemont-lands-in-spain-as-power-shifts-in-madrid/a-80207334?maca=en-rss-en-all-1573-rdf"
+        }
+      ],
+      "rank": 4
+    },
+    {
+      "headline": "US Senate passes stopgap funding bill to avert government shutdown",
+      "summary": "The Senate passed a continuing resolution to prevent a weekend government shutdown, sending the bill to President Trump's desk.",
+      "source_count": 4,
+      "sources": [
+        {
+          "name": "Reuters",
+          "title": "US Senate passes stopgap bill to avert weekend government shutdown",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQWh4d0o0LTkxU3g2dkNDdXdHcWZCUzR2R3JOR1ZfcUdRaHd0ZVgyYlV1NGRnS0dmTzZrTklEUThndWR1b3BzSHBrYXFySUZMNWk5UDdmbkJIYmFKN044LThFUVc4ZTA2X3hoN2NyenFES1BEOU5vT0pBWm5ORlIyRVdtdE9pcGFJZmo2UjJuTldvNnIzMDZYUXBQQy1sTExvQ3FGemFOTjE?oc=5"
+        },
+        {
+          "name": "AP",
+          "title": "Senate passes stopgap bill to keep government open, sends to Trump’s desk for signature",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOYkZKTUlJOXFIdDNneG9RaXkwbVRYWUlnV0h3NkpJaWZ1VTF5WFlMcVM2R1JOY29BMFZUMUI3SnZScVJVaGJLY2Q2dmxUM3Z0Sk1TWTdyVDhqWU5KQzUxREVVdDhKclFGUkVpM3kyRlZoTy1lLXNFQkVuU1FkQTBSYUowM0JlQW5Ebklwb1dfTS1jS0hyUHhmbkxjVV9Pa1hxVFZEVlJsQW02bVk?oc=5"
+        },
+        {
+          "name": "NBC News",
+          "title": "Senate passes funding bill to avoid government shutdown",
+          "url": "https://www.nbcnews.com/now/video/senate-passes-funding-bill-to-avoid-government-shutdown-275151941735"
+        },
+        {
+          "name": "The New York Times",
+          "title": "Government Shutdown Is Averted as Senate Votes to Pass Spending Bill",
+          "url": "https://www.nytimes.com/2026/12/11/us/politics/senate-vote-spending-bill-government-shutdown.html"
+        }
+      ],
+      "rank": 5
+    },
+    {
+      "headline": "Supreme Court to review Trump's appointments of federal prosecutors without Senate confirmation",
+      "summary": "The Supreme Court agreed to hear Trump's appeal challenging Senate confirmation requirements for U.S. attorney appointments.",
+      "source_count": 4,
+      "sources": [
+        {
+          "name": "Reuters",
+          "title": "Supreme Court to weigh Trump bid to keep allies as top federal prosecutors",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcEE5Q2hiT2wxaUN6amhqTVlWTXpQM0VHSzRpQXc0OTJQdWQ0RWpGYjJDUlJaNC1tYjJWeWFldXdmaXNRZkNvaXN3WUY1b2JFT3FKMW1SSnd1TWJ6dGYxNjJyd0x0WlAtNWNSRlpsbGZvNTIwbzhwVXF0WFV4WG0tckxMVnV0UTRRNkNSUEFvcFpQR3laX2QweXRZejNvQVo4Sk5yc1NGVmlCd1k?oc=5"
+        },
+        {
+          "name": "AP",
+          "title": "Supreme Court to weigh Trump administration moves to keep US attorneys in charge without Senate OK",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdElpVFFTWk5OUVF0N1VxUlpCNGxSb20zRnNGU3pTc2Njd0p4bGlvcTg5dENNVFpfNnl4QWpDNjZaYXEyb3pTTXVzbjFfRVo4Zno0ajBrM2pLa2JNLUEyVzNfM2lwZXFCMTR0R2ZNMXVtTGpULWpmRTN5VGV1MUhkN1FKWVNwdUFPREgzbG1TUi1fU2RyWC00UmQ5ZFdpV0lIM2o3dFk4c2o?oc=5"
+        },
+        {
+          "name": "NBC News",
+          "title": "Supreme Court to hear Trump appeal over U.S. attorney appointments",
+          "url": "https://www.nbcnews.com/politics/supreme-court/supreme-court-hear-trump-appeal-us-attorney-appointments-rcna610290"
+        },
+        {
+          "name": "The New York Times",
+          "title": "Trump Expands Use of Political Appointees Across Federal Government",
+          "url": "https://www.nytimes.com/2026/12/12/us/politics/trump-political-appointees-federal-government.html"
+        }
+      ],
+      "rank": 6
+    },
+    {
+      "headline": "Joshua outpoints Fury in underwhelming Cardiff heavyweight boxing match",
+      "summary": "Anthony Joshua defeated Tyson Fury in a heavyweight boxing bout in Cardiff that disappointed fans despite the high-profile matchup.",
+      "source_count": 3,
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Fury and Joshua - the end of an era, but not the farewell boxing wanted",
+          "url": "https://www.bbc.co.uk/sport/boxing/articles/cwlyleql832lo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Reuters",
+          "title": "Joshua outpoints Fury to win underwhelming heavyweight 'Battle of Britain'",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZWkxU1lrZFJycThlMUMycHRob001dTY5UGRoV19HZy1pZ0lfdU1YQkhWMTlxcUJlZnR4SVRySlRRNUpiY2NuenBxeG16UjUtYnRRSXd6RzZMa3FDMHZrVFZTdWhjVE1XNV9xaTVLbmdfUnlaY2hrTnVhV0p4NlNSR1dxSXlpS2VmZk1jTzBpdFg2djdRYmc?oc=5"
+        },
+        {
+          "name": "AP",
+          "title": "Netflix hopes the world watches when Tyson Fury and Anthony Joshua square off in Cardiff",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOWlZCU016M1VOVkdIWGlYeDVHS3FwU1o1U2NKWjRDVDlFOFZVZFhmeWg4NlltMWU1MC1Bc2s1dmZLYmFtU0tjai1nMVBVX09TanN0N29xU05tWU5ZUVJnckhJUDZ6cVd5Tng5RVVyWlMtRWFjSnFrOVJQSG81ZWlfTllXSm4zdkctTmdfU1ZzVG8wRDhkbVRmVDZiYkVxWlNESmc?oc=5"
+        }
+      ],
+      "rank": 7
+    },
+    {
+      "headline": "Trump announces Putin agreed to holiday ceasefires and prisoner exchange with Ukraine",
+      "summary": "Trump claimed that Putin agreed to two holiday ceasefires in Ukraine and that a prisoner exchange was finalized.",
+      "source_count": 3,
+      "sources": [
+        {
+          "name": "Reuters",
+          "title": "Russia's Putin agrees to a holiday ceasefire in Ukraine",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTlhTQXZtbFdmcWV3R3EzbzV6ZjBxWFNxbVpzd29aUTRBSU9wcGJ5ZmFjSzkwSEgxOGR0QWFlX2xXR01sektvVjEtVmJaVWl4SWtYcEpPXzNtdTRURS16Nng4akNHWEM1UXJ5YjV3bWJtRkZzRXR0dmhhRjZKcDNMdWdDMWotVGlkN2ZWQ25ES3lrWnNGemhqZVM0UURDOVNTQjZtSw?oc=5"
+        },
+        {
+          "name": "AP",
+          "title": "Trump says Putin agreed to 2 holiday ceasefires with Ukraine and finalized a prisoner exchange",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZXhRZjd3U29KTHlxVnpLVXpTXzFwT1JhN1pDQlJjTmdLRWlKd1JKQnREaDZVWTNBN21mcHZBYUpreDdsYlVjeXp3RTNzeWZnMTZJVWtsZnBtS0haMWFrNE1paGNDTUsyc0lKVmRtVEU5TWE0bHM1a3JscHBlcUhKRk5HNHdqNHFtdXFZU3ZoLTdZUQ?oc=5"
+        },
+        {
+          "name": "DW",
+          "title": "Ukraine: Zelenskyy backs holiday ceasefires announced by Trump",
+          "url": "https://www.dw.com/en/ukraine-zelenskyy-backs-holiday-ceasefires-announced-by-trump/live-80204878?maca=en-rss-en-all-1573-rdf"
+        }
+      ],
+      "rank": 8
+    },
+    {
+      "headline": "Maryland becomes first state to declare emergency over cyberattacks on government agencies",
+      "summary": "Maryland declared a state of emergency after cyberattacks targeted state unemployment insurance systems and other government agencies.",
+      "source_count": 3,
+      "sources": [
+        {
+          "name": "Reuters",
+          "title": "Maryland governor declares state of emergency amid cyberattacks on unemployment insurance system",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOcGFUeVJ3SmFPTUFNYlJ6TThaYjFmN05jUURqOWtuc3gtTU5wY2xCUnBQN0Fidmd3SmJDSzZ0ZGZYbmh2X1hFQTdDNEVhOVN5SGlSRnZKVmdkZ2dLT0IzQkpvQ1ZnNW9SQWRYaUVManc5eEtHLVltcEZSUE04S3ZjM3hsbW1WUGlRVG04S0RYWUFQM3NwYWxBNVg1aDh5MnR6bWhPQXF4VHMxbDdTMGw0S2NzdEJCVHE4Zkg1VDM5RWtrYmwy?oc=5"
+        },
+        {
+          "name": "AP",
+          "title": "Cyberattacks are hitting state agencies. Many have lost grant funding for web security",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPLTdUekc0UzNyZVVsTTEyY0VocFZUMGI3WlBDbVBvNUg0WU85bUlMU29odDJtdk80bFAzU2I4bjhBalFacWZsZVo2MDVydkVJR3U2SVdna0p0MFF5TDNBa094d2ZoTVkxUkFvYXE2TlZfRzlEb2U3TUhDTUg4WGU0dXpkZG1GVEI0YWJTUWFoRnNGeHpiQ09wemcySTVFc1YxeE0xZGNwT2VRelJJQzBfcQ?oc=5"
+        },
+        {
+          "name": "NBC News",
+          "title": "‘Unusual’ cyber activity causes states to take health insurance marketplaces offline",
+          "url": "https://www.nbcnews.com/tech/security/unusual-cyber-activity-causes-states-take-health-insurance-marketplace-rcna614175"
+        }
+      ],
+      "rank": 9
+    },
+    {
+      "headline": "Appeals court blocks Pentagon from punishing Senator Mark Kelly for remarks to troops",
+      "summary": "An appeals court ruled that the Pentagon cannot punish Senator Mark Kelly for urging troops to refuse illegal orders.",
+      "source_count": 3,
+      "sources": [
+        {
+          "name": "Reuters",
+          "title": "US court blocks punishment of Senator Mark Kelly over troop remarks",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQREhGdnFxQXBnWngyaGFrR0Q4Rkp5ZU00TFZYTHpUSDlHbVZ5MGtPV0x6NjgzSzJFV0VSRU9ZU3duV2JtcENKU0VzRHFxRE4tZHFrVjdQTTNVUHhkSG82NzcxeEVFZFZ6dHpqT0tOb3cxTHhqQmdteGJEX0VDSDVNRjNmOEhTU01SZVlBNG9uczNwb0ppYTNmUjFEbjUydjl2bnJUeTRZVlJQUQ?oc=5"
+        },
+        {
+          "name": "AP",
+          "title": "Appeals court rules Pentagon can’t punish Mark Kelly for urging troops to refuse illegal orders",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOdy1PeVdPQXlxVHhDVWZNSlFEekdrTEFFSERhWmtEM0M5VFUtN1pwd3NUSU9NaFBoSVZmZVkwbGxrTDljWm1pdkJjMk96YWg4YlVsSVlIMWlxdlRIeURPZ1B6U0lhRzNoZ0RHNWlTM3FLa2sydEt3VTZlZ2ZYUjA4U2VCdW5xODNldXBmeQ?oc=5"
+        },
+        {
+          "name": "NBC News",
+          "title": "Hegseth can’t punish Mark Kelly for urging troops to disobey illegal orders, court says",
+          "url": "https://www.nbcnews.com/politics/congress/appeals-court-hegseth-retaliate-mark-kelly-video-troops-illegal-orders-rcna614075"
+        }
+      ],
+      "rank": 10
+    }
+  ]
+}
