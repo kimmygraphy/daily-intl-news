@@ -1,0 +1,285 @@
+{
+  "date": "2026-12-13",
+  "crawled_at": "2026-12-13T22:05:20+09:00",
+  "feeds": [
+    "BBC",
+    "Reuters",
+    "AP",
+    "NPR",
+    "NBC News",
+    "DW",
+    "The New York Times"
+  ],
+  "items": [
+    {
+      "headline": "Serbian explosives factory blasts kill at least 11, injure over 1,700",
+      "summary": "Massive explosions at a Serbian explosives and defense facility killed at least 11-13 people and injured over 1,700, with investigations underway into the cause.",
+      "source_count": 5,
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Watch: Smoke rises from site of Serbia blast as cause remains unclear",
+          "url": "https://www.bbc.co.uk/news/videos/cq39gmk09wk7o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Reuters",
+          "title": "Death toll from Serbian blasts rises to 13, government seeks cause",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOX1dkY1Zra0c1WU9IZnRWbDhTMEs5SzhwT3Y2SGZYdEZrQWRaNkhRQ09ycVJ0OGx3aFdXZUp5YmlkWWhLaXF3Vkduam1MdDg1cEN6c0J0ZGRDVzRTSS14c2xpbmJHcll6UFhqOHNuWU01VzFSb2VDRVZmcmEweEs0cHhPbEt3U1BoRmhjSGkyVUZZbkY3a2NYaDM3eVJKZGR5eF84dVZUeXNNMUE0aTIzelctOA?oc=5"
+        },
+        {
+          "name": "AP",
+          "title": "Huge blasts level Serbian explosives factory, killing at least 11 and injuring more than 1,770",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOT1NENlJnc0t2U2tLYVdERmcyMVBMblFMSWxkS2Z6cTZNT1RTaktBazNDVzFTUzJlS0JiaVd1aEstZUpfcXh6d1hGNDVNYU5zMEVXb0gwaEJQcENFM09QSW9tam5qNU1MdlI5U2pLRHRzb2VrR2s1SWxINkM4ejAtMTdoX2F1cmNRbG9ycnpCdy14YlBhUDhkSEJqRQ?oc=5"
+        },
+        {
+          "name": "NBC News",
+          "title": "At least 11 dead and 1,700 injured in massive blasts at Serbian explosives factory",
+          "url": "https://www.nbcnews.com/nightly-news/video/at-least-11-dead-and-1-700-injured-in-massive-blasts-at-serbian-explosives-factory-275176005819"
+        },
+        {
+          "name": "DW",
+          "title": "Serbian prosecutors probe deadly blast at explosives factory",
+          "url": "https://www.dw.com/en/serbian-prosecutors-probe-deadly-blast-at-explosives-factory/a-80211425?maca=en-rss-en-all-1573-rdf"
+        }
+      ],
+      "rank": 1
+    },
+    {
+      "headline": "Republicans win final House runoff seats in Louisiana",
+      "summary": "Republicans secured victory in the last two House runoff elections in Louisiana, completing the midterm election cycle.",
+      "source_count": 5,
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Republicans win last two House seats of midterms following Louisiana runoffs",
+          "url": "https://www.bbc.co.uk/news/articles/cky86e85y1p2o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Reuters",
+          "title": "Republicans win Louisiana runoffs to settle final balance in US House",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPeHZyb1pKUjJrUFdoeE00QTgxRmxSaHJfVFBLRnRCOTAtLWdCQ3NKWU9ubnhnUUpRMzJzQlRPOVhvbUtMRVpISGFZM1NweWdGdmpITUVFVHpHdGhDOUo0eWpQanRhUWRvRHlZUWR3N2w4dkk2UVVwRjJfSkpJTXQtVHZPenZRaHBDY0t0MF9qN2VIS0x3X1VR?oc=5"
+        },
+        {
+          "name": "AP",
+          "title": "Republicans win 2 Louisiana runoffs, the last US House contests of the midterms",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOcGhwTzB1X0JZWXNPOTFNWkNJbGt5ejBUem5NZ2pZaEpRS0NRR0VVcVZpdWFrcU9GYnl1WktvWmcxVVlEWU5oX3JzNkw3cHhvWjlYdUt5cjZ0R29hLUZGWldxcG5qYWtQZU9WeFoyd3V5YlF5RkdLUlVBeDdQSkpHeXVGaFlMSG9qalBmSTRjd25LRlRFbzIw?oc=5"
+        },
+        {
+          "name": "NBC News",
+          "title": "Republicans win two House runoffs in Louisiana, NBC News projects",
+          "url": "https://www.nbcnews.com/now/video/republicans-win-two-house-runoffs-in-louisiana-nbc-news-projects-275181637711"
+        },
+        {
+          "name": "The New York Times",
+          "title": "Midterms End With Republican Victories in Louisiana House Runoffs",
+          "url": "https://www.nytimes.com/2026/12/12/us/politics/12pol-louisiana-5th-district-runoff.html"
+        }
+      ],
+      "rank": 2
+    },
+    {
+      "headline": "Judge blocks Trump's Washington D.C. golf course renovation project",
+      "summary": "A judge indefinitely blocked the Trump administration's plans to renovate a golf course in Washington D.C., marking another legal setback for the president.",
+      "source_count": 5,
+      "sources": [
+        {
+          "name": "Reuters",
+          "title": "Judge deals blow to Trump's Washington golf course project",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRkZ3YkRfRXVFNkczYkV6dklFQzc1NEJUN2t3a0VOLWo2c2Nkc3haQnl5QU4tdEYtSnhCRjVLLTdUWWctNXU5UFJndjBoZ1Q5ZnppSlhJRHQ1VWVuTnpBeDZDdkN0VlJ1WDR1czN4NVYtTzdkcGxZYkpKYzl3cUlheVlIZWFaTk5Gc2RLMmxmSGRlZWZhRUFVTXNhaDh2QWtwZHc4MkFic2FLbms?oc=5"
+        },
+        {
+          "name": "AP",
+          "title": "Judge blocks Trump’s DC golf course redo, in latest setback for the president’s Washington revamp",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNelpPN0hGRTI5S0RaWF82RUpKN3VVNHAxTWMwN3RqREJ5SnNQdHEzblNDczZWSXJkZ3JKczRQa0pjUUV5dkVCdGVqMDhDMHZOZ29HLV81dlRqYmhMR2xaSGp1c1BwZXBfNDRxbFFhdWJaeG5kcms4NmVyaFRXSlppUnV2VEVzem5Zc3pTS1d3eTVxd1R6Q0RJbg?oc=5"
+        },
+        {
+          "name": "NPR",
+          "title": "Judge blocks Trump's DC golf course redo, in latest setback for the president's Washington revamp",
+          "url": "https://www.npr.org/2026/12/13/nx-s1-6077377/judge-blocks-trumps-dc-golf-course-redo"
+        },
+        {
+          "name": "NBC News",
+          "title": "Judge indefinitely blocks Trump’s D.C. golf course renovation",
+          "url": "https://www.nbcnews.com/politics/trump-administration/judge-issues-order-keeping-east-potomac-golf-course-open-indefinitely-rcna614094"
+        },
+        {
+          "name": "The New York Times",
+          "title": "Judge Indefinitely Blocks Trump Administration From Closing D.C. Golf Course",
+          "url": "https://www.nytimes.com/2026/12/13/us/politics/judge-reyes-trump-east-potomac-golf.html"
+        }
+      ],
+      "rank": 3
+    },
+    {
+      "headline": "Rallies held nationwide honoring slain chef Liang Jie Cai",
+      "summary": "Thousands gathered across the United States to honor and rally for Liang Jie Cai, a Chinese immigrant chef killed in a New York subway attack.",
+      "source_count": 4,
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US",
+          "url": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "AP",
+          "title": "Nationwide rallies honor Chinese immigrant killed by youths in NYC subway attack",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSGs3R0g4X195Nll0VFJTelZZQldVeF9DbzBVU1RMQmF5Q1AwR05ONkpvYjRLWGwzOW5qX0dvNnJuXzlvNTZYUmZtME5wd0NydjR1clJfREkxWktRdmFCUDZtX2gxSVV6UFJKVEJBbzJfT0VjUjRkWDNvMlZFLTBhMkllckJQVTh5bzN6ZC1kQzJpdFdLYlA4a0pCM2VNUQ?oc=5"
+        },
+        {
+          "name": "NBC News",
+          "title": "Thousands march for chef who died after Brooklyn subway beating",
+          "url": "https://www.nbcnews.com/nightly-news/video/thousands-march-for-chef-who-died-after-brooklyn-subway-beating-275176005832"
+        },
+        {
+          "name": "DW",
+          "title": "Rallies and recrimination in wake of brutal NY killing of Asian cook",
+          "url": "https://www.dw.com/en/rallies-and-recrimination-in-wake-of-brutal-ny-killing-of-asian-cook/a-80210725?maca=en-rss-en-all-1573-rdf"
+        }
+      ],
+      "rank": 4
+    },
+    {
+      "headline": "Mosque leaders praise volunteer security guard after deadly attack",
+      "summary": "Milwaukee mosque leaders praised a volunteer security guard who was killed while attempting to stop a gunman, saying he saved lives.",
+      "source_count": 4,
+      "sources": [
+        {
+          "name": "AP",
+          "title": "Milwaukee mosque leaders praise sacrifice of man killed by gunman, saying he saved lives",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNYVE5S1hFOHZ3WlJ4NlpVS0ZRcGVYdVhlbENHTEJPQ3NrakV1RmpiWFdCY0VCNHBLTTNlelh1UEp4Y3A3RENOcGVuSUZaQ2p3NlcwdUdzSlN0TTFTeUR1LWJmQlduNDI2WVB0SlpOM0tQcG1vT3RrM1FsaWxvRy04MlduOGg1Umk1QXdibE9jMDAxTEVLRmtuX2MwSTBVdTZKNDc1aTZB?oc=5"
+        },
+        {
+          "name": "NPR",
+          "title": "Milwaukee mosque leaders praise sacrifice of man killed by gunman",
+          "url": "https://www.npr.org/2026/12/12/g-s1-159087/milwaukee-mosque-victim-gunman"
+        },
+        {
+          "name": "NBC News",
+          "title": "Volunteer security guard hailed as hero after deadly mosque attack",
+          "url": "https://www.nbcnews.com/nightly-news/video/volunteer-security-guard-hailed-as-hero-after-deadly-mosque-attack-275176517708"
+        },
+        {
+          "name": "The New York Times",
+          "title": "Mosque’s Volunteer Security Guard Was Latest Bystander to Stop a Shooting",
+          "url": "https://www.nytimes.com/2026/12/12/us/volunteer-security-guard-bystander-mosque-shooting.html"
+        }
+      ],
+      "rank": 5
+    },
+    {
+      "headline": "Vance pitches populist economic patriotism at G20 summit",
+      "summary": "Vice President-elect JD Vance told business leaders at the G20 summit that Trump won on immigration and pitched an economic patriotism agenda.",
+      "source_count": 3,
+      "sources": [
+        {
+          "name": "Reuters",
+          "title": "'Era of globalism is over,' Vance tells CEOs as he warns of rising worker discontent",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZDNZb0Eyam9MVHU1ZmlEYmh3RWF1RVhWRkVNMmFrWHJOYlZDQ2N3RWRsdU5meEhXSkxXQnh5OVRWUGhOcXZwT1Z1Q2pNdnZWR0RFa2h0OUZxVUhxQ0xvcUFDM2tWWEpxQVhOdXEzOEtuRmNSTzVlMWtmTXFfQXBGQV9xR0JSZDBZWlJRVUxaRnB2d0ZUMnNR?oc=5"
+        },
+        {
+          "name": "AP",
+          "title": "Vance tells Fortune 100 CEOs that Trump ‘won the argument’ on immigration",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOeUpKQjU0YzZhYjVJNk1jaU41ak5RaGpDRWh2YUFkamZ6RFduV1lydmNlUlcwSGJ3ZGI3YlZNZ3UwLVB3NDBWdDBlMmJLcHVhQW05OXJ3RUxWaVMtNXhWVlZTeDZGWU9ZSHBkem1BdS1tMkp6VUxNYVJseXo3Mlh3VTRtQ1VFZVFhTU1ITDJWWTJGMXRrMUVtYlE0TlVBTDg?oc=5"
+        },
+        {
+          "name": "NBC News",
+          "title": "Vance pitches populism as ‘economic patriotism’ to business leaders at G20 summit",
+          "url": "https://www.nbcnews.com/politics/jd-vance/vance-pitches-populism-economic-patriotism-business-leaders-g20-summit-rcna614252"
+        }
+      ],
+      "rank": 6
+    },
+    {
+      "headline": "Tiger escaped from Indian zoo successfully recaptured",
+      "summary": "A tiger that escaped from an Indian zoo after an eight-day search was safely recaptured by authorities.",
+      "source_count": 3,
+      "sources": [
+        {
+          "name": "Reuters",
+          "title": "Tiger that escaped Indian zoo safely recaptured, minister says",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQNGFKSzJlY2Z6aTNKeXFCaTJVVzJ5UjZwMGRpdlFzVDJLc1poUmViWjQyQkZwWmNVa1lXb2pvNUVEX1Z1aDdJb1VQUWhtQzZXT0ZCRnY1ejdXcms1N0FILVV1WW42SUpfQnZvSkZZeWhPT1pLNU9EOUdFdVFJc3BiX3dJa2RKd1M0ZVZWVHZlQThDdU83b2lVbUJXYU1TeS1NNHZleHVQSDVBcmN2cm1Eb1Vhdks2SHFMaTROUTdrcGlqdkE?oc=5"
+        },
+        {
+          "name": "AP",
+          "title": "Rescuers capture an elusive tiger after a frustrating 8-day search in southern India",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOM1VLNmpQcEZCU1hqSllSaElXSVQ2eGx4dl91TDdyT1RxZm91aFJNcFV6N1VxQ3RON0cwZloxQkEwOGtHWl9MVUtKcTFFYTdIdUt6Z1EyV0lLVm1sdUV2MEllYnZkRTdmT0wxbUxjV3hzN18yOUJTRGZZeXZXR2VZYl9hakhsNXh1Q1VfWGxJemk5aFdwcXFLajAxYzZiclRUamFMTWdMRy1ka1JoOUE?oc=5"
+        },
+        {
+          "name": "DW",
+          "title": "India: Escaped tiger recaptured after days on the loose",
+          "url": "https://www.dw.com/en/india-escaped-tiger-recaptured-after-days-on-the-loose/a-80211086?maca=en-rss-en-all-1573-rdf"
+        }
+      ],
+      "rank": 7
+    },
+    {
+      "headline": "Belgium's prime minister resigns amid budget deadlock",
+      "summary": "Belgium's government collapsed after Prime Minister Bart de Wever resigned following months of failed budget negotiations.",
+      "source_count": 3,
+      "sources": [
+        {
+          "name": "Reuters",
+          "title": "Belgium in crisis as government collapses amid months-long budget spat",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOOU0zTVBhRFMyajNFSl9SbDRSNjNWMjlaR0JVVF9ES3F2b0h5b2ozbk9RaWFqbFU4eG9XU1lfRzVMeHFhUzFxWEdSSVpKRm1xR0sweVpyVy1odlpqbjVJcUdlWXZKNk9admpzcUdhSXNrbmZ2YUZ6dHhJeFliVkY1eFduek1Lby0zbmstT0xwSlRnUlhKNjFyVUVvaDkxRVZGdmQ2eQ?oc=5"
+        },
+        {
+          "name": "AP",
+          "title": "Belgium’s prime minister resigns after failing to break budget deadlock",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPWTJjSDFFQk1ZWG9WenVtX2MwdndhaE5SWUhTNm5XQ2l5cXNBN2xoSUx6ZEJmZ0dsS2R4V19OWU9vZWU4Y3c1SXFia1lNS2ZIVEQ4Wmw0eFFxNnM5Szk0bWFOYVh2b1pKelBYUGdOSzV6Mkc5dUhza2x2RC1KbkxkeXI5R3poelpjODN2bW50MnAxQVZWOWZLbE5OZUhxV3A5dm9yMWNPSUY?oc=5"
+        },
+        {
+          "name": "DW",
+          "title": "Belgium: Prime Minister Bart de Wever resigns over budget impasse",
+          "url": "https://www.dw.com/en/belgium-prime-minister-bart-de-wever-resigns-over-budget-impasse/a-80209316?maca=en-rss-en-all-1573-rdf"
+        }
+      ],
+      "rank": 8
+    },
+    {
+      "headline": "Canada and India reach free trade deal with tariff concessions",
+      "summary": "Canada and India concluded trade negotiations with reciprocal tariff reductions and investment pledges.",
+      "source_count": 3,
+      "sources": [
+        {
+          "name": "Reuters",
+          "title": "Canada, India clinch trade deal with farm tariff concessions, investment pledges",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdVhaWl9oQkpiVzB5VUJlUGtkRzktaV9DdXFYNm5jNXVhX3MtQk5JdXc2Z2ZsblBNaC1nbS0yVFM2Wm5RQUdsLTZXTnFxWktLbWNwRzBDaWxSMEdLZGJ6TlRzek16ald3Q3R1X1lMSjNuVDF1V0VTUGpILVBkcEVrdVZRWmlyT0MzcFY5Q2pOODd6cDN4YThYRHRQQjdsR0gxNTNtbjNCeUlwSTg?oc=5"
+        },
+        {
+          "name": "AP",
+          "title": "Canada and India reach free trade deal as Modi echoes Carney’s Davos message",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNb1dzRnY5elkxRTdZTGswU0N2S3dvbE50dTNkTktZZGhhQkpObDl3UVFZUE1iaXF5VlFDaThyQ0hWRWhnLVdnaUZPRUFoMU5mZkRrNGtrRW9MUUNJbDJwMEtsY2JtbHF0bFZibnNCMldwQm5KRy12ZUxhRTdmQWpsQzJJMnhiQlRPSUNZ?oc=5"
+        },
+        {
+          "name": "DW",
+          "title": "India, Canada end trade talks to cut tariffs, Carney says",
+          "url": "https://www.dw.com/en/india-canada-end-trade-talks-to-cut-tariffs-carney-says/live-80206533?maca=en-rss-en-all-1573-rdf"
+        }
+      ],
+      "rank": 9
+    },
+    {
+      "headline": "Trump to dine with Xi and sign Vietnam trade deal at G20",
+      "summary": "President Trump is expected to host Chinese leader Xi Jinping for dinner and sign a trade agreement with Vietnam during the G20 summit.",
+      "source_count": 3,
+      "sources": [
+        {
+          "name": "Reuters",
+          "title": "Trump to sign trade deal with Vietnam during G20 summit, White House says",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWDdNMFZERGx5dlZmcXltem10cUVrWW5lbUNrNzRFbk5SOVRsaU9HZU01MTFEbFpfTWRGQTd5YXl1THA2VHE3WVBUOFIxR0RKNjBBX00ta2FpZkFqT18zTEhfS0VXSGJybk9jUHg0c0hESjBTLTNwejdRN1Iwa0hlckstQ3ZOYnpjWm44UV9RLXVPRU1qTWt4QzBDVnBNbU5aRmNwWFNQakZwNGpfX2tGa1dRaS1YVEVN?oc=5"
+        },
+        {
+          "name": "AP",
+          "title": "At G20, Trump is expected to dine with Xi, meet with Erdogan and sign a trade deal with Vietnam",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOQmtVYmdubzRUc0dudDM4bDNCRHZObmJQckxHeUV0SUhhWk1PUndmNWpYcDdlVzYxMkpTSW5rTC1MdGlEd2ZaM0kyQi1WQmE3bm5uN3k1MmloTTVaSHRQZWQydTRnQlI3NXRfdmxiZ1VvUzlwcnI3R2lmaEYwVVdkWFhaMnRxSEhVa1hjQXFMNUt3bl91MTctYU01cmR3RmRJTEh3?oc=5"
+        },
+        {
+          "name": "DW",
+          "title": "G20 summit: US downplays expectations for Trump-Xi dinner",
+          "url": "https://www.dw.com/en/g20-summit-us-downplays-expectations-for-trump-xi-dinner/a-80210928?maca=en-rss-en-all-1573-rdf"
+        }
+      ],
+      "rank": 10
+    }
+  ]
+}
