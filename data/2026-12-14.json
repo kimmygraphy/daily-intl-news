@@ -1,0 +1,266 @@
+{
+  "date": "2026-12-14",
+  "crawled_at": "2026-12-14T22:05:28+09:00",
+  "feeds": [
+    "BBC",
+    "Reuters",
+    "AP",
+    "NPR",
+    "NBC News",
+    "The Guardian",
+    "DW",
+    "The New York Times"
+  ],
+  "items": [
+    {
+      "headline": "Trump hosts G20 summit in Florida with some notable absences",
+      "summary": "President Trump convened a G20 summit in Florida featuring world leaders and diplomatic discussions, though some leaders including Saudi Arabia's crown prince were notably absent.",
+      "source_count": 6,
+      "sources": [
+        {
+          "name": "Reuters",
+          "title": "Trump gathers world leaders in south Florida for G20 summit",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNX2pLRHgxbTJoN2h4STdIMDJwWmdwcC1yXzN3OWU2cjliVzNXMG8tSWtsaEZSRU9aNDJDRzN4eUtFeDF2NW4zMlVWd05jWnRkREVtYlVxeG1pQnFXMUdsM1FTUXB3YVFBcFJwTHpjTUd6YjBMODJ5TEhmQXo0WnRzNUtCaTJMWGZuNkEwSU5wRDFabGh1M3FZQjhaT3RQUQ?oc=5"
+        },
+        {
+          "name": "AP",
+          "title": "Trump’s Florida G20 summit will have a Mar-a-Lago dinner party but some missing leaders",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUkV6QVI0N1hVaVhGeGE3dlFtTjF1TVZUZjNobDNSWGsxVm5DeUNyWC0wMGJhOXhHZ3ZzcFI0TEZYTXVFY0k1QmFrYUoxWTd0dFRiczM1ekVjQld4eUFfNUs3YTZZUE5Db0pFUmdQRzh2SHBmMjdHZ2Vaa3FrSEg1S2paZExkbnBoR3FOZnBfbm1nMGFGbFBBbFNrQjdFNkw0bUE?oc=5"
+        },
+        {
+          "name": "NPR",
+          "title": "Trump hosts G20 summit in Florida. And, White House holds a 'hearing' for Lisa Cook",
+          "url": "https://www.npr.org/2026/12/14/g-s1-159140/up-first-newsletter-g20-summit-congress-lisa-cook-white-house-hearing"
+        },
+        {
+          "name": "NBC News",
+          "title": "President Trump to host world leaders for G20 summit",
+          "url": "https://www.nbcnews.com/nightly-news/video/president-trump-to-host-world-leaders-for-g20-summit-275204677600"
+        },
+        {
+          "name": "DW",
+          "title": "G20: World leaders double down on diplomacy before summit begins",
+          "url": "https://www.dw.com/en/g20-world-leaders-double-down-on-diplomacy-before-summit-begins/live-80214236?maca=en-rss-en-all-1573-rdf"
+        },
+        {
+          "name": "The New York Times",
+          "title": "What to Know About the G20 Meeting of World Leaders",
+          "url": "https://www.nytimes.com/2026/12/14/us/politics/group-of-20-g20-what-to-know.html"
+        }
+      ],
+      "rank": 1
+    },
+    {
+      "headline": "Israel's new government approves inquiry into October 7 attack failures",
+      "summary": "Israel's new Prime Minister Eisenkot announced an official government inquiry into security failures surrounding the October 7, 2023 Hamas attack.",
+      "source_count": 5,
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
+          "url": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "AP",
+          "title": "Israel's new government approves official inquiry into security failures around the Oct. 7 attacks",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNaTNYTWNwWlVPX25ydkxWcmw5d3NzUmY0anpmS2Y5Y18wajN4T2poUXN1QnpWTG9qa2ZpQ0NmN1N0aTBBb3I1X0RXOXhUa09ZTDZhMEs4ZDBaZHJkb19mT3ZTalhXNW11WHNKemlSRFhVeHFnNkFDR2NwNjlLM2JZTm9Nd0h6cEdxOHFHOTJMVUxsYUgwT2Y0eDBReVVnclpZdzhnc1c1cw?oc=5"
+        },
+        {
+          "name": "NPR",
+          "title": "Breaking with Netanyahu, Israel's new government launches Oct. 7 inquiry",
+          "url": "https://www.npr.org/2026/12/14/nx-s1-6078064/israels-new-govt-oct-7-inquiry"
+        },
+        {
+          "name": "DW",
+          "title": "Israeli PM Eisenkot to launch independent probe into October 7 attacks",
+          "url": "https://www.dw.com/en/israeli-pm-eisenkot-to-launch-independent-probe-into-october-7-attacks/a-80213057?maca=en-rss-en-all-1573-rdf"
+        },
+        {
+          "name": "The New York Times",
+          "title": "Israel Starts Long-Anticipated Inquiry Into Oct. 7 Attacks",
+          "url": "https://www.nytimes.com/2026/12/14/world/middleeast/october-7-inquiry-israel-eisenkot.html"
+        }
+      ],
+      "rank": 2
+    },
+    {
+      "headline": "China earthquake kills at least 61-62 in northwest region",
+      "summary": "A powerful earthquake struck a mountainous region in northwest China, killing at least 61-62 people and damaging thousands of houses, with rescue teams searching in freezing temperatures.",
+      "source_count": 4,
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Scores killed as earthquake strikes mountainous Chinese region",
+          "url": "https://www.bbc.co.uk/news/videos/c98r7638km4eo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Reuters",
+          "title": "Earthquake in northwest China kills at least 61, damages thousands of houses",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNX2c5MFV1QzhIektpejJhSUhwNEdXUjdfcDJqaDNLcHZvbkNKczR1Q3hzbWRyUGI3SFM3THpsczZiamt4QXdVUGJPbXBEeUVkclBZaHFLdUJjMFR0d3BSRlItdkdHNFVjUEtUZVdCajFCbm5IMnAzV3htRVEzLVVIVGRqTVFueF9xSksyc3BJeXJIWHFYcVNDYkRNeGg5MWdiSU9jMnNrSlNjWlZSdVdWZ2F3?oc=5"
+        },
+        {
+          "name": "AP",
+          "title": "Strong earthquake in northwest China kills at least 62 as rescuers search in freezing temperatures",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQUW9TYWhnLU5JSF9KVXZFY3c4VTJNUm1qY3M4b19tRnNrcThDQlI2ZHZ5NmFEM3Vid3hEaTNJdkFMcXB5a1NpdmRLbjR0Y3NheGIzLVV4TnBwdDIxM25lNldFdWw0Y3NjVG1mLTZtZ2djSXJDd085OTN4MHFzS3FOeXZOd1o3WGRxQlE?oc=5"
+        },
+        {
+          "name": "NPR",
+          "title": "Earthquake in China kills at least 62 as rescuers search in freezing temperatures",
+          "url": "https://www.npr.org/2026/12/14/nx-s1-6077987/earthquake-northwest-china"
+        }
+      ],
+      "rank": 3
+    },
+    {
+      "headline": "Russia likely to intensify hybrid warfare against Europe in 2027",
+      "summary": "UK military and political leaders warned that Russia is expected to escalate hybrid warfare attacks against European nations and the UK energy sector.",
+      "source_count": 4,
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Russia likely to step up hybrid warfare against Europe, UK armed forces chief warns",
+          "url": "https://www.bbc.co.uk/news/articles/c6zxvz1k5rneo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Reuters",
+          "title": "UK 'almost certain' Russia behind energy cyberattack in June, Burnham says",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPb2hBSjVGSHFhRVhjWHkwR3F6NHZRNGw5Ui1WY2xyVTRCOFlfVVozUW9vRUlWbllOMEdDNFJ2Sl9BQlJDa01DcllXZFFia2FlT1VHWi1yZkZJMzhacWpfNVU3TGFzQWdid1J3VEpYTWFMcGN1NVQwZ1JjTnY5T3Vhd0xWRW5waWxWNU5tRU1oM2wwS1pvUG1zNlJmYVdySms2dGd6UEFhREdsaU1p?oc=5"
+        },
+        {
+          "name": "AP",
+          "title": "British leader says Russia was behind a cyberattack on the UK energy sector in June",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZ29KTEJ0VVRGM3FySUdGTWczYzZaN1UwVjdUYUl3Z3RCNk1HLVR1ZzBkZ3JmdWlPMGhfNzJYLWJCZ3c4ZDE0R3pVZkd6SWZjTmpmZU9Xc0VfXzBTem52N0VvSWhOM1RxcWM4b2lDbDdNQ2kzbXMyMWJQNzJna0JfclRtamFfWkk4UTBvOFRRUQ?oc=5"
+        },
+        {
+          "name": "DW",
+          "title": "UK blames Russia for energy sector cyberattack, sanctions spy unit",
+          "url": "https://www.dw.com/en/uk-blames-russia-for-energy-sector-cyberattack-sanctions-spy-unit/a-80215510?maca=en-rss-en-all-1573-rdf"
+        }
+      ],
+      "rank": 4
+    },
+    {
+      "headline": "Lee Majors, star of Six Million Dollar Man, dies at 87",
+      "summary": "Lee Majors, the actor best known for starring in 'The Six Million Dollar Man' and 'The Fall Guy,' died at age 87.",
+      "source_count": 3,
+      "sources": [
+        {
+          "name": "AP",
+          "title": "Lee Majors, star of ‘The Six Million Dollar Man’ and ‘The Fall Guy,’ dies at 87",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNeWVDMEVwUzdpMlJCM2s5eTlVaVNWRHlHZFB1OTYtYTVsV2l0QlVyeEZ3bjVFT1NXckNYZ002NHlUU2pUc3BFdnVpWVEyVFZRdHVGVjMxNGsxZURNcmRSUUM0dzVPU0RpcTZ4ZVdyaUltWDdsS3d5RFpmckRNZDFZSGtuY21TcVZvaHphMUxnanB2T3FZczFJM1Boekx5XzA?oc=5"
+        },
+        {
+          "name": "NPR",
+          "title": "Lee Majors, who starred in 'The Fall Guy' and 'The Six Million Dollar Man,' has died",
+          "url": "https://www.npr.org/2026/12/13/nx-s1-105577/lee-majors-six-million-dollar-man-actor-died"
+        },
+        {
+          "name": "NBC News",
+          "title": "Lee Majors, star of ‘Six Million Dollar Man,’ dies at 87",
+          "url": "https://www.nbcnews.com/news/obituaries/lee-majors-star-six-million-dollar-man-dies-87-rcna614302"
+        }
+      ],
+      "rank": 5
+    },
+    {
+      "headline": "Bondi beach attack survivors mark first anniversary",
+      "summary": "Australians marked the first anniversary of the deadly Bondi beach shooting attack, reflecting on the trauma and ongoing impact on the Jewish community.",
+      "source_count": 3,
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Watch: Bondi surf lifesavers reflect on first anniversary of shooting",
+          "url": "https://www.bbc.co.uk/news/videos/cmq5vx3195lyo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "AP",
+          "title": "Australia marks first Bondi attack anniversary as fear and trauma linger for Jews",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOX042NzQ1azdKRFp2MjhGcXc3Y2o3YTlVUHN5Yk9nd1NqTERsd1pCY1c4RTJSVUg4dkJwYnpISW1mZHhra0hFRHd3RWd2TXM2NFZHRGg4SVdhWjU1SE5JOWEyVXBITk5SNkM2LUUyc2tCRk83NGtubFdldUJyREFEbjRnODQ0WVlLOFRtRlRyQmNKMmZKZzJBVTRrSEw5dy1YNGpyRWFYbUdxWUwwS29NWDY2QQ?oc=5"
+        },
+        {
+          "name": "The Guardian",
+          "title": "Elon was shot six times in Australia’s worst terror attack. A year on, he returned to Bondi beach with those who helped save him",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOa1NFbTA1Wk9oZ1Q4Z1ZkUktoSFk0Wk1oM2VjWTVEanN1VVhYeVpnQ3NqUkowblVtc2RXdF9qdFYtbE1zWHd4aDNvSHpseEdRQ0xtX3ZNSTZQcGlUcjFkclY3bEZSMkZqSTB4cmhsWkI0cUV4TGxMRmFmTWlxNDltUXl3VjJsVDI2VkdCUGxhd051elhSSHhDSXdrY21xOHhXZldWTmNHV2FLaHVKMGNpRjhYeTV1cU82bVd2T3BrVVRSNEZN?oc=5"
+        }
+      ],
+      "rank": 6
+    },
+    {
+      "headline": "Pope Leo XIV names first seven cardinals including US bishops",
+      "summary": "The new Pope Leo XIV appointed seven new cardinals in his first batch of papal appointments, including archbishops from New York, Paris, and Addis Ababa.",
+      "source_count": 3,
+      "sources": [
+        {
+          "name": "AP",
+          "title": "Pope Leo XIV names his first 7 cardinals, including the archbishops of New York, Paris, Addis Ababa",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQRjMtcTZ4dzQ4eHpRVDQ0V0JDN1NxWXZGMWZyLWNPSjc0a1hpVGEyZExFZE9DUlo0NmVWYjNkX1FTR21Wc1pRT3lBdWFxT2NJT2lfRzdWOFB4T1VKd3BTQWtCM1hPd0NzaVlncjBTR0IyZUF4S2psdjBxYjZhOGZWT2VpZVlial85cGlmbm5ob0NBRzJWcXItZ1lR?oc=5"
+        },
+        {
+          "name": "NPR",
+          "title": "New York Archbishop named among Pope Leo's first new cardinals",
+          "url": "https://www.npr.org/2026/12/13/nx-s1-6077452/new-york-archbishop-named-among-pope-leos-first-new-cardinals"
+        },
+        {
+          "name": "DW",
+          "title": "Pope Leo XIV appoints 7 new cardinals in first papal picks",
+          "url": "https://www.dw.com/en/pope-leo-xiv-appoints-7-new-cardinals-in-first-papal-picks/a-80212320?maca=en-rss-en-all-1573-rdf"
+        }
+      ],
+      "rank": 7
+    },
+    {
+      "headline": "Meta platforms Instagram, Facebook, WhatsApp experience global outage",
+      "summary": "Meta's social media platforms including Instagram, Facebook, and WhatsApp went down in a widespread outage affecting thousands of users before service was restored.",
+      "source_count": 2,
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
+          "url": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Reuters",
+          "title": "Meta's Instagram, Facebook, WhatsApp recover after outage hits thousands of users",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdVJmeHNVSlB6Y2U2U3M5eDFMOU9yS3pod0ZwVlVQLXNUNTJhODZNZERrQVExeXN3ZE5lUVJOZFdNc1dXUl9zVDRCNkNSb2hHbGFROUhSaHh1UFJacmhHVTM4SDJGTGVHSUdmeVQ2MmJIOFBQaG83MFl3MGJ1VHM0ckp0NTYyazlrTnFlcVBTTkVKMzJfM1hmNEh2NDhFa3diWWNlTjFOZVJMXzVEdWF6aWU4RERsU2gyNGcwaVI1UDY?oc=5"
+        }
+      ],
+      "rank": 8
+    },
+    {
+      "headline": "Bills overcome 17-point deficit to beat Packers in NFL Week 14",
+      "summary": "Josh Allen led the Buffalo Bills to a dramatic comeback victory over the Green Bay Packers, overcoming a 17-point deficit in an NFL Week 14 game.",
+      "source_count": 2,
+      "sources": [
+        {
+          "name": "AP",
+          "title": "Josh Allen and the Bills overcome 17-point deficit to beat the Packers 40-37",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPb3V5OW1JVXJtOXVRRVA2dEljOVVIclJxRVlOX3J5MmR1WXR2eXBTUkNDeHkzei1jZzd3bllOcHpoRUU4Y214MlR3c0NwSGd1SDVmYWdYQW54YkJNWndyNkI2eW9ta2ViR1lWUjhsc0k4MW5taTd5RGdRQnNoRlB1LVVNX2FWUQ?oc=5"
+        },
+        {
+          "name": "NBC News",
+          "title": "NFL Week 14 featured the season’s wildest touchdown and another Broncos comeback",
+          "url": "https://www.nbcnews.com/sports/nfl/nfl-week-14-featured-seasons-wildest-touchdown-another-broncos-comebac-rcna614437"
+        }
+      ],
+      "rank": 9
+    },
+    {
+      "headline": "Ferrari team principal Vasseur resigns as boss",
+      "summary": "Ferrari team principal Mattia Vasseur stepped down from his position as the team's leader.",
+      "source_count": 2,
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Vasseur resigns as team boss - what next for Ferrari?",
+          "url": "https://www.bbc.co.uk/sport/formula1/articles/c6lywezvrrn8o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Reuters",
+          "title": "Ferrari team principal Vasseur steps down",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUFJvYXpxbEJXajNKbHUzWWpiaTBGSTd4ZlJyam93UTBVTE1YaGZyTkZ3eVU4WDhzcTFvZERKZ19qUlZITHFUb0Fkd0otWkQ2MFVSczFJaXpFb2hMQTZmNkh6bnhXWExzYjhTZ19ieHpDVzJlRVR2UXRDcUt5YlNISzlHakVtaU5UU1o0?oc=5"
+        }
+      ],
+      "rank": 10
+    }
+  ]
+}
