@@ -22,7 +22,8 @@ FEEDS = [
     ("AP", GN.format("apnews.com")),
     ("NPR", "https://feeds.npr.org/1001/rss.xml"),
     ("NBC News", "https://feeds.nbcnews.com/nbcnews/public/news"),
-    ("The Guardian", "https://www.theguardian.com/international/rss"),
+    # theguardian.com/international/rss 는 GitHub Actions IP에서 403 → Google News로 우회
+    ("The Guardian", GN.format("theguardian.com")),
     ("DW", "https://rss.dw.com/rdf/rss-en-all"),
     ("The New York Times", "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"),
 ]
@@ -70,7 +71,7 @@ def collect():
             if published and datetime(*published[:6], tzinfo=timezone.utc) < cutoff:
                 continue
             # Google News 제목 끝의 " - Reuters" 같은 출처 표기 제거
-            title = re.sub(r"\s+-\s+(Reuters|AP News|The Associated Press)$", "", title)
+            title = re.sub(r"\s+-\s+(Reuters|AP News|The Associated Press|The Guardian)$", "", title)
             items.append({"id": len(items), "source": name, "title": title, "url": link})
             count += 1
             if count == PER_FEED:
