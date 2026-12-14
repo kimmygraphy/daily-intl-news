@@ -1,0 +1,306 @@
+{
+  "date": "2026-12-14",
+  "crawled_at": "2026-12-14T10:13:53+09:00",
+  "feeds": [
+    "BBC",
+    "Reuters",
+    "AP",
+    "NPR",
+    "NBC News",
+    "The Guardian",
+    "DW",
+    "The New York Times"
+  ],
+  "items": [
+    {
+      "headline": "Lee Majors, star of Six Million Dollar Man, dies at 87",
+      "summary": "Lee Majors, the actor famous for his roles in television series The Six Million Dollar Man and The Fall Guy, died at age 87.",
+      "source_count": 7,
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "TV actor Lee Majors dies aged 87",
+          "url": "https://www.bbc.co.uk/news/articles/cqx2wzne0v47o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Reuters",
+          "title": "Lee Majors, star of TV's 'Six Million Dollar Man' and 'Fall Guy,' dies at 87",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQX2loMTd2RDJhdy12TXZlWml2SUlnVnZ0WXBmVE1HcHNwMUhoWDVrak5pZmNHb3dhaFhGX2ZRQ191V2prZ19aWG1BbWxpaXRwSFFvYnJyTFI5VFB0c0FaYUROSzZEajlLbkVSbjA5WnhSRi1nQklUM05mMmF2R3k5WlR1SEhycTFXZlZZTmZyM2hJREk4Q0JidVpiaHEzNWo4bl9CY2ZR?oc=5"
+        },
+        {
+          "name": "AP",
+          "title": "Lee Majors, star of ‘The Six Million Dollar Man’ and ‘The Fall Guy,’ dies at 87",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNeWVDMEVwUzdpMlJCM2s5eTlVaVNWRHlHZFB1OTYtYTVsV2l0QlVyeEZ3bjVFT1NXckNYZ002NHlUU2pUc3BFdnVpWVEyVFZRdHVGVjMxNGsxZURNcmRSUUM0dzVPU0RpcTZ4ZVdyaUltWDdsS3d5RFpmckRNZDFZSGtuY21TcVZvaHphMUxnanB2T3FZczFJM1Boekx5XzA?oc=5"
+        },
+        {
+          "name": "NPR",
+          "title": "Lee Majors, who starred in 'The Fall Guy' and 'The Six Million Dollar Man,' has died",
+          "url": "https://www.npr.org/2026/12/13/nx-s1-105577/lee-majors-six-million-dollar-man-actor-died"
+        },
+        {
+          "name": "NBC News",
+          "title": "Lee Majors, star of ‘Six Million Dollar Man,’ dies at 87",
+          "url": "https://www.nbcnews.com/news/obituaries/lee-majors-star-six-million-dollar-man-dies-87-rcna614302"
+        },
+        {
+          "name": "The Guardian",
+          "title": "Lee Majors, star of The Six Million Dollar Man and The Fall Guy, dies aged 87",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPT080LU9NZ0R2UzVvdWlpMGhzUW5YdFlZRnV0Vm0tSlE4UEdLQ0o1eFhmRmhZOTRkbWw2YUxXRkJaS0RYMnAxRlNPN2d1cnJYeUNwMlpJdjhOMDhXeDJuRlBESDdNQkF5VHRfS1lKYlEzZWdhRVR6OGFMLW5SMFlJcXkybjBidllJdTFxUm9QbUJFb0pVcWVJdzM5RQ?oc=5"
+        },
+        {
+          "name": "The New York Times",
+          "title": "Lee Majors,Star of ‘Fall Guy’ and ‘The Six Million Dollar Man,’ Dies at 87",
+          "url": "https://www.nytimes.com/2026/12/13/obituaries/lee-majors-dead.html"
+        }
+      ],
+      "rank": 1
+    },
+    {
+      "headline": "Violence against Asian Americans highlighted after NYC killing",
+      "summary": "The death of a Chinese immigrant killed in a New York subway attack has renewed focus on violence against Asian Americans.",
+      "source_count": 6,
+      "sources": [
+        {
+          "name": "Reuters",
+          "title": "Liang killing spurs talk on anti-Asian violence, NYC mayor tells NBC",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQWnZJcmtjeXo1T2VPajBvb2I4ZDc0WmV4UkM5cWV0dXBtTEIxTjVoSTdmci0yb1FjVVYzWFlJOU9iYXNkUnAyVFVxUEplV1NCT04zTXRuNVVvdTE2cURQaTdveDhPUUhuTjg0eHdGczE4NXBPd0xkOUxVLXIwY0dxSmZzamFnaGt0SlI4TkkxWjZGWGZOcEJWUXBXVGp0bVcxU09HMEs0S0ZwUnkxQ1E?oc=5"
+        },
+        {
+          "name": "AP",
+          "title": "Nationwide rallies honor Chinese immigrant killed by youths in NYC subway attack",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSGs3R0g4X195Nll0VFJTelZZQldVeF9DbzBVU1RMQmF5Q1AwR05ONkpvYjRLWGwzOW5qX0dvNnJuXzlvNTZYUmZtME5wd0NydjR1clJfREkxWktRdmFCUDZtX2gxSVV6UFJKVEJBbzJfT0VjUjRkWDNvMlZFLTBhMkllckJQVTh5bzN6ZC1kQzJpdFdLYlA4a0pCM2VNUQ?oc=5"
+        },
+        {
+          "name": "NBC News",
+          "title": "Mamdani on Jacky Liang: Violence against Asian Americans is ‘conversation that is far overdue’",
+          "url": "https://www.nbcnews.com/meet-the-press/video/mamdani-on-jacky-liang-violence-against-asian-americans-is-conversation-that-is-far-overdue-275189829682"
+        },
+        {
+          "name": "The Guardian",
+          "title": "Mamdani calls out ‘normalization of bigotry’ in wake of Milwaukee mosque shooting",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNmJTRDg1bWw3YUMyRDhRdjZWeWo5OGFOd25Sb0FFaHRWOHVOQlQ2eFNXY3ZEbjVCN0ppLU14WVFFZmM3Q2N5WUh5c1k4SFJDcWRYU2FwcURpRVE0R3YxWmV3Vm1CTzZSem1vQTNibnJSYWFFUk9PRXpNMGlEeWNvaTBvdnp4bkFZ?oc=5"
+        },
+        {
+          "name": "DW",
+          "title": "Rallies and recrimination in wake of brutal NY killing of Asian cook",
+          "url": "https://www.dw.com/en/rallies-and-recrimination-in-wake-of-brutal-ny-killing-of-asian-cook/a-80210725?maca=en-rss-en-all-1573-rdf"
+        },
+        {
+          "name": "The New York Times",
+          "title": "Rare Earth Shortages Raise the Stakes for Trump’s Meeting With Xi",
+          "url": "https://www.nytimes.com/2026/12/13/business/china-us-rare-earths.html"
+        }
+      ],
+      "rank": 2
+    },
+    {
+      "headline": "Serbian explosives factory blasts death toll rises to 14",
+      "summary": "A deadly explosion at a Serbian explosives factory killed at least 14 people, displaced thousands, and caused widespread damage in the region.",
+      "source_count": 5,
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Serbia explosion death toll rises to 14 as thousands still displaced",
+          "url": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Reuters",
+          "title": "Serbia tightens security as death toll from blasts rises to 14",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOX1dkY1Zra0c1WU9IZnRWbDhTMEs5SzhwT3Y2SGZYdEZrQWRaNkhRQ09ycVJ0OGx3aFdXZUp5YmlkWWhLaXF3Vkduam1MdDg1cEN6c0J0ZGRDVzRTSS14c2xpbmJHcll6UFhqOHNuWU01VzFSb2VDRVZmcmEweEs0cHhPbEt3U1BoRmhjSGkyVUZZbkY3a2NYaDM3eVJKZGR5eF84dVZUeXNNMUE0aTIzelctOA?oc=5"
+        },
+        {
+          "name": "AP",
+          "title": "Serbia increases security at military facilities following deadly blasts, acting president says",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMzJ1SVYtampGd2pZXzFUNWpRejcxUUV3RUswNG5nN25QdUtHdU9qQWZBX3diLWhaaEQ4LVRFX2RyQlhfYk04MFRpZEFUbm9uRmhLbUlvQ29MUWJoV2FtSThMNS1pQk96RlhJOEJwTnVwNkhSMU9NTE1ETERJeURKa2ZLdU5CakNINTUzdGZRdU1pcm0xdnN6RldGOXM2QmtNS1dvQjBNUXFLaGc?oc=5"
+        },
+        {
+          "name": "DW",
+          "title": "Serbian prosecutors probe deadly blast at explosives factory",
+          "url": "https://www.dw.com/en/serbian-prosecutors-probe-deadly-blast-at-explosives-factory/a-80211425?maca=en-rss-en-all-1573-rdf"
+        },
+        {
+          "name": "The New York Times",
+          "title": "Visions of Apocalypse for Neighbors of Explosives Plant That Blew Up",
+          "url": "https://www.nytimes.com/2026/12/13/world/europe/serbia-explosive-factory-survivors.html"
+        }
+      ],
+      "rank": 3
+    },
+    {
+      "headline": "Pope Leo appoints first seven cardinals of his papacy",
+      "summary": "Pope Leo XIV named his first seven cardinals, including the archbishops of New York, Paris, and Addis Ababa.",
+      "source_count": 5,
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Archbishop of Westminster Richard Moth to become Cardinal",
+          "url": "https://www.bbc.co.uk/news/articles/cmx20zd9qxzlo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Reuters",
+          "title": "Pope Leo to appoint first seven cardinals of his papacy, including New York's archbishop",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRE5GUExxQVJ1Wi0tc1VBUVI1R09zdlN1VXhDdy1kc1RJNV9mem1wSVNHX2IyRS00UmVNVUdSaktUZzd2TWZhcGNWRHB0ajdlb0lkUjFYWnJDeUF3WkZaWjlzSWNjN09SMkItMmVFRDJXeG9TMUVQWFgwWWRWdE12VTJaM2ZLck9XVG1jb1Z2WUIxeHg2ejlfRUtKSXRvcDE1dlNVaUI2bXl0MnlhZncybnF1X1JQZnc1UnE0clFNTmF1Zw?oc=5"
+        },
+        {
+          "name": "AP",
+          "title": "Pope Leo XIV names his first 7 cardinals, including the archbishops of New York, Paris, Addis Ababa",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQRjMtcTZ4dzQ4eHpRVDQ0V0JDN1NxWXZGMWZyLWNPSjc0a1hpVGEyZExFZE9DUlo0NmVWYjNkX1FTR21Wc1pRT3lBdWFxT2NJT2lfRzdWOFB4T1VKd3BTQWtCM1hPd0NzaVlncjBTR0IyZUF4S2psdjBxYjZhOGZWT2VpZVlial85cGlmbm5ob0NBRzJWcXItZ1lR?oc=5"
+        },
+        {
+          "name": "NPR",
+          "title": "New York Archbishop named among Pope Leo's first new cardinals",
+          "url": "https://www.npr.org/2026/12/13/nx-s1-6077452/new-york-archbishop-named-among-pope-leos-first-new-cardinals"
+        },
+        {
+          "name": "DW",
+          "title": "Pope Leo XIV appoints 7 new cardinals in first papal picks",
+          "url": "https://www.dw.com/en/pope-leo-xiv-appoints-7-new-cardinals-in-first-papal-picks/a-80212320?maca=en-rss-en-all-1573-rdf"
+        }
+      ],
+      "rank": 4
+    },
+    {
+      "headline": "Escaped tiger in India recaptured after days on the loose",
+      "summary": "An escaped tiger that fled an Indian zoo was safely recaptured after an eight-day search.",
+      "source_count": 4,
+      "sources": [
+        {
+          "name": "Reuters",
+          "title": "Tiger that escaped Indian zoo safely recaptured, minister says",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQNGFKSzJlY2Z6aTNKeXFCaTJVVzJ5UjZwMGRpdlFzVDJLc1poUmViWjQyQkZwWmNVa1lXb2pvNUVEX1Z1aDdJb1VQUWhtQzZXT0ZCRnY1ejdXcms1N0FILVV1WW42SUpfQnZvSkZZeWhPT1pLNU9EOUdFdVFJc3BiX3dJa2RKd1M0ZVZWVHZlQThDdU83b2lVbUJXYU1TeS1NNHZleHVQSDVBcmN2cm1Eb1Vhdks2SHFMaTROUTdrcGlqdkE?oc=5"
+        },
+        {
+          "name": "AP",
+          "title": "Rescuers capture an elusive tiger after a frustrating 8-day search in southern India",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOM1VLNmpQcEZCU1hqSllSaElXSVQ2eGx4dl91TDdyT1RxZm91aFJNcFV6N1VxQ3RON0cwZloxQkEwOGtHWl9MVUtKcTFFYTdIdUt6Z1EyV0lLVm1sdUV2MEllYnZkRTdmT0wxbUxjV3hzN18yOUJTRGZZeXZXR2VZYl9hakhsNXh1Q1VfWGxJemk5aFdwcXFLajAxYzZiclRUamFMTWdMRy1ka1JoOUE?oc=5"
+        },
+        {
+          "name": "NPR",
+          "title": "After 8 days on the lam in an Indian forest, an escaped tiger has been captured",
+          "url": "https://www.npr.org/2026/12/13/nx-s1-6077505/tiger-caught-india"
+        },
+        {
+          "name": "DW",
+          "title": "India: Escaped tiger recaptured after days on the loose",
+          "url": "https://www.dw.com/en/india-escaped-tiger-recaptured-after-days-on-the-loose/a-80211086?maca=en-rss-en-all-1573-rdf"
+        }
+      ],
+      "rank": 5
+    },
+    {
+      "headline": "Canada's former Prime Minister Paul Martin dies at 88",
+      "summary": "Paul Martin, Canada's former Prime Minister, died at age 88.",
+      "source_count": 3,
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Canada's former Prime Minister Paul Martin dies aged 88",
+          "url": "https://www.bbc.co.uk/news/articles/cwj3kdx61ln8o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Reuters",
+          "title": "Former Canadian Prime Minister Paul Martin dies at 88",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQMWI2NEExMWV0V0czOVI5cGsxMTRDU1MyREZGS1BPVFFJRTdkTTh3X2cwRUQ3ajd5cklnWm9mNWNlc0JFWVg3eGdJSEdFSVR6ck1pdmJLR3hTc0pfOUZYS0JEUG9sZV9vYUY1MnJqTFhtQk9zNDM4LUJaVGhCQ0RTXzBockNaSXctbjlkOUxoeHJuY1JOM1RLOE1MOURid1E?oc=5"
+        },
+        {
+          "name": "AP",
+          "title": "Former Canadian Prime Minister Paul Martin dies at 88, his sons say",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxONVpVR2xRNF9SWU91LWhhZlhpVE1jOGM2R0xkU3pHTGJZS0h3QlJFWF9FOVVtbDMtMXNLYnpzT0F6OFVYU0lQQ0NEcmpRbnZLdE05UUZZcWN2T1E5ZDVxdGEtcUdOLVh4ZXROb1RnbG4tck0yWHFaT2tpUFpDV3Y0TG9GTWdjSDRQYlJSVEJEX0JKc0pOYWRaSA?oc=5"
+        }
+      ],
+      "rank": 6
+    },
+    {
+      "headline": "Trump to meet with new Israeli PM Eisenkot in Florida",
+      "summary": "Trump is set to meet with Israel's new Prime Minister Gadi Eisenkot for talks in Florida this month.",
+      "source_count": 3,
+      "sources": [
+        {
+          "name": "Reuters",
+          "title": "Israel's Eisenkot expected to meet Trump in Florida this month, officials say",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZHZRajF3eml6QUxuZ2szcXRYUGFud0lLcVRyXzdUZXZ3NVVqOWFaelhRRkVVV29qTXJ2b1ZPd2tESDdCZXlnTWlwUEZlRUdtVy1OWHRQRXF0V2NsWFZCS3I4MFIxV1YyVDFPYjR1QmJxWVdGUzA4QlFwMXFqdzNrZS10Q1V1UHBGeW03NGZxYjM0YUV6S3hEQ3BtY0gtMk1uTG83SkNveWdHTTlYUkkzWDljb0M?oc=5"
+        },
+        {
+          "name": "AP",
+          "title": "Trump will host new Israeli PM Eisenkot for talks in Florida, officials say",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPR01xaUJkai1Vc3Z6dF9tMy1yZG5BUEhrRkZLUjdWbnZ4ZG55d25taE5lN1hBcWZzbFpJUW9VQzZVTmVQRmUzNmFxZXBZY2J4VFVGUF85dTlFczBLVVloRTNlY29PLU9wbnVwZW5iMVJIcjJNaDByX1NLM0VHdV9VWktUMGVLMVdOTEtrOEVsQjdzcmlxUjVxcHRjb2tZdw?oc=5"
+        },
+        {
+          "name": "NBC News",
+          "title": "Trump set to meet with new Israeli PM Gadi Eisenkot",
+          "url": "https://www.nbcnews.com/politics/trump-administration/trump-set-meet-new-israeli-pm-gadi-eisenkot-rcna614366"
+        }
+      ],
+      "rank": 7
+    },
+    {
+      "headline": "Judge blocks Trump's Washington DC golf course project",
+      "summary": "A judge blocked Trump's planned renovation of his Washington DC golf course in another setback for the president's Washington projects.",
+      "source_count": 3,
+      "sources": [
+        {
+          "name": "Reuters",
+          "title": "Judge deals blow to Trump's Washington golf course project",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRkZ3YkRfRXVFNkczYkV6dklFQzc1NEJUN2t3a0VOLWo2c2Nkc3haQnl5QU4tdEYtSnhCRjVLLTdUWWctNXU5UFJndjBoZ1Q5ZnppSlhJRHQ1VWVuTnpBeDZDdkN0VlJ1WDR1czN4NVYtTzdkcGxZYkpKYzl3cUlheVlIZWFaTk5Gc2RLMmxmSGRlZWZhRUFVTXNhaDh2QWtwZHc4MkFic2FLbms?oc=5"
+        },
+        {
+          "name": "AP",
+          "title": "Judge blocks Trump’s DC golf course redo in latest setback for the president’s Washington revamp",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNelpPN0hGRTI5S0RaWF82RUpKN3VVNHAxTWMwN3RqREJ5SnNQdHEzblNDczZWSXJkZ3JKczRQa0pjUUV5dkVCdGVqMDhDMHZOZ29HLV81dlRqYmhMR2xaSGp1c1BwZXBfNDRxbFFhdWJaeG5kcms4NmVyaFRXSlppUnV2VEVzem5Zc3pTS1d3eTVxd1R6Q0RJbg?oc=5"
+        },
+        {
+          "name": "NPR",
+          "title": "Judge blocks Trump's DC golf course redo, in latest setback for the president's Washington revamp",
+          "url": "https://www.npr.org/2026/12/13/nx-s1-6077377/judge-blocks-trumps-dc-golf-course-redo"
+        }
+      ],
+      "rank": 8
+    },
+    {
+      "headline": "Gunmen open fire on Nigerian opposition leader's convoy",
+      "summary": "Armed men fired on the campaign convoy of Nigerian opposition leader Atiku, according to his campaign.",
+      "source_count": 3,
+      "sources": [
+        {
+          "name": "Reuters",
+          "title": "Armed men fired on Nigerian opposition leader Atiku's convoy, campaign says",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNSEQ4ZnNFX3l4VG5NVklVXzBQd3ROV2hvdDRjWG5JNVhQQmdweUctTFpweFA5bzJjLUFnUzdRSHJfMkl6U1pndUdMSk9qQ2NBMGg2ZUhZbUVCMmhZdm5seEFWQnQzVG5QSVpaX0xtVk1EYXNUajBENy04SXRMLW11TlRQM0xuNl9aTHhFSU04U184VTNqeUJxeXJxOGFDaDBUUUtEcGt5U2JNYUZYajZyZ1F4NjdtR3NiNGFv?oc=5"
+        },
+        {
+          "name": "AP",
+          "title": "Gunmen open fire on Nigerian opposition leader’s convoy, campaign says",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQeFNoUDZ0WWdiV3ZKdU1SWWx5VjR4aWFrUU9aQXV1UmhPNWhsb0FWZHdUaTZIUlBwWlN2YlVxbGtrcEJFbzR4VDNOUzg0dEg1cFFVUUh6Y0VlVlFieUlSRUE4ci1hQWVicGhjUEs2RGttNGdORjJ5cXRHNHpEelI2NGl3bW1IbDZxMmlDUVhhelhUTzFCb0Y1d1NNeWlVd1U5Q3VwSk1R?oc=5"
+        },
+        {
+          "name": "DW",
+          "title": "Nigerian opposition leader Atiku decries alleged attack on campaign",
+          "url": "https://www.dw.com/en/nigerian-opposition-leader-atiku-decries-alleged-attack-on-campaign/a-80213370?maca=en-rss-en-all-1573-rdf"
+        }
+      ],
+      "rank": 9
+    },
+    {
+      "headline": "Israel's new Foreign Minister seeks diplomatic reset with West",
+      "summary": "Israel's new Foreign Minister announced plans to reset international relations while continuing military operations in Gaza.",
+      "source_count": 3,
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Israel's new foreign minister says suffering of Gazans is 'human tragedy'",
+          "url": "https://www.bbc.co.uk/news/articles/c6p9d3n7981ro?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Reuters",
+          "title": "Israel's new foreign minister says relations with the Palestinians not a 'zero-sum game'",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPNWdBQjZRXzhvZW5hYjlzWHZ3NzZxd21nN0FZcFZ6VTI5RkliUFNSaWVHaFNxazNpTzY2ZmV6Y1h1M1poUE1UUG1JaWF2NHRZd1lZRVgwMklQNnc2TURKd0ctaHNJM1ZZWXRaT0lrUkRDV0Zja2FBS0ZQVEFnczlndkY1dlNKVVBYVm10YnBlVjZydy00RU1WNGRzYlFqZE5ReWF0TkF6MmktMkROVnlhSjk2SXFDdHFTYkVPRlA1OHZNWG8yQ25jRUlOREkzQQ?oc=5"
+        },
+        {
+          "name": "DW",
+          "title": "Foreign Minister Lapid says Israel will reset international relations",
+          "url": "https://www.dw.com/en/foreign-minister-lapid-says-israel-will-reset-international-relations/a-80213988?maca=en-rss-en-all-1573-rdf"
+        }
+      ],
+      "rank": 10
+    }
+  ]
+}
