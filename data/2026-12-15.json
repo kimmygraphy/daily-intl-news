@@ -1,0 +1,261 @@
+{
+  "date": "2026-12-15",
+  "crawled_at": "2026-12-15T22:05:21+09:00",
+  "feeds": [
+    "BBC",
+    "Reuters",
+    "AP",
+    "NPR",
+    "NBC News",
+    "The Guardian",
+    "DW",
+    "The New York Times"
+  ],
+  "items": [
+    {
+      "headline": "G20 summit opens with leaders divided on AI, trade, Ukraine",
+      "summary": "The G20 summit began with world leaders expressing divisions on artificial intelligence governance, trade policies, and the Ukraine conflict, with Putin joining by video address.",
+      "source_count": 7,
+      "sources": [
+        {
+          "name": "Reuters",
+          "title": "Trump, Xi take centre stage at G20 as trade truce nears expiry",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZGNEU0pmYTFPc3FTZWR4Z1JLbkE2dzVreHFucUY3SlRXSWw3UjdYbDZHUDVTa0hvbXNTcjBPRlFZTklsWTkzZ3pJS2Zhb21LQ0trQnpkVUdCUGNjOUFvNmNSd3BZelZnX2w5c3o4Zy1VZkllcEU5WmRRTS01dldhdGJveC1rWTNEUk1jN1NnV0Q5ajVOU2MxNThHZmZsT2RCeWw0aUZn?oc=5"
+        },
+        {
+          "name": "AP",
+          "title": "Trump will press G20 leaders for more energy production and make a brighter pitch for AI",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPa2ttQ1Q5RUNQOWI0cXRXcXh6RURzY19zSTlNLVpBVmdRUV9wSmZleW5Sc1BsR1ZMQUphZmVYMVd6RWFpOEFRRHMzNnBGczZhTlFxWHdaVFZuaWctZUpEMjJKaWpXYjRjeFFwbm9Jejl5Rm44OFhQOUl0LUh2ZERKMS1pMTg1c2RJSk1pM2ZyaHNvNFl4?oc=5"
+        },
+        {
+          "name": "NPR",
+          "title": "G20 begins with notable absences. And, teen to be charged as adult in Liang killing",
+          "url": "https://www.npr.org/2026/12/15/g-s1-159259/up-first-newsletter-g20-james-comey-ten-commandments-liang-jiecai"
+        },
+        {
+          "name": "NBC News",
+          "title": "Putin’s Controversial Return to G20 Summit Fuels Tensions",
+          "url": "https://www.today.com/video/russia-s-putin-makes-speech-via-videoconference-at-g20-275292229518"
+        },
+        {
+          "name": "The Guardian",
+          "title": "Burnham ramps up warnings on threat of ‘catastrophic’ AI event as he sets out case for G20 deal",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSU04VURzQ0VlN1VCRWV5QnZ4aDk0QzlNcmRmcVVvWDFSOXZSR29tMldaUDhDdEdmWDcxaUczbGtLNzNIM2FISDRxd29EQjQ5YThSZExHaERvS3NWT0E0elRQRjZaZzd0RWdUVDF4UlRUbUd5cUlsa1ZmRGlaUU5GSllJQlBfRTdxMXhheUwyOHBBRlZuRTRDLXBmdmVtUk1GNXZYdg?oc=5"
+        },
+        {
+          "name": "DW",
+          "title": "G20 Summit: Germany's Merz calls out Russia over Ukraine war",
+          "url": "https://www.dw.com/en/g20-summit-germany-s-merz-calls-out-russia-over-ukraine-war/live-80214236?maca=en-rss-en-all-1573-rdf"
+        },
+        {
+          "name": "The New York Times",
+          "title": "Putin Joined the G20 by Video. Then His Phantom Haunted the Summit.",
+          "url": "https://www.nytimes.com/2026/12/14/us/politics/putin-g20-summit-video.html"
+        }
+      ],
+      "rank": 1
+    },
+    {
+      "headline": "Two planes collide on tarmac at JFK airport in New York",
+      "summary": "Three people were slightly injured after the tails of two aircraft collided on the ground at John F. Kennedy Airport in New York City.",
+      "source_count": 4,
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Three people injured after planes clip tails at JFK airport in New York",
+          "url": "https://www.bbc.co.uk/news/articles/cqvg20m52zm1o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Reuters",
+          "title": "Tails of two planes collide on ground at New York's JFK airport; three people slightly hurt",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOOGdvOXJsQ3pnd0g2UzFLRVhmMERkdVNQMUFUTE9Ed1JLc2dSQ0NHc1poWWNLN2FNMmtuZmh4dkV4SGgyMlo5MU9GWkU1RGxjWUd2MUJNWWh5Q2pXVVlpVFJ2T3poMVBQZ2FscXYya09tMk1iSGpBODF2clZZY1VvR2hSa3ZaUHRINU9wT2VhekJwVVE1aDBRWjZ6emVWcTlhQk1Nd2pVcU4wX3M?oc=5"
+        },
+        {
+          "name": "NBC News",
+          "title": "Two planes collide on JFK airport tarmac, minor injuries reported",
+          "url": "https://www.nbcnews.com/news/us-news/two-planes-collide-jfk-airport-tarmac-minor-injuries-el-al-endeavour-rcna614664"
+        },
+        {
+          "name": "The New York Times",
+          "title": "Plane Collision at JFK Airport Leaves at Least 3 Injured",
+          "url": "https://www.nytimes.com/2026/12/15/nyregion/jfk-airport-planes-collision.html"
+        }
+      ],
+      "rank": 2
+    },
+    {
+      "headline": "Warren Buffett leaves millions to longtime employees in his will",
+      "summary": "Billionaire Warren Buffett's will includes substantial provisions for longtime employees at his headquarters in addition to family members.",
+      "source_count": 4,
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Billionaire Warren Buffett leaves millions for longtime employees",
+          "url": "https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "AP",
+          "title": "Billionaire Warren Buffett leaves money for his family and all the longtime employees at his HQ",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQeXJmU1RwZjF1V2hHcEhYMnZNRl81eHptd002RlhUWlhFbUFhaDk3TFI4cHp2VjZuOFNON0NfTmFiUkhMTU1oQ2otMVVqSTZLOFRXUXB2QzBSaXNVajlPcXpPMDdCUXZIOU11VF9zbTZEMzN2cWk3Wk5DMjdlSzFsekxjcXJsX2FZTEdudGVsX2JHNHF4dC1UVnhpUU41dnNOeHR5Q2dwVFh5eG5nWXRQc0pYanI0aXFQaXAyZlc1dG0?oc=5"
+        },
+        {
+          "name": "The Guardian",
+          "title": "Warren Buffett’s will sets aside millions for his longtime employees",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNd2QtWkVDeG1Ha1pJTWR3S3AyTEpVN2l4bXpROXBZTWxGUGdGYTM1VC1BOGdvVGEyY2NPZUxGenVwSjVmcWkzUmMyTjNNRnlrMUE0Vm42Qm1oVkNyTTVhdktkUnBjZ05SN3NEN2Zmdy1Cc2t2NzRCWVRidzg5ODVPd1lkOW91YTEzYTV0SkRB?oc=5"
+        },
+        {
+          "name": "The New York Times",
+          "title": "Warren Buffett Didn’t Forget Employees, Journalists and a Bridge Partner in His Will",
+          "url": "https://www.nytimes.com/2026/12/14/business/warren-buffett-will-beneficiaries.html"
+        }
+      ],
+      "rank": 3
+    },
+    {
+      "headline": "Trump criticises some G20 leaders, pledges energy and AI push",
+      "summary": "At the G20 summit, Trump expressed dislike for some world leaders and committed to pressing for increased energy production and a positive case for artificial intelligence.",
+      "source_count": 3,
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "'Some of them I do not like': Trump on G20 leaders",
+          "url": "https://www.bbc.co.uk/news/videos/crjwjed5jn2vo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "AP",
+          "title": "Trump will press G20 leaders for more energy production and make a brighter pitch for AI",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPa2ttQ1Q5RUNQOWI0cXRXcXh6RURzY19zSTlNLVpBVmdRUV9wSmZleW5Sc1BsR1ZMQUphZmVYMVd6RWFpOEFRRHMzNnBGczZhTlFxWHdaVFZuaWctZUpEMjJKaWpXYjRjeFFwbm9Jejl5Rm44OFhQOUl0LUh2ZERKMS1pMTg1c2RJSk1pM2ZyaHNvNFl4?oc=5"
+        },
+        {
+          "name": "NBC News",
+          "title": "I don’t like or respect some of you, Trump tells world leaders at G20",
+          "url": "https://www.nbcnews.com/politics/donald-trump/trump-world-leaders-g20-like-respect-putin-ukraine-lavrov-rubio-vance-rcna614673"
+        }
+      ],
+      "rank": 4
+    },
+    {
+      "headline": "AI governance concerns prompt early consensus among world leaders",
+      "summary": "World leaders at the G20 summit are finding early agreement on the need for guardrails and responsible governance of artificial intelligence technology.",
+      "source_count": 3,
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Dangerous AI incident could be weeks away, warns PM",
+          "url": "https://www.bbc.co.uk/news/articles/cm0ev0nq0e40o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "AP",
+          "title": "The need for AI guardrails brings some early consensus among world leaders at the G20 summit",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPdkRueHVPVTBmTlBmWEV5cl8yWlVNLW8xUXdPc3o3NFRDQjd5OTBXcC15dTNQWTZIb3NiNmhKSmlCTlFOSWQ0R01rOFZPZEliYnl3Y1ZUdThLMkRrZVVqY01FTDU0UTRiRXRXZkVQVlNXbGdKOTNoYmc3c3dFRXNjWUdrSVJRQkE?oc=5"
+        },
+        {
+          "name": "The Guardian",
+          "title": "Burnham ramps up warnings on threat of ‘catastrophic’ AI event as he sets out case for G20 deal",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSU04VURzQ0VlN1VCRWV5QnZ4aDk0QzlNcmRmcVVvWDFSOXZSR29tMldaUDhDdEdmWDcxaUczbGtLNzNIM2FISDRxd29EQjQ5YThSZExHaERvS3NWT0E0elRQRjZaZzd0RWdUVDF4UlRUbUd5cUlsa1ZmRGlaUU5GSllJQlBfRTdxMXhheUwyOHBBRlZuRTRDLXBmdmVtUk1GNXZYdg?oc=5"
+        }
+      ],
+      "rank": 5
+    },
+    {
+      "headline": "Oklahoma town's entire police force resigns after traffic stop controversy",
+      "summary": "The police department in an Oklahoma town resigned following public outrage over a violent traffic stop incident involving a 70-year-old woman.",
+      "source_count": 3,
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Oklahoma town reels after police force quits following violent traffic stop",
+          "url": "https://www.bbc.co.uk/news/articles/cm5y15nqgyx4o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "AP",
+          "title": "Citation thrown out against Oklahoma woman shocked 3 times by Taser in traffic stop",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZzJPQmRlM3B4RTRXSktLS0lYeXRuSkZNd3JJYzcweVlrdGFCUkRkSHluXzNqaHBLSUxpVmNQbm4tWVFIdXlVT3BhXzJFd1ZwR3hYUC11ejZtYUdfVEhzOUg5QkRHdVFTUDJlN3lUcS12bHRnb3hlSnV3UkFtcTM3YURDMEpCd0JKclJZR0d6WE81QzZvZmczeTQwSGxLQjFDZXlXeml1OUlWN1k?oc=5"
+        },
+        {
+          "name": "The Guardian",
+          "title": "Oklahoma town’s entire police force resigns after outrage over 70-year-old woman’s arrest",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQdUZfQjhkWTFmeWg1RHZVTzQ3Z2FDRWludVhyUzh4MTdFY041UDVQbFNJQm9oa1liUlROMlQ0cWtGaVZxVktrTVg5ZmdyQmJub3ZxVnlGRzk5Z1ZzM3JpbUZXbjRtSWx0a2tISFRmWEhMSVAzS3hNblRpNXoxRGNUYktfUVUyblBfU1E?oc=5"
+        }
+      ],
+      "rank": 6
+    },
+    {
+      "headline": "Judge dismisses classified leak case against ex-FBI Director James Comey",
+      "summary": "A federal judge threw out criminal charges against former FBI Director James Comey in a classified document leak case.",
+      "source_count": 3,
+      "sources": [
+        {
+          "name": "AP",
+          "title": "Judge dismisses classified leak case against ex-FBI Director James Comey",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPa1pVY2tiNm9uLWgyb013RDRMcG5SeFd5aHBYdlRoenEzZkZ0VTVXcjVieGhUSUxrMFM5eFhQeTlLbGliZWNFZ0JQV3ozNUJ2UnFsSDMyRmpwQTI3MUdfVlNqMUpNSTNQYWtrWG9FOHRBVjZKZ0lxM1g3a1NXaGhfMi12U2xsSzdBTG9wTzcwWlpsM2FPNzBiY3cwdw?oc=5"
+        },
+        {
+          "name": "NPR",
+          "title": "Judge dismisses classified leak case against ex-FBI director James Comey",
+          "url": "https://www.npr.org/2026/12/15/nx-s1-6079609/judge-dismisses-case-james-comey"
+        },
+        {
+          "name": "NBC News",
+          "title": "Judge tosses another Trump administration effort to charge James Comey",
+          "url": "https://www.nbcnews.com/politics/justice-department/judge-tosses-another-trump-administration-effort-charge-james-comey-rcna614601"
+        }
+      ],
+      "rank": 7
+    },
+    {
+      "headline": "Car finance compensation scheme cancelled, affecting millions of drivers",
+      "summary": "The UK government axed a car finance compensation scheme, leaving millions of drivers facing possible payment delays and financial impact.",
+      "source_count": 2,
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Millions of drivers face possible payment delays after car finance compensation scheme axed",
+          "url": "https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The Guardian",
+          "title": "‘Total embarrassment’: FCA ditches £9.1bn car finance compensation scheme",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVTNINGtMRnk4WXNCTmdWQVU1ZE9tZzR6b0lDR3JhZzZSSkdMam02QVJXNkEzTWNVSUZsSjBsQWFzN1FTR3o1Z0hMbHZxbHNUVXNlYUxObi1XZ3hkQ003aWxUQVBIX1VLQXZ6RlY5aEdtT0hobEgyWXBIZlJTXzZYT2NKbnFMWjYyUm1Kb0sweDFkUVlwZGpxb1JINTg0dw?oc=5"
+        }
+      ],
+      "rank": 8
+    },
+    {
+      "headline": "Ukraine and Russia to conduct largest prisoner exchange",
+      "summary": "Ukraine and Russia are preparing to exchange prisoners in what officials describe as their largest such operation to date over the next two days.",
+      "source_count": 2,
+      "sources": [
+        {
+          "name": "Reuters",
+          "title": "Ukraine, Russia to hold largest-ever prisoner swap over next two days",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQcjdaT0lIQjNYZUVweEVHWHlBMmU4aEdMNmU2RUFORUxfOUFpNHkxX2JfcDVFemNGSDlveGpEMkk0cjhtUS1MUFc3S05hNEpjdnNmMW5XQkF2eHlmUGp6Q0FNRmlaZXVkZlV2c1Z0NUF0RWVHWVNMaHdXanlUQWg4bjl4ZFQ0STJEWTRWNVlzNlFDY2pXd0M1RXRhdmZrbExETHhrekVfNjhTa1lBMm1XTFJSM1hkdkNVRXJ1cQ?oc=5"
+        },
+        {
+          "name": "DW",
+          "title": "Russia and Ukraine set for largest prisoner exchange",
+          "url": "https://www.dw.com/en/russia-and-ukraine-set-for-largest-prisoner-exchange/live-80226795?maca=en-rss-en-all-1573-rdf"
+        }
+      ],
+      "rank": 9
+    },
+    {
+      "headline": "50 miners trapped in India coal mine after explosion",
+      "summary": "Rescuers have lost contact with approximately 50 miners trapped underground in West Bengal for over 40 hours following an explosion at the coal mine.",
+      "source_count": 2,
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Watch: Massive search operation for 50 miners after explosion in West Bengal",
+          "url": "https://www.bbc.co.uk/news/videos/cq62pyee722ko?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Reuters",
+          "title": "No contact with 50 miners trapped in India coal mine over 40 hours after blast",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOOXVBZnVaRXBhNzFlWHlhc01GQy15LVdRX2tEdDhEZERBM0w2Vm5ENlFNNTY4OHlTWlFEWXhXOTcwSm93WlRNZWhnUVIxTU1hT2hzUXNfSkR2WEhuZzUzYTEteWJTaVVUZmNrRlNqU2sxdURqcjUwOFRYdkFBWDhGanVOSE1oWkxwMVJBYXlBdWRHMTFvaFRENkxQUDNWRmQ4XzAyeG85YlhSZW9rOVB1SA?oc=5"
+        }
+      ],
+      "rank": 10
+    }
+  ]
+}
