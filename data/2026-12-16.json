@@ -1,0 +1,281 @@
+{
+  "date": "2026-12-16",
+  "crawled_at": "2026-12-16T22:05:22+09:00",
+  "feeds": [
+    "BBC",
+    "Reuters",
+    "AP",
+    "NPR",
+    "NBC News",
+    "The Guardian",
+    "DW",
+    "The New York Times"
+  ],
+  "items": [
+    {
+      "headline": "Immigration officer charged with murder of Alex Pretti",
+      "summary": "A federal immigration officer was charged with murder for fatally shooting Alex Pretti during an incident in San Francisco/Minneapolis.",
+      "source_count": 7,
+      "sources": [
+        {
+          "name": "Reuters",
+          "title": "Police release video of educator shot by off-duty customs officer in San Francisco",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNeUY0UjFlcEtxbzFMT0dRdTd4VmVxV284U2dfWmRtM3kyazdUbFVuLWtLdXBkdHJnSVhsYlNmbUdieTcxdUFNUl90d2twcEZkdHltUUlyY1lLX2hBMWxLZ3RLSlU3cFlwc1dHX2tzZ3FQRnJDSVJSTzFvTVBpRWhRR0lRZ3FJTmt1M2h6LS1fUWI4ZTU5NW9wWXppek9QMWdPN29JM2R2VU5HMDA2dW5VMVFyYngxQXFLMmc?oc=5"
+        },
+        {
+          "name": "AP",
+          "title": "An immigration officer is charged with murder for shooting Alex Pretti in Minneapolis",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQQi05SkFuN1l4NkJKSDZKY3RYWm1DWHFaRVJZOFhPRk9NMDhaZmF4VVdVWjQ0WXNzdEh6cTZUX3o5NFdpX3dfOFV6ZDhCVXNpcGxVcmJPX0pIOEwwdFhyWHNpMkNsQVBOeUthZDhobVgycnEwY3d0VERVTWNsOEFMTkNFOU9neVd0Qkd3T05zWVl1MXdHbEhHbE5vZw?oc=5"
+        },
+        {
+          "name": "NPR",
+          "title": "Officer charged with murder in death of Alex Pretti. And, takeaways from G20",
+          "url": "https://www.npr.org/2026/12/16/g-s1-159548/up-first-newsletter-jesus-ochoa-alex-pretti-g20-russia-ukraine-howard-lutnick"
+        },
+        {
+          "name": "NBC News",
+          "title": "State prosecutors charge immigration agent with murder in shooting of Alex Pretti",
+          "url": "https://www.nbcnews.com/nightly-news/video/state-prosecutors-charge-immigration-agent-with-murder-in-shooting-of-alex-pretti-275337797637"
+        },
+        {
+          "name": "The Guardian",
+          "title": "Minnesota prosecutors charge federal agent with murder of Alex Pretti",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPalZwLTJCV3BLcnU3a25xbE0wZVZTRVNWZ2JQOTlKWGtZbGJ6Z2xIOEVhSldRZllsUm5FZmVzOTFXd3lXTV9ZR0V6c3FmUnBUMmNjXzd1cmZka0tnV3k3Wi0zV1NhLXRESUhNWlU0a1BrREFBdVp3SG44LWI2RFVwdmJRaktFNHNPT2pqaWp3?oc=5"
+        },
+        {
+          "name": "DW",
+          "title": "US: ICE agent who killed Alex Pretti charged with murder",
+          "url": "https://www.dw.com/en/us-ice-agent-who-killed-alex-pretti-charged-with-murder/a-80235612?maca=en-rss-en-all-1573-rdf"
+        },
+        {
+          "name": "The New York Times",
+          "title": "Pretti Case Will Be a Battle Over State vs. Federal Rights",
+          "url": "https://www.nytimes.com/2026/12/15/us/minnesota-ice-pretti-case-legal-challenges.html"
+        }
+      ],
+      "rank": 1
+    },
+    {
+      "headline": "Russia-Ukraine prisoner exchange reaches record 500 each in major swap",
+      "summary": "Russia and Ukraine exchanged 500 prisoners from each side in the first stage of a major prisoner swap, with US envoys overseeing the operation.",
+      "source_count": 6,
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "US envoys Kushner and Witkoff attend second day of Russia-Ukraine prisoner swap",
+          "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Reuters",
+          "title": "Ukraine and Russia begin second day of biggest prisoner swap",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNY0pLNHhNT2JfUnBucUZNalMyeWRfdU5JUW9xbnVIRjdDV1k1U1RLdFJpRE9vdG9TLXdTNjhieEdEMWZyOENqNjVoMURDb05RRXJ5MmNuYlZhN3F3MlJLY3BqVE1kcXh3dmtJWFE3aGhuazVFeGxJWHFMRjBad29Idzh0Y1lWdDZLaFp6bUY2ZUI3UjdFdzUzc0UzRDN3WjVYdHJ1cjBGdw?oc=5"
+        },
+        {
+          "name": "AP",
+          "title": "Trump envoys go to Belarus to see major Russia-Ukraine prisoner exchange",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMDRtRTJka3d2X0VXMVVLWFJCWGQ3Vk03YXZ3LXVwd1dOakxEbWlZUklvV2hiUTZ6LTE4YXpuWEFkdU1zMTUxcTZMNDFNVkJ1WEZrSFdzeEZKaTJKTXhra2ZvbWs1X052b1ZBMlFsY0ozcGd4V3UzN1hMVFVLR3NFNWhYWVRTc2RmeklDSjlJS1RNZXlvTDFVQTFXa1JFMm8zVVhQYk5MYw?oc=5"
+        },
+        {
+          "name": "NPR",
+          "title": "Russia and Ukraine say they've exchanged 500 prisoners from each side",
+          "url": "https://www.npr.org/2026/12/16/nx-s1-6080847/russia-ukraine-prisoner-swap"
+        },
+        {
+          "name": "The Guardian",
+          "title": "Russia and Ukraine to exchange record 3,400 prisoners over two days",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOYnR6YmZibHBySEVsV1ZWSmJiTXRKckIxSDgwaFVMU1VuOHBlbElxY0VsS2pUY3RTRll3ZTFFb3BZdWxkTmZNU1FWMmdpamI1cE9LazdXT09DMlptMURzbWJCUm1EWTlDYTlQX09XQUpiQWptNUZWZkR6Ni1tenhXVVF6cGw?oc=5"
+        },
+        {
+          "name": "DW",
+          "title": "Ukraine: US hails record prisoner swap as Russia's strikes continue",
+          "url": "https://www.dw.com/en/ukraine-us-hails-record-prisoner-swap-as-russia-s-strikes-continue/live-80238867?maca=en-rss-en-all-1573-rdf"
+        }
+      ],
+      "rank": 2
+    },
+    {
+      "headline": "G20 summit concludes with no Ukraine mention in final declaration",
+      "summary": "The G20 summit ended with a final declaration that made no mention of the Ukraine war, amid tensions over Russia's participation.",
+      "source_count": 5,
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "G20 exposes rifts between Trump and allies on Russia",
+          "url": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "AP",
+          "title": "Takeaways from the G20 summit: Putin by video, the AI divide and Trump’s bromance with Xi",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPRUlpeGJkdU9QOTlaRVIzMG84YnJqZmk5ZWtrOU85R0l6dllFWkJtS3ZtMWNpT0ZKUExaVVlRempyUVJkWE95eVhPUVozcHZ5S0NyNDcyZ3VFRFp6SGRoVnJzZGVqcTRPTUluY0xJaWFrVlE3ZGFmOEdZUUJfSjdORkNPWDJDV3NTQW9LUXU2cUo?oc=5"
+        },
+        {
+          "name": "The Guardian",
+          "title": "G20 declaration makes no mention of Ukraine war after Lavrov controversy",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBfc0V0VTl6TXcyYnM4Q1AtQUVMbS1pRkF0QkFQQ2MzWFN3M3pyU08tNDdHVlcyWFhKcWx4emFXaFN1TTNDb29hRGRVMlF3MmpiTGtDWU5zd2sxaFY5VFdYWDk2dHZoWUhLQXpxck9Dc0R1dw?oc=5"
+        },
+        {
+          "name": "DW",
+          "title": "G20: No mention of Ukraine in final 'Doral Declaration'",
+          "url": "https://www.dw.com/en/g20-no-mention-of-ukraine-in-final-doral-declaration/live-80214236?maca=en-rss-en-all-1573-rdf"
+        },
+        {
+          "name": "The New York Times",
+          "title": "5 Takeaways From the G20 Summit",
+          "url": "https://www.nytimes.com/2026/12/15/us/politics/g20-summit-trump-takeaways.html"
+        }
+      ],
+      "rank": 3
+    },
+    {
+      "headline": "Trump meets with China's Xi Jinping at G20 summit",
+      "summary": "Trump held a meeting with Chinese President Xi Jinping at the G20 summit, with reports of rapport between the two leaders.",
+      "source_count": 4,
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
+          "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "AP",
+          "title": "Trump gives Xi the VIP treatment at G20, but little substance followed their meetings",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQN0I2TUZpUW9RVy1vR1pKbUlEdWtaS2hWazFjbVduMnJlNUdoMTZLTmNQY0pEaXVCc2FaX0pZdXJjS1NSYkVrdUpnRGtVUWt6dG0ySmJ5eXdLeFhOWlU2bGZDcE11TDJWUmVxNHFWNW5hZkhWbFVZMS1TaVdpNGJxVzNWUzJnTVBG?oc=5"
+        },
+        {
+          "name": "NBC News",
+          "title": "Trump Meets With China’s Xi Jinping as G20 Summit Wraps Up",
+          "url": "https://www.today.com/video/trump-meets-with-china-s-xi-jinping-as-g20-summit-wraps-up-275358277779"
+        },
+        {
+          "name": "The New York Times",
+          "title": "The Nvidia Scandal and A.I. Are Disrupting Trump’s Détente With China",
+          "url": "https://www.nytimes.com/2026/12/15/us/politics/trump-xi-china-detente-artificial-intelligence.html"
+        }
+      ],
+      "rank": 4
+    },
+    {
+      "headline": "Cyberattacks hit Woolworths, Range, Wilko and Homebase",
+      "summary": "Multiple retailers in Australia and the UK suffered cyberattacks, with Woolworths halting online shopping and customer data compromised.",
+      "source_count": 4,
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "The Range, Wilko and Homebase warn customer data accessed in latest cyber breach",
+          "url": "https://www.bbc.co.uk/news/articles/c6gm30dg29rlo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Reuters",
+          "title": "Cyberattack-hit Woolworths won't resume online shopping until New Year",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQS0xMbmM4bHdiOU9oR0NnS3lYdVJnZzRoVjZMazhyZzJNRVd4UFRkak5LRl9zcGxGeUltMFV5ZHlaYUpBdWV2bWNCTE1KNVJZeEhsWTlnUTE2VmVvbWxXaXBUMFdOTHhDYzg4M2liRktIRTVsWXBmZ1Fsb0M5QkI4N3M2RGhpeTNVTXhyaTdBUDQ5WjRQcjFoWEJtYXdocTUtT29rNkJac3RMWGFtRmNiQUdVTFFxZkU5cFpSU0pIZzVOdw?oc=5"
+        },
+        {
+          "name": "AP",
+          "title": "Cyberattack leaves shelves empty and halts online shopping at Australia's Woolworths grocery stores",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPaEJaS0EyX0UzNTlyUU1nc09KZHJ4akF6b0FuTFlPR3JQTkM2d3J2WkpHTkZEOTNMcjRzN19uUGp2MkJHMjZRM1AzSlljM05lSHRlSGVGVWt0MHQ0MjNya0FpalhOclhjSXNfSjJ4WkpzS3JkUkExLTlpWkRMd2pIamZjTk1QNS1rNk9QaWQyWFdYNy1QRWp5aDNuUmhveDJ4a0NlZ204M2ZobWRqa2VxNWp2bF9JUTlES2tjV1AtX24?oc=5"
+        },
+        {
+          "name": "The Guardian",
+          "title": "Albanese calls national cabinet meeting amid cyber-attack crisis – and dodges G20 ceiling snafu",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQeHdNbFNFYVplYlpkenFzdmhoTUZKemJWM1J4SWJIQ1RiRDlIal9ad00xN2ZHYnJzNm5BVnJ5UGNoa25CWktwVGJHV0owV3I1Z2tHU1pUUFAwT3ZxMG1acXdabWZHYkJla3VrOWJLZWVzX3A4cktyWmtjcnJCSkJMZHhDU2R4Mi03MHZ4U1Y3cHlCRXpGR3Y5OTJvckhTMWhYMXJYZHF0MkQtWHBMdEFQT3MwV0dqY2VRSkVXd0FxaUtubVhlVlE?oc=5"
+        }
+      ],
+      "rank": 5
+    },
+    {
+      "headline": "Nvidia CEO Jensen Huang admits to affairs with foreign nationals",
+      "summary": "Nvidia CEO Jensen Huang acknowledged additional affairs with foreign nationals, raising concerns amid US-China trade tensions.",
+      "source_count": 3,
+      "sources": [
+        {
+          "name": "Reuters",
+          "title": "Nvidia CEO Huang acknowledged more affairs with foreigners, sources say",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNeElQTy1xX1c2RFNwR3JmYVZfZDhWSzI5c09mX0RtanNMUGF6R0d1aG1wdmNORzZRa3ZhdFlYcmF3dXhGQlBERmhmQ2VvWm1lRVpyUm1DYi0yZGVLZjRDNmlnbjhEal96MFQxNHd0bl9WaWxaQWpSNFFwRnZuMDd2V0ltWXZjUWN5UXhEZmw2c21TZHpLcGZwcHh2dWFoVko2a20xSU5vNGFIRG90NHJYcFk5UFB4UzNaSUVfZm1JTTlpZw?oc=5"
+        },
+        {
+          "name": "NBC News",
+          "title": "Jensen Huang Admits to More Affairs With Foreign Nationals",
+          "url": "https://www.today.com/video/jensen-huang-scandals-sends-nvidia-stock-plummeting-275358277770"
+        },
+        {
+          "name": "The New York Times",
+          "title": "The Nvidia Scandal and A.I. Are Disrupting Trump’s Détente With China",
+          "url": "https://www.nytimes.com/2026/12/15/us/politics/trump-xi-china-detente-artificial-intelligence.html"
+        }
+      ],
+      "rank": 6
+    },
+    {
+      "headline": "BBC funding changes to £150 household fee approved",
+      "summary": "The BBC will introduce a new £150 annual household fee to replace or supplement the current licence fee system.",
+      "source_count": 2,
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Katie Razzall: The new £150 fee for the BBC will be a tough sell",
+          "url": "https://www.bbc.co.uk/news/articles/cjx2r3127yr2o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The Guardian",
+          "title": "BBC to be funded by £150 fee for all households",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQb3RwSlNva1pKQlpPNFhTYW1uTzNLMHhBUWtQTnNNbC1sNkU3R043YmZNQ204WjEyU2c5eHdfc0c2VHg2SlNkT0VpSVJ3WEk5WDBWQ1U2YzMxYXppVmZkQU5TUGxYZDcwaFBneHhGeS01S3NLVkNOQjdFWmVXV3kxMzFQeFg5MWR0UzVsR0U1R3hROFAyUFB5cDd1MWp3T3ZPWWZnRkxOS3hqR1E?oc=5"
+        }
+      ],
+      "rank": 7
+    },
+    {
+      "headline": "Tommy Robinson sentenced for harassing journalists campaign",
+      "summary": "Far-right activist Tommy Robinson was given a suspended jail sentence for a campaign of harassment against journalists.",
+      "source_count": 2,
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Tommy Robinson given suspended jail sentence for harassing journalists",
+          "url": "https://www.bbc.co.uk/news/articles/cj62pyx5w6qgo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The Guardian",
+          "title": "Tommy Robinson given suspended sentence for campaign of harassment against journalists",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPeExua2tJTXZFWjVFRzJ5R2MxTXBNUmVSVk5nZjZKVi15ZDlUMVJuRU1vd0JlMlJhRlpPaVdIUXVDcmx0UEtPMkNhcFRLQXdJR19EZllzcU1zUzlrTkh5VWRHTXlEU19TWmxiaFdpUGlSOXgtMDd2TGpwa3A5TmwwOFFCeDNiTzB0NmJSWHM1Z1ZVLUZtdmFDa3ljaGdOSUh4cUM1Qmxn?oc=5"
+        }
+      ],
+      "rank": 8
+    },
+    {
+      "headline": "Saudi Arabia intercepts Houthi missile and drones towards Riyadh",
+      "summary": "Saudi Arabia successfully intercepted a cruise missile and drones launched by Yemen's Houthi militants targeting Riyadh.",
+      "source_count": 2,
+      "sources": [
+        {
+          "name": "Reuters",
+          "title": "Saudi Arabia intercepts cruise missile launched by Yemen's Houthis towards Riyadh",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQWkhXWXBRdUNNSHVreDV2UjBUaWxpRk9sOHRRRkNHY0FDM1hpcG43VTl3SmV1VFUtaFFBbzlKWDludDhmNldyN1dSMTQ1N0RtWU1XM1ZZa2VZbG5YR2s2ZE9LRWxpYWlOVWNEdVhJZ3hrb2xtaGV0VVl6MlU0QnBLakVqcnUtQXExWndWaUxVQTd1cWQyMm1LVXB3UDRoRGdmeGRPVkZrRW1WQUNVRE4tVzJTSjR2alptZ2Viclk3bUdadnZOS3k5M2JTc2RYVjg?oc=5"
+        },
+        {
+          "name": "AP",
+          "title": "Saudi Arabia intercepts Houthi missile and drones headed for Riyadh, and other Mideast news",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQXQyM2dyazNxXzJiVk9lTS1hV3MxV3lrS1RVZ0dKOWJjMW5kekJjanZoOHdCaWk3NFgwQm50SkNuNS1ZY3Z0VTUyTUNPVTZwNV9PZ3ZBTHQyV0RpTS1uQXNJR1RfcGRLaVloRDJSemNYWmhsMXRtZzE0dUZUNEhzQnhjMllyd09rSnpFMWJwYm5IM2ZrOXVLZndpZE5RZjBPNGk3NFBrWGNZYzBnVVFjSVpObnprdWJX?oc=5"
+        }
+      ],
+      "rank": 9
+    },
+    {
+      "headline": "Clashes erupt in Beirut and Hezbollah disarmament threatened",
+      "summary": "Violent clashes occurred in Beirut as the Lebanese government faces challenges in its pledge to disarm Hezbollah amid unrest.",
+      "source_count": 2,
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Clashes erupt in Beirut amid Hezbollah crackdown threat",
+          "url": "https://www.bbc.co.uk/news/videos/cwkgr51gxm90o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Reuters",
+          "title": "France circulates final Lebanon resolution eyeing Thursday UN vote",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNVE42bkp6elZoeDRHQ3BmV3FfS0FiWFl1VWtJV3dTRTJSNkFWcWxmemZVa0JwUzVFazUxajNjYUVrRG5kZ3FFOUszYnlFd2l3eTFnaE8wSi02eDNzWm1PMzQ3ZlpqY29RWUY1NnFZZHphRFpfUFF3ZGJZQW55bnNQc0FkTExNZ1ZvaUNBMHZVRGF3TWNMRTVacWN6TlhqN2RMa3J0dzRWWFptSy1DbkJVS0gxRDU?oc=5"
+        }
+      ],
+      "rank": 10
+    }
+  ]
+}
