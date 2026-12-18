@@ -1,0 +1,296 @@
+{
+  "date": "2026-12-18",
+  "crawled_at": "2026-12-18T22:05:23+09:00",
+  "feeds": [
+    "BBC",
+    "Reuters",
+    "AP",
+    "NPR",
+    "NBC News",
+    "The Guardian",
+    "DW",
+    "The New York Times"
+  ],
+  "items": [
+    {
+      "headline": "Congress overrides Trump's veto of Epstein files bill",
+      "summary": "The U.S. Congress voted to override President Trump's veto of legislation requiring the release of records related to Jeffrey Epstein, with Trump claiming he has nothing to hide and some Republicans breaking ranks with him on the issue.",
+      "source_count": 8,
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
+          "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Reuters",
+          "title": "Congress overrode Trump’s veto of Epstein transparency bill. Now what?",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNaGdqclZzcWZWejBhMjNzdU84U3dnQWxyMC1FSHp1Ym1TTnYwVDc2eWtrUFcwN2lBLXQ2eldMaFJMTDNFWU1BdTI0OUhwZElKeFp0UWpVcWRQaEUxZER6V0p0c1ZVV2pqRmJpaDdSWDlHbFFHNGhYaWI4Z21mM2ZWZmtUUUtZOFdzbU4xVFQtWmJIdGNwY1AxSjFGTGVEOTN3eERVamVZTGo2eEMzRVpNQWo5MnVnR3Nh?oc=5"
+        },
+        {
+          "name": "AP",
+          "title": "Epstein records bill becomes law as a united Congress swiftly overrides Trump’s veto",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONHowcEdEVG9hWWF2NHRxcEdzTGlhXzl4Zi1aMXF4bkJHWGp3OGI4Z3l2LWdaaWpaNDdhUXNaU2RjVFJTem5pWXJWVVVMRVVxaExDWEtfY2szQWtua1NMWlhjeUNlS0JwUWJUMmlobXpXZU4taGR4SkJLNHI2M0VWY2R6dGtJS3otVzhVamhTWDVmLVpzVTlkWjlLekpMVkxjQ2ZoUQ?oc=5"
+        },
+        {
+          "name": "NPR",
+          "title": "Congress overrides Trump's Epstein bill veto. And, Luigi Mangione faces sentencing",
+          "url": "https://www.npr.org/2026/12/18/g-s1-160229/up-first-newsletter-epstein-bill-veto-luigi-mangione-jacky-liang-lutnick-testimony"
+        },
+        {
+          "name": "NBC News",
+          "title": "Senate and House Override Trump’s Veto of Epstein Files Bill",
+          "url": "https://www.today.com/video/epstein-files-bill-becomes-law-in-stunning-rebuke-of-trump-275511877514"
+        },
+        {
+          "name": "The Guardian",
+          "title": "After Congress defied Trump, what happens now with the Epstein files?",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNM050emdiUk9xa1lGb3JrWi1lcndMNWJLT0FETzhoQVgtcEJXOWxWX3ZfVWtyaW9xR2d2MTZRYloxWGt4dDhXYk8xdW1XSEV4TklvTXZBdExIcEhUbTNYWDRRTUVEUFdOZ1FDTWJFRHRtdTlEZ0xENldlOVFYY0xjWklOVnpwVC10R1F3b003bVNwczlDbnBheTVNNXBPSmFJRGFYcWhYYjlTNlphWTZrbHRB?oc=5"
+        },
+        {
+          "name": "DW",
+          "title": "US Congress overrides Trump's veto of Epstein files bill",
+          "url": "https://www.dw.com/en/us-congress-overrides-trump-s-veto-of-epstein-files-bill/a-80257955?maca=en-rss-en-all-1573-rdf"
+        },
+        {
+          "name": "The New York Times",
+          "title": "Trump’s Grip on G.O.P. Seems to Break as Republicans Override Epstein Bill Veto and Grill Lutnick",
+          "url": "https://www.nytimes.com/2026/12/17/us/politics/trump-republicans-epstein-veto-congress.html"
+        }
+      ],
+      "rank": 1
+    },
+    {
+      "headline": "Commerce Secretary Lutnick faces Senate scrutiny over Nvidia chip sales",
+      "summary": "Commerce Secretary Howard Lutnick testified before the Senate and faced aggressive questioning about Nvidia AI chips ending up in China, with the Justice Department investigating his lieutenant's potential role.",
+      "source_count": 6,
+      "sources": [
+        {
+          "name": "Reuters",
+          "title": "US Justice Department sought to question Lutnick lieutenant over role in Nvidia chip smuggling probe, sources say",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQUjltc0VjNDBEQmpXdWJjMTFqTjNNci1OTGRROWJ4UDV1cGJmWjRkSmg2UHFaRGNiaDdPR01KVV91TFZZWEpQeW1TX3dTRWNYLVF5bC1tdE5tTS1ranN6UHNKc3Q0Z05FX3Q4RnFDbmx4eVc1dEpjaWFhTWxnbDhwNXM2X1lpSEJTelZxTFJZOGFlUFc1dE9sbDc0bXRiUFgxTm0tMWZXWkpzSVJPczE5R0N6MV9icGxKRXZ3QmJWd04?oc=5"
+        },
+        {
+          "name": "AP",
+          "title": "Commerce Secretary Lutnick shifts blame over Nvidia AI chip sales in combative Senate hearing",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWWwyYkNQZ1lTNmN0cENRQ0RyWXJ2dnZLdVl1SG45U29XMWloMDNZNjJycWlqbnhpY0c4c0F5elBjb09LT2FDNFRSZ3VtOEctZU1feWZPUlhQYVBBOGJqWGhscEN3UEFxdXgwSkVuaFBjakNZZWhXdGZ3dDJwRmlpNmp4cWFDSVA1TEpoRWlqcU1SR2N5clM3cXFiaVhKaW1NS2lSck1hZw?oc=5"
+        },
+        {
+          "name": "NBC News",
+          "title": "Howard Lutnick Shifts Blame for Nvidia Chips Ending Up in China",
+          "url": "https://www.today.com/video/howard-lutnick-says-alice-huang-indictment-coming-very-soon-275511365915"
+        },
+        {
+          "name": "The Guardian",
+          "title": "Six takeaways from Howard Lutnick’s Senate hearing on Nvidia AI chips",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOQWFjb3ZWTjFMbm9CeVoxSmVTUnFPTFRqUnN1aFJ0WXhBS1hJU0RRTmFnY0xoTEtpNTdnUDBYWjBvelRIaDRveGwwVmVOdmg1TzdLd19JSmxud2o2WV9TdE9HeXpCdUczTmo5dmFrMi1USmpGaWFEY1hJTWM5eVJCMFl0dV8zWExWcVpKOA?oc=5"
+        },
+        {
+          "name": "DW",
+          "title": "US Commerce chief Howard Lutnick denies criticism over Nvidia scandal",
+          "url": "https://www.dw.com/en/us-commerce-chief-howard-lutnick-denies-criticism-over-nvidia-scandal/a-80260301?maca=en-rss-en-all-1573-rdf"
+        },
+        {
+          "name": "The New York Times",
+          "title": "What Howard Lutnick Won’t Say About Sending Chips to China",
+          "url": "https://www.nytimes.com/2026/12/18/magazine/howard-lutnick-chips-china.html"
+        }
+      ],
+      "rank": 2
+    },
+    {
+      "headline": "Andy Burnham pledges to abolish House of Lords before 2030",
+      "summary": "UK Prime Minister Andy Burnham announced plans to reform Parliament by abolishing the unelected House of Lords and replacing it with a 400-member senate, with consultation from King Charles.",
+      "source_count": 5,
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Palace statement was 'reasonable', Burnham says",
+          "url": "https://www.bbc.co.uk/news/videos/cx9877qvz432o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Reuters",
+          "title": "UK PM Burnham wants consensus on new Senate after rare intervention by King",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQV3l6ekwwQ3dfaXByd3g0R2NWOVdzQnhwYVR2aFJRak1RcE5HUmRYSmdmU0NwOEo4QjlJY2J4ZmFaLUY0bTFYVzZqZm5YUmE1ak5lWFVFcTFUdDR2SHNnRnhLU2czZjdhNGltQzJJZVpDWWJNdnc0WGMyTlpvbFUtdDBsRzQ3MzA4c0RWWmRHZExnbklJR182NDFkSk9yWlRHVmkwag?oc=5"
+        },
+        {
+          "name": "AP",
+          "title": "Andy Burnham says UK will abolish Parliament’s unelected House of Lords before 2030",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOc25sVV9LbU5oUmE1YXVmdnotRTRKbjBHd2ZWYTRoSlk2eFRwejIxVTNIRHdiMHFiVy1HSGNTbFcyZmxRVHpFd0otcXdSXy1Nd05rLWlwVnlRQUxCMUdMdWphM3I5VmRjckNpUF82ZGVBZGd2OFZMR25JS2dNZ3hkdXRsNUpqUEtkSGQ2YmdSVDBRQQ?oc=5"
+        },
+        {
+          "name": "The Guardian",
+          "title": "UK senate would have 400 members, says PM as he vows to consult King Charles",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNN3dvb1ZyQ3FYQ0FLTGg1VXRBcGtIaG5NT0JfWkVpaWxrX1ZkaVY1RkE4M2RIN3JzLUtUZnJ0QTVJOWw3dkg5emVVTzNOTlB2Wk5zRzh2eDhmeDhlZVhiSi1GMEYzT1RaZnpCY2NkY21INFl6Q29jSHUzdkphTWNhalB0bW4yMHFrWlVuX21MamxvczJPYVlRS3BjcjU0dThzQTdYRVpsWWEydzF4eUw1aTROUQ?oc=5"
+        },
+        {
+          "name": "DW",
+          "title": "UK PM Burnham says half-size senate to replace House of Lords",
+          "url": "https://www.dw.com/en/uk-pm-burnham-says-half-size-senate-to-replace-house-of-lords/a-80261159?maca=en-rss-en-all-1573-rdf"
+        }
+      ],
+      "rank": 3
+    },
+    {
+      "headline": "Funeral held for Jacky Liang, NYC subway attack victim",
+      "summary": "Services were held for Jacky Liang, a Chinese immigrant who was fatally beaten on a New York City subway platform, with a 15-year-old girl arrested in connection with the death.",
+      "source_count": 4,
+      "sources": [
+        {
+          "name": "NPR",
+          "title": "Jacky Liang's family and community gather to mourn his death in Brooklyn",
+          "url": "https://www.npr.org/2026/12/18/nx-s1-6081656/jacky-liang-funeral"
+        },
+        {
+          "name": "NBC News",
+          "title": "Funeral for Subway Attack Victim Jacky Liang Gets Underway",
+          "url": "https://www.today.com/video/teen-in-jacky-liang-subway-attack-released-to-mother-s-custody-275510341969"
+        },
+        {
+          "name": "DW",
+          "title": "New York: 15-year-old girl bailed in Jacky Liang murder case",
+          "url": "https://www.dw.com/en/new-york-15-year-old-girl-bailed-in-jacky-liang-murder-case/a-80260367?maca=en-rss-en-all-1573-rdf"
+        },
+        {
+          "name": "The New York Times",
+          "title": "The Moments Leading Up to Jacky Liang’s Fatal Encounter on the NYC Subway",
+          "url": "https://www.nytimes.com/2026/12/17/nyregion/jacky-liang-subway-attack-encounter.html"
+        }
+      ],
+      "rank": 4
+    },
+    {
+      "headline": "Ukraine strikes Crimean Bridge amid ceasefire negotiations",
+      "summary": "Ukraine attacked the bridge connecting Crimea to Russia, with the strike occurring days before a U.S.-negotiated holiday ceasefire.",
+      "source_count": 3,
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
+          "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Reuters",
+          "title": "Ukraine attacks Crimean Bridge a week before US-negotiated holiday ceasefire",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNM3psb1ozbXo1NFR4eEJEM090MFJCYXJ5TDJPeDVCWE1xcmtobkhOUUJtS0N6UmV5ZlZ3TjRKMnprZ1RFVGZKYkZQQ04zX0NmbXdGX2FvRGdXdVRfN2JsemFZb2Fvay15dW04X0VpWFplVlJaTkVQaExiTzJzMDlrQ2pPalY2NVpib3gyaEhUaEd5Sl91TnFRUHlXc3REZWtaNkxJSzl1LS1lNzBXRmhF?oc=5"
+        },
+        {
+          "name": "DW",
+          "title": "Ukraine reportedly strikes Kerch Bridge linking Crimea with Russia",
+          "url": "https://www.dw.com/en/ukraine-reportedly-strikes-kerch-bridge-linking-crimea-with-russia/a-80261172?maca=en-rss-en-all-1573-rdf"
+        }
+      ],
+      "rank": 5
+    },
+    {
+      "headline": "Elizabeth Holmes seeks to overturn fraud conviction",
+      "summary": "Former Theranos CEO Elizabeth Holmes filed motions to overturn her fraud conviction by alleging the government suppressed evidence and that the jury did not see all relevant materials.",
+      "source_count": 3,
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed",
+          "url": "https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "AP",
+          "title": "Elizabeth Holmes seeks prison release by alleging the jury didn’t see everything related to her case",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOLWgzeXNtcGhPOGdjaWYtZmFMaFM1YWtqRWZZLU9CVjd5YXZSWWFlVENXdzZVR2NjUVdRWkF0VDlUdXpPVVVQNW14ZEdTSEluMVZCcXRxa0JXdzg2a2NtUUZ5d01yNHlGTElvYnpBRFdKYk9Jc19id2Z2SHNUdm91R0lFM3plQ1VidlYtbmJmZHpyWHpiQTYtR2czTWU2WEJKOGlfbXdEb2dDcTcyOGt5emZkMA?oc=5"
+        },
+        {
+          "name": "NBC News",
+          "title": "Elizabeth Holmes seeks prison release, alleges government suppressed evidence",
+          "url": "https://www.nbcnews.com/news/us-news/elizabeth-holmes-seeks-prison-release-alleges-government-suppressed-ev-rcna615281"
+        }
+      ],
+      "rank": 6
+    },
+    {
+      "headline": "ECB raises interest rates amid Iran war-driven inflation",
+      "summary": "The European Central Bank raised interest rates by a quarter point to combat inflation intensified by the Iran war, with policymakers debating higher inflation projections.",
+      "source_count": 3,
+      "sources": [
+        {
+          "name": "Reuters",
+          "title": "ECB policymakers sparred over higher inflation projections, sources say",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMUNKSjhwMnJFaHltcTNuc2NERmE4YXR0RDkwN0ZZZTlSeDFQcXZSR1RVeGpyOE1wa2pmUjk2ZENfMzZ3anlPYzdHWnZQRm5qRGtwUHBueXc3aTg3TlI0QkQ2SVlUeFNQeUFENzltbmJZcjNxaEVzUGFzWWZpRUVYbjRiamhicVJWa1JBZEhaODhvc3BTV1RraHJLYTQ1NmN5SEc1SXc0RThnZmxvSjNaVzdIanZwOE1SVlBRVVdoaTk?oc=5"
+        },
+        {
+          "name": "AP",
+          "title": "European Central Bank raises rates by a quarter point to contain inflation intensified by Iran war",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQT1F4VnZfU0pCOUJNcnMxb2NmY0x2MkliZzdsSWEyajdDNlJ2NnZPdEpRbEd0Q01Dazdfb0REN3JhbTljSVJzV2lBeHJkaFoxT0xDNTdwTmpzcGdRSS1waWpVY2FYdlJHQXBOaDJPdmRxR3RfUUQ4NXlGMWZ2Nm1VNk5xNG1MLUdlRWZRWXAzeW5wMHVHWjM3enEySGxzN0tU?oc=5"
+        },
+        {
+          "name": "DW",
+          "title": "ECB raises interest rates again amid Iran war energy inflation",
+          "url": "https://www.dw.com/en/ecb-raises-interest-rates-again-amid-iran-war-energy-inflation/a-80254905?maca=en-rss-en-all-1573-rdf"
+        }
+      ],
+      "rank": 7
+    },
+    {
+      "headline": "Japan embarks on largest postwar military buildup",
+      "summary": "Japan announced a major military expansion, including record defense spending and plans for nuclear-powered submarines, in response to regional security concerns.",
+      "source_count": 3,
+      "sources": [
+        {
+          "name": "Reuters",
+          "title": "Japan's biggest postwar military buildup reaches factories and homes",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRjZhYW9PS3VqSVN3U3hfVDBtd3kyTEdJV2ljdzM2aDRFVUx5bkZQOEpUa3NVRW1oS3ZxTEJTOVJsdTdubVpkWG9iU2xLdjJPUDRzbzBRSDRKXzI3bTlRcVhkcmVyOFBYTURCR0kwY29jMFZzZU4xUkw4MlZmM3pWQjNBazF3dldMU0hSMWhabHRCRnMyQnJuMGUySDZ0cXc0a1ZiNnhkN1dRRjA4bkZjdA?oc=5"
+        },
+        {
+          "name": "DW",
+          "title": "Japan embarks on largest postwar military buildup",
+          "url": "https://www.dw.com/en/japan-embarks-on-largest-postwar-military-buildup/a-80261392?maca=en-rss-en-all-1573-rdf"
+        },
+        {
+          "name": "The New York Times",
+          "title": "With Wary Eye on China, Japan Increases Military Spending to Record $410 Billion",
+          "url": "https://www.nytimes.com/2026/12/18/world/asia/japan-china-takaichi-military-defense.html"
+        }
+      ],
+      "rank": 8
+    },
+    {
+      "headline": "Luigi Mangione sentenced for killing UnitedHealthcare CEO",
+      "summary": "Luigi Mangione faces sentencing for the killing of UnitedHealthcare CEO Brian Thompson, with the victim's family expressing their grief and loss.",
+      "source_count": 3,
+      "sources": [
+        {
+          "name": "NPR",
+          "title": "Congress overrides Trump's Epstein bill veto. And, Luigi Mangione faces sentencing",
+          "url": "https://www.npr.org/2026/12/18/g-s1-160229/up-first-newsletter-epstein-bill-veto-luigi-mangione-jacky-liang-lutnick-testimony"
+        },
+        {
+          "name": "NBC News",
+          "title": "Luigi Mangione to Be Sentenced for Killing UnitedHealthcare CEO",
+          "url": "https://www.today.com/video/luigi-mangione-to-be-sentenced-for-killing-unitedhealthcare-ceo-275511877604"
+        },
+        {
+          "name": "The New York Times",
+          "title": "What to Know About Luigi Mangione’s Federal Sentencing",
+          "url": "https://www.nytimes.com/article/luigi-mangione-sentencing-murder-case.html"
+        }
+      ],
+      "rank": 9
+    },
+    {
+      "headline": "Meta loses legal challenge against UK media regulator's Online Safety Act fines",
+      "summary": "Meta failed in its legal challenge against Ofcom's fines related to the Online Safety Act in the United Kingdom.",
+      "source_count": 2,
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Meta loses legal challenge against Ofcom's Online Safety Act fines",
+          "url": "https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Reuters",
+          "title": "Facebook-owner Meta's legal challenge against UK media regulator fails",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSUtsX0djN09DRHV3UHNuX2ZJRXFhYkZOOFUxUjZySDRuQnl1eDBDY2cxWG04RC1pNnh6TFJ5bExlaHgzTmtucl9PSUtsbVBaREtqeVc2d0N4VVRrYWhQaTU3eDZwU2VtT21nSzR2WG9GdTRUV2pfNjhEcDVyWTNaSnZBUDFKX29YU3VRSHR1NVR2SHNmNS1NMTluRQ?oc=5"
+        }
+      ],
+      "rank": 10
+    }
+  ]
+}
