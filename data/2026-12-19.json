@@ -1,0 +1,276 @@
+{
+  "date": "2026-12-19",
+  "crawled_at": "2026-12-19T22:05:23+09:00",
+  "feeds": [
+    "BBC",
+    "Reuters",
+    "AP",
+    "NPR",
+    "NBC News",
+    "The Guardian",
+    "DW",
+    "The New York Times"
+  ],
+  "items": [
+    {
+      "headline": "Luigi Mangione sentenced to over 35 years for UnitedHealthcare CEO killing",
+      "summary": "Luigi Mangione was sentenced to more than 35 years in prison for the murder of UnitedHealthcare CEO Brian Thompson.",
+      "source_count": 5,
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
+          "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "AP",
+          "title": "Luigi Mangione gets more than 35 years in prison in the killing of UnitedHealthcare's Brian Thompson",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNV9lX3NQZFhmcF9RY1Exa1JTNGNManZvZ1FzTG9QYllNb09LZmFONDNTSnJNcEVTZ0pWY29sekFObF9oUHZtaU5FVTJmZkVKRXVFMlFsUFdIdXFmYVhCQnRCajM4eEkwS2pXNVRxMmF0cUJCb2doblNiQ01oUHJYLU1EbUpoQkU2ZXh1ZEZVN2ZkVVd0ZktPT1llX2xINXM3bm9WSENkalJzdw?oc=5"
+        },
+        {
+          "name": "NBC News",
+          "title": "Luigi Mangione sentenced to 35 years in killing of UnitedHealthcare CEO",
+          "url": "https://www.nbcnews.com/nightly-news/video/luigi-mangione-sentenced-to-35-years-in-killing-of-unitedhealthcare-ceo-275558469863"
+        },
+        {
+          "name": "DW",
+          "title": "Luigi Mangione sentenced to 35 years for health care CEO's killing",
+          "url": "https://www.dw.com/en/luigi-mangione-sentenced-to-35-years-for-health-care-ceo-s-killing/a-80263160?maca=en-rss-en-all-1573-rdf"
+        },
+        {
+          "name": "The New York Times",
+          "title": "At Mangione’s Federal Sentencing, Two Families ‘Destroyed’ by a Killing",
+          "url": "https://www.nytimes.com/2026/12/19/nyregion/at-mangiones-federal-sentencing-two-families-destroyed-by-a-killing.html"
+        }
+      ],
+      "rank": 1
+    },
+    {
+      "headline": "US to deport thousands of Somali refugees without permanent residence",
+      "summary": "The Trump administration announced plans to deport thousands of Somali refugees from the United States.",
+      "source_count": 5,
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "US says thousands of Somali refugees could be deported",
+          "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Reuters",
+          "title": "Rubio lays groundwork to deport Somali refugees from US",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNSU5ueXdvN3RETUZOb2tySUhrckE4RUIwUHVmUm5rNHZOdThPYmZxWnc1VUs4VWFacllRUEJxR1JjbTJFRm9qWmNRSWZibHAzME5QSUxLbzhfRzFDcXBfZ2w4N0pDVFJ5QVlIbFpiVlREQmUwanAybVR6ZHdUbmxJMWh5NHp1bXBQcWIwWkZieE5RNGRBTFJXNnRBV0RkaEExcmlrQ0NB?oc=5"
+        },
+        {
+          "name": "AP",
+          "title": "Rubio determines Somali refugees without permanent residence can be deported",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPNXZXb2FJY0RlM0FRUTQ4Ql9YN050Z21KeEI0ZDFQY215OXdvVnZPRkdMT3NUeUgyekQzRmdGN1RzTHdxaTI5aWdldmhwOTdjMkZGLVR4c0VSSHVkNEoxWmNUeEF0SXh1LVFwWjJjQlZTVlh6QjA2bjM5eWRSYU1wSzJDbmV5MUJQbF9NcEtCZ0hwelphakdGRlIwZlhaWDVMVVBWR09aNA?oc=5"
+        },
+        {
+          "name": "DW",
+          "title": "Trump administration moves to deport 4,400 Somali refugees",
+          "url": "https://www.dw.com/en/trump-administration-moves-to-deport-4-400-somali-refugees/a-80265534?maca=en-rss-en-all-1573-rdf"
+        },
+        {
+          "name": "The New York Times",
+          "title": "State Dept. Moves to Deport Thousands of Somali Refugees, Calling Them a Threat",
+          "url": "https://www.nytimes.com/2026/12/18/us/politics/trump-somalis-deportations.html"
+        }
+      ],
+      "rank": 2
+    },
+    {
+      "headline": "Congress overrides Trump veto to release Epstein files",
+      "summary": "Congress passed legislation to release Epstein files despite Trump's opposition, with legal experts noting uncertain implementation.",
+      "source_count": 5,
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Release of new Epstein files faces uncertain path even with new law, legal experts say",
+          "url": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Reuters",
+          "title": "Republican-led state becomes first to sue DOJ over Epstein after Trump veto override",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPVDQzUzVmQUF3aWZBczI2ZU9zTl9NVDhQXzI1NF9EUXVITm05UmlBZnFNV092ZFhkUE9GWUxFeFdjMnlYZ0lIdUdEeHFYQkRwVTliV0NFMUhQdzVsVEl3c3NITTNPU1VSM1JncHR4emNtLXJmNmE2TFhkRHZzQUxFY2ZtWTNXcjYyUmxQdEJsUWZ6TmU4RWtiTWVzSkM2ekt3UV8wandWZUlkcW9yU2RleG9pLWdrc2tWbC1HWmk5MlpMSGM?oc=5"
+        },
+        {
+          "name": "NPR",
+          "title": "In the fight over the Epstein files, Thomas Massie gets the last word over Trump",
+          "url": "https://www.npr.org/2026/12/18/nx-s1-6084816/thomas-massie-epstein-files-trump-veto-override"
+        },
+        {
+          "name": "The Guardian",
+          "title": "The Guardian view on the Epstein files: a defeat for Trump – but more importantly, a victory for survivors | Editorial",
+          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNb2FpWFFDQWpFckNLSjN3aDhPZHk5bmtIUC1KQ2RKVjZEYWlPZlVsRm55eVdXYWZpMGhxZ2JMaURrOHlGTExQNEFtNm9ZekV2UlI1dFowM1o3ejk1OWR5aDFQcEJVYnloRHFhd2xxVG13OENrdnZvOTNvM2tRb2V4SUFxNjcxTEZGVF9Zc1AyMDJfUk9VZmUtdkZILWVrY1gzNm83N2xKZnFZZXg2TnBlblRmXzE1MXF3cnBpM0RHZ0tyRnR5SVVMSnRudl9scnAxVThyVTIxS3N2ZTR6M09mSE5WU0FhY1dtV2trSA?oc=5"
+        },
+        {
+          "name": "DW",
+          "title": "What will happen to Epstein files after Congress overrides Trump veto?",
+          "url": "https://www.dw.com/en/what-will-happen-to-epstein-files-after-congress-overrides-trump-veto/a-80264884?maca=en-rss-en-all-1573-rdf"
+        }
+      ],
+      "rank": 3
+    },
+    {
+      "headline": "Dune: Part Three China premiere cancelled over Dalai Lama costume controversy",
+      "summary": "China cancelled the premiere and early screenings of Dune: Part Three following reports of a Dalai Lama-related costume designer comment that prompted an apology.",
+      "source_count": 4,
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Dune apologises for costume designer's comments after China premiere cancelled",
+          "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Reuters",
+          "title": "China cancels premiere, early screenings of \"Dune: Part Three\" over reported Dalai Lama link",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQZTlsNmFVYXVQT0tGVUpuQkFQanNRZzVFS0gtSGZZQnNKMk9aaTlIRkdNdG9Id1dtby02ZVJYUm9SNXVGSm5Qb1c3RXlWenp6cEFXb01DTXZZaG8tZDhndXBRLU1hcUNlZDRRWnJPWGhhZmlaMWl0YXI2Z1hod081UHRfUjN1SU1zYlU2UTJPQjBEUXA1Wm5vUHhVYVFoaHZsd2xZcUlJc2s4Wm9mSGlZaGlVelY4cTY2UGxibVMta3ROOE42X0x0Z1QxandaSGFoT1BNbG93?oc=5"
+        },
+        {
+          "name": "The Guardian",
+          "title": "First showings of Dune: Part Three in China reportedly cancelled after Dalai Lama comment",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNM3RyTmI4ZWlIZ18zY2NqNWlSdUo0ZVdqMjdOQzBKQy1fRlRJZnE3WWNUMUhici1zUWtRWnJtbHU4NnM2Wl9CUmk5MU9tQmNaWWUyVkpvZGtCOTlrMGFwajREUkJkcENTZWcxclhEWlZJV1phTDZxQ0E4RkR5ZlJXc29hOEhWb0hMa2ZsWWQ3emZHTUNSdUNRWVljNlA2d1d1ZC1WWGx1YmQ1TDI4SkxOQW5iaXp6VXlyVjJKQk5tYlVTcEZ0U2toZ2R3cXhDVEk?oc=5"
+        },
+        {
+          "name": "DW",
+          "title": "China 'Dune' premiere canceled amid rumored costume furor",
+          "url": "https://www.dw.com/en/china-dune-premiere-canceled-amid-rumored-costume-furor/a-80265577?maca=en-rss-en-all-1573-rdf"
+        }
+      ],
+      "rank": 4
+    },
+    {
+      "headline": "US soldier convicted of wire fraud for betting on Maduro's ouster",
+      "summary": "A US soldier was found guilty of wire fraud in connection with Polymarket bets placed on Venezuelan leader Maduro's capture.",
+      "source_count": 4,
+      "sources": [
+        {
+          "name": "Reuters",
+          "title": "US soldier convicted of wire fraud over Polymarket bets on Maduro's ouster",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNNFh3Mkl5Wk1ZeWhYcGZEcFdNYVoxeTctSTZ0U2NPMXlOa3h6UU04MUt5NHY1TXVCY01PQXYzWTRTRk94X2VhVVBwMkZwNDNHNTRFM0FsMzJqaW5IWWloTXJoUHN3M25GZkdQdTNGR3RkenQ5RGtXMG9ORTQ0dmpiZlpzNHAxamlFR3pSblk5R2FDVlQ5aVN1a1d0LWhPb3BIWHdrTV9oenp3V0E1QVhXbE5jdFNDZw?oc=5"
+        },
+        {
+          "name": "AP",
+          "title": "US soldier convicted of wire fraud in case involving Polymarket bets on Maduro’s ouster in Venezuela",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZEh6N2FFY0V4UFl6QloyVEFEZGRreWgxYzRwaWxKd3JqS1VlS1dZV2dvV29uSEkycjZZYWkxWlNhTWE2ZnNBbVJJRm1Eb1Y5aDZ5dHdOc0d4ZkVWYmttcDNPMnF3bDNsbHY0emEzR1huSlQ5WUtBZDV0a1dGay1jRk51dmJWcGJQX0otZUFLRlRtTGlaaVV1U3E4TzZOTWs?oc=5"
+        },
+        {
+          "name": "NBC News",
+          "title": "Soldier who bet on Maduro’s capture is found guilty of wire fraud, acquitted of other charges",
+          "url": "https://www.nbcnews.com/news/us-news/soldier-bet-maduros-capture-found-guilty-wire-fraud-acquitted-charges-rcna615171"
+        },
+        {
+          "name": "DW",
+          "title": "US soldier convicted of fraud for Polymarket bets on Maduro's capture",
+          "url": "https://www.dw.com/en/us-soldier-convicted-of-fraud-for-polymarket-bets-on-maduro-s-capture/a-80265434?maca=en-rss-en-all-1573-rdf"
+        }
+      ],
+      "rank": 5
+    },
+    {
+      "headline": "Trump plans to meet with North Korean leader Kim Jong Un next year",
+      "summary": "Trump announced plans to arrange a meeting with North Korean leader Kim Jong Un in the coming year.",
+      "source_count": 3,
+      "sources": [
+        {
+          "name": "Reuters",
+          "title": "Trump says a meeting with North Korean leader will be arranged next year",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNWjBjWGxkVmJ5ZS1mbVB1WW5CaGVpN29Fc284QkdEQWJ1dG0xOTYyRDI3UXJpOVF3Wlc4dTFER0MxdDBDV3BlREtXczgyN1pTdHh0eW1RaEVIRDR3T0ZFajlVeDRQWnBhczhkTUhib0ljM1N0RE9DZTFhWXgwOGdTcDJ6cGJJVnItaEFVWGRBQUI5TEJiYW5VaXpyZF96ekF4OWNpVmhIanFWalhvRGtKYlBicUxlSnVqY3o5aFR3RUQ0SVFQ?oc=5"
+        },
+        {
+          "name": "AP",
+          "title": "Trump says he'll meet next year with Kim Jong Un while threatening to pull troops from South Korea",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOa1FWc1Y0Uk5HRU5pdU91UUtzWW03RWxGeDJUdTNDVF9pSHlqclMwNnZMVzYzWmFUak1PWi1XTlNMV1hMYnZrRjJoSUxGVWVIMzM2S3RVNzlXam5zOEhrMzBoMlowZFlueDBzc2R1X25BVmI5LUVHenpNdGdBRVczdjJuU3d4M05PNXBfbXJxMnFYS3c?oc=5"
+        },
+        {
+          "name": "DW",
+          "title": "Trump eyes talks with North Korea's Kim Jong Un 'next year'",
+          "url": "https://www.dw.com/en/trump-eyes-talks-with-north-korea-s-kim-jong-un-next-year/a-80265667?maca=en-rss-en-all-1573-rdf"
+        }
+      ],
+      "rank": 6
+    },
+    {
+      "headline": "Chinese immigrant chef killed in NYC subway mourned as family man",
+      "summary": "Liang Jiecai, a Chinese chef fatally beaten on the New York City subway, was mourned as a hardworking family man pursuing the American dream.",
+      "source_count": 3,
+      "sources": [
+        {
+          "name": "Reuters",
+          "title": "Hundreds attend funeral for Chinese immigrant killed on New York subway",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNkE2ZEg1dVlXdGt0eGNaNmNZcjlPNDA3cHVhTmJ5ajV2Zk1lSTRuVU5HdGNDaGVQWWpMSFVoUVU4VnhSWWJxWE81MXJ6LWowX2NSY1J2cWtxZGtDeUJNeENsN1duSHJBeW9wZlBMVU9MaGREbFc1VFpWaUlWa1Q4QzhfX0FsZVZpMkV3amthdTBPZWZwelpwS1BIWi1neU0tZTdfQ08wbWFReWNDMDFyT1V3?oc=5"
+        },
+        {
+          "name": "AP",
+          "title": "Chinese chef who was fatally beaten in NYC subway mourned as family man striving for American dream",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOcXNYbFBwRVpmaUtlcVRoaWNwNzhnaFdTMzdBdFpWRkc5eFNjR25ZTXVMdjNVNE1HY2hKNFZZRWRKZTBtZWVZcVVIbEZTbU9FM0psUVNMNkxYbnNEb0dBNEJlbjBWOU1IX1BsUUFMR2RaTndXNFRHTVVETFJSVzFndmJmQk9jRkZNUnlHWjlwMDZINHpWSFptaE8yVkpNZw?oc=5"
+        },
+        {
+          "name": "The New York Times",
+          "title": "Mourners Gather at Jacky Liang’s Funeral, Saying They See Themselves in Him",
+          "url": "https://www.nytimes.com/2026/12/18/nyregion/jacky-liang-funeral-service.html"
+        }
+      ],
+      "rank": 7
+    },
+    {
+      "headline": "Nvidia CEO Jensen Huang reinstated after White House pressure campaign",
+      "summary": "Nvidia's board consulted US national security officials before agreeing to Huang's return as CEO following pressure from the Trump administration.",
+      "source_count": 3,
+      "sources": [
+        {
+          "name": "Reuters",
+          "title": "Nvidia board consulted US national security officials before Huang's return",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZ2J2X3lSUzFUUGRYT1d5U1ZuTGx1YjJEMWJvV3VqNThaYzloZ0pEbUVUV2dndDdodUVqQnlRZXJhTzB1TWZuTnU0bTg3ZWlKZVBmTzRlUzE5c1l4dXFLWHJ2cmh4ZDdDSktWR0dFMVFCeHpVN3NHMmM4TVluVzA4QnMtSC1MUjJhUVFJdEo3WWM3bnZGY1NGUDNrTUUwWll3WjF5WWJab0w2bWJDX2VRYzVWQXg5VU84VDdqUFJpNA?oc=5"
+        },
+        {
+          "name": "NBC News",
+          "title": "Nvidia offers new details of White House pressure campaign to reinstate CEO Jensen Huang",
+          "url": "https://www.nbcnews.com/politics/congress/nvidia-offers-new-details-white-house-pressure-campaign-reinstate-ceo-rcna615421"
+        },
+        {
+          "name": "The New York Times",
+          "title": "Trump Isn’t the Only President That Jensen Huang Pushed on China",
+          "url": "https://www.nytimes.com/2026/12/18/us/politics/jensen-huang-trump-biden-china.html"
+        }
+      ],
+      "rank": 8
+    },
+    {
+      "headline": "Cambridge University chancellor steps back over serious misconduct allegations",
+      "summary": "Cambridge's chancellor denied misconduct claims but stepped back from duties following a university investigation into allegations by students.",
+      "source_count": 2,
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Cambridge chancellor denies misconduct towards students after university investigation",
+          "url": "https://www.bbc.co.uk/news/articles/c60747znxpkro?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Reuters",
+          "title": "Cambridge University chancellor steps back from duties over 'serious misconduct' allegations",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQeG1Sa0dkcWFLRS03YlVtQnozdE92dnJsbktBLUUtdkY5WV9kRUNzbFo2Um5adUlvZzNMekh5VlN2RUlndjJmU0VSVkZocFYydXdmZEViaEFJeHFTRkRWMVJqZVJnT3RlUjhXS2FWeThSeG9JdGhLVEJsQkd5XzZxM0ZDcUFOUG1jOTFKeXVoSmxwN0hUUWpVZ1dVRHM3eXVCd1NBdlVwak5NUFc4Q1dSb0dUSTdyUXV0ekF5RExTeUFZR213a2VlSFRsYUE?oc=5"
+        }
+      ],
+      "rank": 9
+    },
+    {
+      "headline": "Ohio woman charged with shooting girls, one while fleeing",
+      "summary": "An Ohio mother was charged with killing two girls, with prosecutors saying she fired at one victim who was attempting to flee.",
+      "source_count": 2,
+      "sources": [
+        {
+          "name": "AP",
+          "title": "Ohio woman accused in fatal shootings of 2 girls fired at 1 victim who was fleeing, prosecutor says",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMVVSOEVMSVRQUlpIWFdmTWFncFpOa3AwT3dJZElOT1FXOHozSEZ2TG51UkFPWHdxS1gtOHdSLTJ1YkJJNVVBU3JwUnNWTHhGV0tlOGlObXBOYmcxQ21mZjBFUzZPZ1FQazlYS1Z0UU5Qelk2MHowajVsM1lEWDdZZlQyb0lJNmtZVFQ4V0pUX2hUNUxCWnhnZDdQc3lZVnJnTW9PVUVjaGpqazA?oc=5"
+        },
+        {
+          "name": "NBC News",
+          "title": "Ohio mom charged with killing two girls accused of shooting one as she fled",
+          "url": "https://www.nbcnews.com/news/us-news/ohio-mom-charged-killing-2-girls-fight-daughter-accused-firing-one-was-rcna615424"
+        }
+      ],
+      "rank": 10
+    }
+  ]
+}
