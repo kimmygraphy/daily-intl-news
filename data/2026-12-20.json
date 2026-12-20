@@ -1,0 +1,291 @@
+{
+  "date": "2026-12-20",
+  "crawled_at": "2026-12-20T22:05:25+09:00",
+  "feeds": [
+    "BBC",
+    "Reuters",
+    "AP",
+    "NPR",
+    "NBC News",
+    "The Guardian",
+    "DW",
+    "The New York Times"
+  ],
+  "items": [
+    {
+      "headline": "Israel's largest protest since Eisenkot took office turns violent",
+      "summary": "Thousands protested in Tel Aviv against Prime Minister Eisenkot's government, with demonstrations turning violent and injuring police officers.",
+      "source_count": 7,
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Israeli PM Eisenkot says government 'will not surrender' as protests turn violent",
+          "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Reuters",
+          "title": "Netanyahu calls for toppling of Eisenkot's government, as Tel Aviv protests again turn violent",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPV2R5Ymg4RVBQRHkzUkh6RHE1ZnBsVXRKMHg5X09VNFJoZ2lDOXhEcnpPSEJnMmxGWEg4NVR0aGJPS2JXR3Nvb2NQeFVqRkpvQm5lcGtHZl9aMXZnUnlhLTI0dENOU0plOFZnNTlwWTRrZ3o5ZHg2NUhPTjdub3ctX3dyR1JXQXlkRWd1d2NHRUMwTHJRU3pKYmRFWWY5bU5lSlpfdFRMYnVUWVNwMTBhZHRjcDJpdHBNakFwcUhsd2RQcTJONW8w?oc=5"
+        },
+        {
+          "name": "AP",
+          "title": "Thousands protest in Tel Aviv in largest demonstration since Prime Minister Eisenkot took office",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNcUdweklsN3pabGVYcWYxMkl6UzhYaDBkSjJfOFlQX0pqSDAtOEFHV3NLcTFyVF9oQ0ZPY0dsZVJid2QxdUZRRm1IMTNQc05NMHVqQmswM2JXaHRlSlB1eHFGLVBZTERSU1lESThxaElscGltTFMtWnc4UThQRDF3WFZaZGRVSUphVHRaOGVLRTlWMU1jTlBBRzNKN1hON1pvWVFROF80RzU4dHV0cUJR?oc=5"
+        },
+        {
+          "name": "NPR",
+          "title": "Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office",
+          "url": "https://www.npr.org/2026/12/20/nx-s1-6086718/israels-biggest-protest-eisenkot"
+        },
+        {
+          "name": "NBC News",
+          "title": "Thousands protest in Israel’s biggest demonstration yet since Eisenkot took office",
+          "url": "https://www.nbcnews.com/nightly-news/video/thousands-protest-in-israel-s-biggest-demonstration-yet-since-eisenkot-took-office-275600965963"
+        },
+        {
+          "name": "The Guardian",
+          "title": "Israeli PM Eisenkot condemns violence at rightwing protests as 29 police injured",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQTHhZSHhpX1dXZGFUejM4MTkwbWlSNFZRM2pZLVdlQlBVMXJZbzR3Yy04Tnl0QThzY3hELXRIN1pvdHVKQzNnbVlPMGtDckNoUl9xSy1hNDlEYjdtMjlLSm52a0UtUDVxc0htdE5zMktXU2V0ZHdTTWRHdWt4STd1eEJ0TGtRUGczY2JKQlc0dWhsRlBpTzd4NzFEb084ZXJNUGtNbUJBNnZ3WUdneEdmQzF3Z0l2Yy0xMFE?oc=5"
+        },
+        {
+          "name": "DW",
+          "title": "Israel protests turn violent as Netanyahu seeks Eisenkot ouster",
+          "url": "https://www.dw.com/en/israel-protests-turn-violent-as-netanyahu-seeks-eisenkot-ouster/a-80267265?maca=en-rss-en-all-1573-rdf"
+        }
+      ],
+      "rank": 1
+    },
+    {
+      "headline": "JD Vance booed and heckled at conservative conference speech",
+      "summary": "Vice President JD Vance faced heckling and boos while speaking at a Turning Point event, calling out hecklers during his address.",
+      "source_count": 6,
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "'Get yourself up here!': Vance calls out heckler after being booed during speech",
+          "url": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Reuters",
+          "title": "Vance calls out hecklers at key conservative event",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPVXFtM0RaVkZNN0ROcDkwMEZFY2JsZnYyNDduQzBpbkpBTkdMOG5pQVBBSkV6VmVsNElhRnQwbGxKQzJ6WFIyaWJBUnRWbXZwTnNvWUR3ZC1ST05wTDR3VlhNS2FDY1gyOVJCTkVoT0FpaGpCLTdCdWo3V3VOOTdXZTVKNDItUDVxY2ZsSmpwUVljc2tKQ3VZZTUxSGJXdkNlanlNZG1uQmRzTkxnWmQtNHlzMHA3X1VVVUpN?oc=5"
+        },
+        {
+          "name": "AP",
+          "title": "Vance faces jeers at Turning Point as he tries to rally crowd after midterm defeats",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZVlJdXZvTTduRjNOa3dzWW91TzNuZnVuZE1oc3J4cWZfX0NSdnk4NUZTc0s0SWFqYzVZaGpKbURLX1lqa2NNa0VvQVJ1Y2NFdERLSElGOUZpaF9rQWhISXZZc3J6dEFianhWUDVic0FrdFRHTDFla3E1MHV0OTNndXpDVFpEZWdScldwRmozenBqZENxeGJlbERESzVnb1R4azlmSmhJTEc4dHFa?oc=5"
+        },
+        {
+          "name": "NBC News",
+          "title": "Vance heckled in speech before conservative activists",
+          "url": "https://www.nbcnews.com/nightly-news/video/vance-heckled-in-speech-before-conservative-activists-275601989560"
+        },
+        {
+          "name": "DW",
+          "title": "JD Vance booed by young conservatives at Turning Point event",
+          "url": "https://www.dw.com/en/jd-vance-booed-by-young-conservatives-at-turning-point-event/a-80267729?maca=en-rss-en-all-1573-rdf"
+        },
+        {
+          "name": "The New York Times",
+          "title": "JD Vance Is Jeered During Speech at Conservative Conference",
+          "url": "https://www.nytimes.com/2026/12/19/us/politics/vance-turning-point-speech-tensions-interruptions.html"
+        }
+      ],
+      "rank": 2
+    },
+    {
+      "headline": "Congress approves sweeping college sports overhaul bill",
+      "summary": "The U.S. Senate and Congress approved a landmark overhaul of college sports regulations, sending it to President Trump.",
+      "source_count": 4,
+      "sources": [
+        {
+          "name": "Reuters",
+          "title": "US Senate sends college sports overhaul to Trump",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQcnRwVGZpd0YxZ3dJNm5Td2RtSE5KV3VwR3ZoTmRUT05fRW1YZW92d1lFZUJEZUdOODhaanl3NmhaME1lXzZmNm13NnJDUmEzNkpRQjRGQXQxVW1veS1Ja3Jjc0hsbWRuNWpWb0NlSElYbVNRQXAxRFhtcXVMUU1VeE55QTVOWUJQYzlCT2pvMFJxMFg0?oc=5"
+        },
+        {
+          "name": "AP",
+          "title": "Congress approves sweeping overhaul of college sports, sending it to Trump",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSlFZanBLeDFOQWZrQVF5Z2xaN0U2dVBTU1hSU2lPVFdtMFRsdmttZUhqcDNadG5WN09HMlpiS2tpS1dCTGJDTEFXUDZaLXo1V2hmMjZaeWdDaFBFNjlHd2lmVUF1VzlraFpvZHl2STY4TkNHNEUtUm9hRGtPMGVQcVUzdkt3UEFtMTlfZkE5LU9ZLVRaSm5rNVgzY3pQYUxnREx3eWln?oc=5"
+        },
+        {
+          "name": "NPR",
+          "title": "Congress approves sweeping overhaul of college sports, sending it to Trump",
+          "url": "https://www.npr.org/2026/12/20/nx-s1-6086732/congress-approves-overhaul-college-sports"
+        },
+        {
+          "name": "The New York Times",
+          "title": "Congress Gives Final Approval to Landmark College Sports Bill",
+          "url": "https://www.nytimes.com/2026/12/20/us/politics/college-sports-act-passes-senate.html"
+        }
+      ],
+      "rank": 3
+    },
+    {
+      "headline": "Australia's Home Affairs Department targeted in cyberattacks",
+      "summary": "Australia's Home Affairs Department experienced disruptions from cyberattacks affecting online services alongside other organizations.",
+      "source_count": 4,
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
+          "url": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Reuters",
+          "title": "Australia’s Home Affairs hit by cyber attack on online services",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVjZaSExtZXlnZ3RMaGZGX3ZpMTF3b1V4TGNveE90MG5VcjRGc2FCLUVOSVVwcDg4UWpySkhIemZmNXFhSW1SNm5KUFBSZFMzbXpObmpES281MTluMUtwNlpFcThhSnYwUmVqdm1Wa3FHQjJTeWlwT01FNEZJRTUwdExHMFBaVEpyODcyQ1ZkVnkzd0pJdk55WWZjeVBaWEY2M3Bv?oc=5"
+        },
+        {
+          "name": "The Guardian",
+          "title": "Home affairs, Aldi, Kmart among latest affected by cyber-attacks as Australia braces for more",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPTGpuSF9qRmdDczB3M0FuaWNZN3RMV0lvSERQRFBGcnlueURySVVoYjJnQVVHdExHRDJDOFRHZ09XN01hRkw3N3lva3Y3TU9HU2xneU9HZ3hvWVcxZXNLMG8yT0FhNTREeS1IRkd2dnRTT2pQSXp0TW9fR0loNHZSaUk5anZ1TjV3WFlocm0xb2VNbHYwT25YTHFZSzVJWlpBbTY2ZTQybnNscEo4YXQ4VE5OMTNRSGR1Um50SVJfVzFUNEE4S0JjQ1JrRXFEMEZrdVdFMDF3ZHVrN3Bud1VF?oc=5"
+        },
+        {
+          "name": "DW",
+          "title": "Australia's Home Affairs Department hit in latest cyberattack",
+          "url": "https://www.dw.com/en/australia-s-home-affairs-department-hit-in-latest-cyberattack/a-80267318?maca=en-rss-en-all-1573-rdf"
+        }
+      ],
+      "rank": 4
+    },
+    {
+      "headline": "Romania blames Russia for drone attacks on Black Sea ships",
+      "summary": "Romania's president accused Russia of conducting drone strikes on ships in the Black Sea.",
+      "source_count": 4,
+      "sources": [
+        {
+          "name": "Reuters",
+          "title": "Romanian president blames Russia for drone strikes on ships in the Black Sea",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTEc5V3ZSNFNWRWNaNlp3a3hvZ1BmSEJqQnhBMVZkeFd5ekd4a2RsSDZiaXdfTEt1bnlTZE84SXJXRmlsS1d6aGp4ei15Ukswd3lKS2p5SW1wdFZvN3g1YlBjN0tLRnZNNnpHWkxScnFOMXNwYk5LT2d3ZzI2SkFSV185cFlVTDNOZWpreHFyUnpCVUdwUHB1Q1BKbzU3dURxZ0hidFpIdw?oc=5"
+        },
+        {
+          "name": "AP",
+          "title": "Romanian president blames Russia for drone attacks on 3 ships in Black Sea",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbU1ldGJCSEctbDRfaUo2VEIwcFVpRUFMMVNha0p4ZnhWaU9HRElpdWZoWVN6cDEzaVVYdDhtQzFXektYRmIwUm9TZDdWSXBZNlQ2LW5MZWpiLWlfaFNKQUlIUHFjeFVsdS1lSFVDQWYydmMwdVRTOHhNTHJ5MUxUUWFRN0xTMW5sOG9KNzRtRFNxdmlkSFY3Wm4yU2M0XzlG?oc=5"
+        },
+        {
+          "name": "The Guardian",
+          "title": "Ukraine war briefing: Romania has ‘no doubt’ Russia is responsible for drone attacks in Black Sea",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNa1otVVZfaHV2cVpHdjNlRm1OVHh4TGZMd1VPNDFBMDhVV2NsOEp6cUlsQTBTSGtOeUdCV1Q3MUk3eDdFaG1UQnF3NEM4X0M5S09HY1RYdlZWeWtianpJUkp1WHZOR1YxT1VlZUQ5ZW1BUHRLZ21lYzI5VUhSaGlGX1NKaXdKemxfd3UzWVl1Y0x2U0ZPUmtYR3JCbkc4STROOFJZdndic0oxQ25vX0RSNXpOZmw5emNFTkpjVVNfSlcyTDFZdVRiLUVNR2hGVGhQUGhMSV9CTQ?oc=5"
+        },
+        {
+          "name": "DW",
+          "title": "Romania says Russia is targeting ships in Black Sea drone attacks",
+          "url": "https://www.dw.com/en/romania-says-russia-is-targeting-ships-in-black-sea-drone-attacks/a-80266664?maca=en-rss-en-all-1573-rdf"
+        }
+      ],
+      "rank": 5
+    },
+    {
+      "headline": "Serbia seeks international help investigating factory explosion",
+      "summary": "Serbia requested international assistance investigating blasts at an explosives factory, with reports linking Russia's GRU military intelligence to the incident.",
+      "source_count": 3,
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Serbia seeks international help to investigate factory explosion",
+          "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Reuters",
+          "title": "US links Russia's GRU military intelligence to Serbia plant blasts, NYT reports",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQd0xYMHVGTEthc0tFVVhPNkx5RURQNnNBNHBqT3plbDJ5cGdpWE8wQzJGbGF0TjVkeVIwNldsV3FESUNrVmhzM3dndVB4Q1RQY3o3bkYyYWZnQ3psaTBrZzVidFg2VW44MHRmYW1IUjdOdFM5M2dqWjJJV0d2QUxjZXlHaVJCRjlsbkFsT3hNV1I4OFczQlZfdGtWQ1ExMGNIcEZoWTZXYllPQWIzcWZMYVdIZlJmRHc?oc=5"
+        },
+        {
+          "name": "AP",
+          "title": "Serbia seeks international help to investigate blasts at an explosives factory",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPdGgxVjJWOVBISEdPNVhJeDFVcE1XRVVMMkgzb1JfX19iamFQajhHS1hhTmVnTVZLbUljUFdoMWNBME5YS1hwV0QwUnNLaVBjWnR2cXFaZUZSa1dvbE92RUpyM1Y3Q05wUW5jQjFBbS0tX3F1LWsxaFd5TDFFSEJNVTdxSEZ4bkdwMnVaQTFFVTY4dGwyT2xQNTVPdWZxNEN3am1kQzVCVERyVWZjbkR3Zjd1bF8zdzVG?oc=5"
+        }
+      ],
+      "rank": 6
+    },
+    {
+      "headline": "Bangladesh security forces clash with supporters of ousted PM",
+      "summary": "Security forces clashed with supporters of former Prime Minister Hasina, resulting in multiple deaths and injuries.",
+      "source_count": 3,
+      "sources": [
+        {
+          "name": "Reuters",
+          "title": "Six killed in Bangladesh as supporters of former PM Hasina clash with security forces",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNLUNKdElEQjY3djFic25tOWhrblB1cVlGMFpYbDhFYmlyR043SXN0ZTN6VXdKUTcwelpDSnI0TGpHWlFYVGlObEhzTW5EUFVXc211WWxzX1NzdjRyWEpjLUJpVEpDSDVVTVA0ZW4tRUJyZk42cWJuRHJRWVFfM200OUIxZTJYRklESE1aTUNUZzQ4WUwtZmNTeHJ0cEpzd3pGb1hDekI5VnlIV0NZdGtoU1lidmJBdw?oc=5"
+        },
+        {
+          "name": "AP",
+          "title": "Scores hurt and 7 killed as Bangladesh security forces clash with supporters of ex-leader Hasina",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTzl1ODhIVTh1cE9aMW5QbmxseWpKM3pMZE4tcU9rUVhHWnkxbDh2ZkhsaWVrcG1semJyQWNpRmo3MF9MOGEtLWR2dFVNN2NXaGF5dURqLUd3SjRDb0htdUV2Sk5FTDJyZnEtX2UzSGhLQnA5RWUyeXQ3S0xPa2ktWTFMVmFJUUJrVHVodEkzQmswd3J0NUNLNEZnQQ?oc=5"
+        },
+        {
+          "name": "DW",
+          "title": "Bangladesh: 6 killed in clashes with supporters of ousted PM Hasina",
+          "url": "https://www.dw.com/en/bangladesh-6-killed-in-clashes-with-supporters-of-ousted-pm-hasina/a-80266899?maca=en-rss-en-all-1573-rdf"
+        }
+      ],
+      "rank": 7
+    },
+    {
+      "headline": "Powerful winter storm threatens U.S. holiday travel",
+      "summary": "A major storm system threatened to disrupt travel across the Eastern United States ahead of Christmas.",
+      "source_count": 3,
+      "sources": [
+        {
+          "name": "AP",
+          "title": "A massive storm threatens travel ahead of Christmas across the Eastern half of the US",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQQnd3RkpKSlBqNTBNNlVORFBhODFqZWc2QkdpSlpFbnZMdW55RHlrVkphYnBwUTVsTk1GRHNZSHZtRkVlMTA3RUJMUm1CVnJDMDJSaUx5WlF2OUtIeDhyckZ2Wm9pUm4zN3o4UzRPTVJoYmJNd203SWZPdVktQTZzTTA3VWVmWl92b2lFQm1QbWdsbEFVRllTNV9B?oc=5"
+        },
+        {
+          "name": "NPR",
+          "title": "'Pack your patience,' DOT says, as storms threaten holiday travel",
+          "url": "https://www.npr.org/2026/12/19/nx-s1-6086304/storms-holiday-travel-forecast"
+        },
+        {
+          "name": "NBC News",
+          "title": "Powerful storm system threatens holiday travel rush",
+          "url": "https://www.nbcnews.com/nightly-news/video/powerful-storm-system-threatens-holiday-travel-rush-275599941844"
+        }
+      ],
+      "rank": 8
+    },
+    {
+      "headline": "France deploys 70,000 police during cost-of-living protest crackdown",
+      "summary": "French authorities deployed thousands of police and arrested hundreds during cost-of-living protests near Christmas.",
+      "source_count": 3,
+      "sources": [
+        {
+          "name": "Reuters",
+          "title": "Police arrest hundreds as anti-government protests erupt across France amid Christmas rush",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZ01Rd05qV2Z0b2hmd2ZzMUdTX284STJVTzBGRmhkTFhSMmR1ekJELUozS1VhdC1pZzFvQmJxR2JNY2ZiWGczVTE5a2lpM0cxWlJaOTc2LUFrd0YzNnpZUmdydVlmY2Y5b0xHMkNHeHJUUEprSm52SE9WZ1ZYU180TlJjYnVlcEpDN0ZPemZ0U1dGOFBOTnpLOW01azBIVkhxLXhsRjN2R0N4Z0dkSE9rb2RXMEVRSWVSN1lLaGlHYw?oc=5"
+        },
+        {
+          "name": "AP",
+          "title": "Small crowds in France defy bans on cost of living protests as 70,000 police are deployed",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPYUYybFRJUzg0RTVVaTQ4QlpzRl9RTnRNejZYLUNjeDRoVTN2ZmRqUVFSTGNhODVFVlNpVWJyQ3RyUF9MbHVPalFpcHpsZkNhUkxPQkxrQzVTRl94cUpuYzhuSU4xYlp1dUtMQzk3U0tfNjlrWDBoMHlGazZSS1dpbHZCWUpDLTZ4VDlJUWdXRWdQdEVQTnBZ?oc=5"
+        },
+        {
+          "name": "DW",
+          "title": "France: Hundreds arrested in cost-of-living protests before Christmas",
+          "url": "https://www.dw.com/en/france-hundreds-arrested-in-cost-of-living-protests-before-christmas/a-80266005?maca=en-rss-en-all-1573-rdf"
+        }
+      ],
+      "rank": 9
+    },
+    {
+      "headline": "Jordan executes three men for deadly church attack",
+      "summary": "Jordan executed three perpetrators responsible for a deadly church shooting incident.",
+      "source_count": 2,
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Jordan executes three men over deadly church shooting",
+          "url": "https://www.bbc.co.uk/news/articles/cw144zz42exeo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Reuters",
+          "title": "Jordan executes perpetrators of deadly church attack, state TV says",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOaS1NNVhuV1BydDdYMjl3OHlwUHFoYy10RHA3YU9YSkNlNF9FMVZ2X2pVTzhhRDgyT3J5VGFYNEp3Y1dOcW52QkExc29oYm9NQVNHUkJiZmM4Q0V1RjVad1JYUHdjeE9jSFkzclZzaktNMHFFc1U2TUJoaGVRd1gyVWlIRW5ia0t2TURmYm5xSWJ6QllDbnZqRldScnIwbldNbXlKX2Y2bk5xSFZyTkN2ZExDdU4xaDdK?oc=5"
+        }
+      ],
+      "rank": 10
+    }
+  ]
+}
