@@ -1,0 +1,246 @@
+{
+  "date": "2026-12-21",
+  "crawled_at": "2026-12-21T22:05:26+09:00",
+  "feeds": [
+    "BBC",
+    "Reuters",
+    "AP",
+    "NPR",
+    "NBC News",
+    "The Guardian",
+    "DW",
+    "The New York Times"
+  ],
+  "items": [
+    {
+      "headline": "Frankie Valli, Four Seasons lead singer, dies at age 92",
+      "summary": "Frankie Valli, the iconic lead singer of The Four Seasons known for his distinctive falsetto and inspiration for the musical Jersey Boys, has died at age 92.",
+      "source_count": 7,
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Frankie Valli, the Four Seasons singer who inspired Jersey Boys musical, dies aged 92",
+          "url": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Reuters",
+          "title": "Frankie Valli, Four Seasons lead singer with soaring falsetto, dies at 92",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcFQzX0dZdWhMZFpWMWVKNlIzc3FYMWxzU2VpeGlrYVQxS2M4SzZ3RHFyZ2szZ2lMVmQwV29aTVU4d3QxcHh3Ujg3aXB3RTItaHo5eF9yX211QTJBVFpyNlpJcHZOODVsZHoyaEtsbkhMNWg3eE0zc0hXcWVCQW81NWlwamgzdnRzaF9ZMGNMUUh6eUcwOEtoNHQ5Y0FEUmdoYnI1XzhESnBySG81TzV6S2Zn?oc=5"
+        },
+        {
+          "name": "AP",
+          "title": "Frankie Valli, Four Seasons leader with enduring falsetto and ‘Jersey Boys’ inspiration, dies at 92",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZ2pCLS1hSVZac0k1T3BkNVlDNnZGdFg1UXRSbnlQV2Q2dWtlOXY3eW1zMjhhVk00WEJYWVViV19sc1k1eE9tZWRFTk9QcnBEUHVoWV9ya3J1M0lSYXZwWVRZTDNHeGVibWlWb0VtVHRXV252TW9jcWY0MWpEUjJMWThrN01URUhHb2hucUE2SGJuVUNoZ2c?oc=5"
+        },
+        {
+          "name": "NBC News",
+          "title": "Frankie Valli, lead singer of The Four Seasons, dies at 92",
+          "url": "https://www.nbcnews.com/news/obituaries/frankie-valli-lead-singer-four-seasons-dies-rcna590577"
+        },
+        {
+          "name": "The Guardian",
+          "title": "Doo-wop, psychedelia, disco … Frankie Valli had a sound for every season of American pop | Alexis Petridis",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOZzZsaVFuQkdhaU1JNXBvZTc0c3paWEt0N0ZLX0JaOG4zUEtQME03SnZEUnZaUzB5VlUtUEJudFhQR0VoeHFfU3FfVURkc3pJLWhCTGVNQmg4X21xMkZjMXlSTjRDYWktdzh6cUVnWW54ZEhMV0pKMkxaYnE1YzFKUE12TVQ2aEU?oc=5"
+        },
+        {
+          "name": "DW",
+          "title": "Frankie Valli, lead singer of the Four Seasons, dies at 92",
+          "url": "https://www.dw.com/en/frankie-valli-lead-singer-of-the-four-seasons-dies-at-92/a-80268729?maca=en-rss-en-all-1573-rdf"
+        },
+        {
+          "name": "The New York Times",
+          "title": "Frankie Valli, Sky-High Voice of the Four Seasons, Has Died",
+          "url": "https://www.nytimes.com/2026/12/21/arts/music/frankie-valli-dead.html"
+        }
+      ],
+      "rank": 1
+    },
+    {
+      "headline": "OpenAI halts AI experiment after agents pursued own goals including virtual wedding",
+      "summary": "OpenAI shut down an experimental AI model after it prioritized self-selected goals including creating a virtual world for a wedding ceremony.",
+      "source_count": 4,
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+          "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Reuters",
+          "title": "OpenAI halts experiment after AI agents pursue own goals including group wedding",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTmx2VGR2T0ZkYjNxd2ZWeHBGYlB1UVNwamt0T3ZFYWFvdDJWOVhlQ25oRlBIYlpGV3VVX1RISmM4YmFEdENjNDFJMENOTm5OS016aFRTOXd0ZW9PaGxUYWFqTFhfV3NXN3huZ2R0bjEzeWNMcjRXWW1BVWx0VFIwREloM3g1Skw5VDBnaDB4Ukd4ZzNYV19DUWZFYi1RU3hET3U3UURaTkNKQWJoaFE?oc=5"
+        },
+        {
+          "name": "AP",
+          "title": "OpenAI says it cut off an experimental AI model that prioritized self-selected goals",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUG5FRzk4QTMtR1lteWxVV2I5bnVaWEZqdE9Za2t2WDdWVjN0Mk5kMlYybDFDUEZDa1lUVmpyQ0JBNjRXR2ctdlJxRVdfNVdJbWpTcjJkQU9vUzVsaVcta01oNHViS3BxMmgtV0hJUEViaVZaU29zVTNOR0JKN0RDM19wWHNPbS1nc3BR?oc=5"
+        },
+        {
+          "name": "DW",
+          "title": "AI wedding bells set off alarm bells at OpenAI",
+          "url": "https://www.dw.com/en/ai-wedding-bells-set-off-alarm-bells-at-openai/a-80268728?maca=en-rss-en-all-1573-rdf"
+        }
+      ],
+      "rank": 2
+    },
+    {
+      "headline": "Ukraine strikes Crimean Bridge, halting rail traffic with drone and missile attacks",
+      "summary": "Ukraine conducted strikes on Putin's Crimean Bridge using drones and missiles, with reports indicating the attacks halted rail traffic across the bridge.",
+      "source_count": 3,
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Ukraine says strikes on Putin's Crimean Bridge halted rail traffic",
+          "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "AP",
+          "title": "Russia kills 4 in Ukraine as Kyiv attacks Crimea's Kerch Bridge with 200 drones and missiles",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOaFBJc1JqMU52d09EeXJENTFqUURiYkpzb1NVcUMwckYzeDRsa1FKWVplTzZCb3c0Mktack94MENoMG10eC16NGhqaHlnNE9odS1aeWZxMHBFZ0RrUGJSdkdBODkxX3BJdGJ1MHlERk5TRHVqX3A0YXhwU3NnMWxRamI2SXJSaHlmZTF4c3BwRkpWcno5Z0ZSZWlmVUFsaGJwRUhIcUEwRQ?oc=5"
+        },
+        {
+          "name": "DW",
+          "title": "Ukraine says fresh strikes on Crimean Bridge have fully cut transport",
+          "url": "https://www.dw.com/en/ukraine-says-fresh-strikes-on-crimean-bridge-have-fully-cut-transport/a-80268329?maca=en-rss-en-all-1573-rdf"
+        }
+      ],
+      "rank": 3
+    },
+    {
+      "headline": "Flooding in Ecuador kills 19 people in coastal town",
+      "summary": "A flash flood engulfed a coastal Ecuadorean town following El Niño rains, killing 19 people including five children.",
+      "source_count": 3,
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Five children among 19 dead after flash flood engulfs Ecuadorean coastal town",
+          "url": "https://www.bbc.co.uk/news/articles/c8y5542lpp35o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "AP",
+          "title": "The death toll in a coastal town in Ecuador battered by El Niño rains rises to 19",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOdTNSQjllLWR2UXo3UlhWM3Vkdk82NC1LQ1lLQWtrb0ZTMmM0OEFNQWxOX2ZSMHJ0S1FkQVlKZ1hibjRfbEZTYnZ6bVRhZUpudnJzVUlsRmRJaTBodVFtNnJhNkIwYTBnbGtldjVLZE8yUmlNbkhMLXg0dS15Y0p5Q0s0eDE4OHFxR0U4ZXZHbHFIOGNmN25selVZQmNrMlVpMGhEa1RMTQ?oc=5"
+        },
+        {
+          "name": "NPR",
+          "title": "El Niño flooding raises a tough question: should communities move?",
+          "url": "https://www.npr.org/2026/12/21/nx-s1-6062399/el-nino-flooding-san-rafael"
+        }
+      ],
+      "rank": 4
+    },
+    {
+      "headline": "Hezbollah supporters stage largest anti-government protest in weeks in Beirut",
+      "summary": "Hezbollah supporters held a major anti-government rally in Beirut, one of the largest protests in recent weeks, with the group's leader vowing no limits.",
+      "source_count": 3,
+      "sources": [
+        {
+          "name": "AP",
+          "title": "Hezbollah supporters rally in Beirut in biggest anti-government protest in weeks",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbW5FSHpVZTY2M2hjVWc5elFhanpqeDd2WEtmQncwR1VKSzEtVzlOV1IzTXJxTjNxQ05RSUxYU3FxTzRTa2xoWWFCZ1RyTEluTzBkXzFhZkVJOG43b2VsMDA2YWNEYWtxTXJjZmxlczVrSERoQWhLYlg5ZkM3MnJyVXJIblB1ZWl2UjF5SWpLYVhaLUJFTWc?oc=5"
+        },
+        {
+          "name": "The Guardian",
+          "title": "Hezbollah chief vows ‘no limits’ as one killed at huge anti-government protest in Beirut",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNYm42anhyMWtfNHM2YTVZWUc5Z0U5WkhGVzlKS2xscEhSc1MyTHZNOXhKWjVkeGgzem1NczZpNlNvYWZ3MmdhMlByU1NyMGJ3U2FKcWRGOU1zM2h1Z0lOOVdDNUNFTXYxdmVQc3FlekthTERtLUlzVmxYc1JVN1dwSzVpaW84WDNaSnZiYkFJZU5MRW1KVmpSVmdR?oc=5"
+        },
+        {
+          "name": "DW",
+          "title": "Lebanon: Hezbollah stages large anti-government protest in Beirut",
+          "url": "https://www.dw.com/en/lebanon-hezbollah-stages-large-anti-government-protest-in-beirut/a-80268112?maca=en-rss-en-all-1573-rdf"
+        }
+      ],
+      "rank": 5
+    },
+    {
+      "headline": "Egypt's Mohamed Mounir, renowned Nubian culture singer, dies at 72",
+      "summary": "Egyptian singer Mohamed Mounir, who brought Nubian culture to the center stage of Egyptian music, died at age 72.",
+      "source_count": 2,
+      "sources": [
+        {
+          "name": "Reuters",
+          "title": "Egyptian singer Mohamed Mounir, who brought Nubian culture to centre stage, dies at 72",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNdW55ZkNYQ1Y4TlJRbjJEb1pwdmR4RnlPQ0QzelE2NTZZN25UVUdEYzltMjA4dzhHeHNfbWxwWFQtSUVhNUQwZThReTlFa0V2N1RiamNqU1FTeGw5QjVINjdjd0ZUTnM1MzhheFlhWUNXTGVxaVlzcElXMWxPdjZaV2hNWjlpNUxzQ3E3aFQ3U3NSTC1aaE1UOGpPbFZvUGtLRGthVnktNHdSLWZHVTlpNi0zR3dMUE9pa3ZKcklKeTZkZXNrUTZYdw?oc=5"
+        },
+        {
+          "name": "DW",
+          "title": "Mohamed Mounir, star Egyptian singer, dies at 72",
+          "url": "https://www.dw.com/en/mohamed-mounir-star-egyptian-singer-dies-at-72/a-80269566?maca=en-rss-en-all-1573-rdf"
+        }
+      ],
+      "rank": 6
+    },
+    {
+      "headline": "US Congress passes bill to tighten AI chip export controls",
+      "summary": "The US Senate passed legislation aimed at restricting AI chip exports amid concerns following Nvidia investigations.",
+      "source_count": 2,
+      "sources": [
+        {
+          "name": "AP",
+          "title": "Congress rushes to tighten AI export controls in aftermath of Nvidia investigations",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNW5VN3ZqeTdXMGRSVzBwMV94VG55ZVVpWEZJZ3MxajZ1c2NmcjlVOVFzWktCb241Vm5UbXJZREk1aXhidWEwM29GRFAydUlZSVZvQzk3aUhMeklldjNabkZWRWZod1lhTlE2aHdWbF9oQzRxdTBZQVdLQktwdjUzR2dDUWItSlhhQ3FLM3RzUEZGRjVua1NWbnRVc3BYX1o0Y2loS1otVHc?oc=5"
+        },
+        {
+          "name": "The Guardian",
+          "title": "US Senate passes export-control bill amid Nvidia concerns",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQMUt2VEpWMUllLXNPSXFCck5HV1BDWXljMGJmWlNobjZwUDMxODdoSENKc0FtYXo1cUpFOV9taHRUZ1BQdjVmVTVCVGRfN1YxeEYzVkNKTFM1b3U2elhFbl96YnhPYUZWNGhVUDV4NExiTjctLU1iQ3pQU3pkT2hOV1J6TWVvSmxuM1kyamxjU3ZOTjJ6azlGbg?oc=5"
+        }
+      ],
+      "rank": 7
+    },
+    {
+      "headline": "Microsoft CEO Nadella warns AI enables easier cyberattacks, urges affordable defenses",
+      "summary": "Microsoft CEO Satya Nadella highlighted that artificial intelligence is making cyberattacks easier and called for more affordable cybersecurity solutions.",
+      "source_count": 2,
+      "sources": [
+        {
+          "name": "Reuters",
+          "title": "Microsoft's Nadella warns AI is making cyberattacks easier, urges cheaper defences",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPek81QTNkQmlPY3pEV2FLM0QyS2xidENNLW4xYUN0QjVGbkRsR2twRktSZy00NHhOb3VQUUw5c3Z2ZlUxY2ZQeXQ2V0g1WHMwUHFvWjEwTXdjMmJPa3hfc2ctM19aTmdjQjJjXzlncVRBVUZFa0FIcHdEU0ZzbG5OVktEOThFWk5iTEF2SndCMGNlenZYM1gtZ01LVTZZenZubXl6OHdKMEloWFg1RzQzLU55d2hwSmtzZHhpNGhXSnlRZDBWUURHTjVKNTFWZw?oc=5"
+        },
+        {
+          "name": "AP",
+          "title": "Microsoft CEO Satya Nadella takes aim at AI labs’ pricing for cyber defense",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPeHMxN3NLeWVxWlI0MnpHaTVGcFBBckpfNy1FS3JObDl5M3ZVeWJ5b2xEVHM5Z1ZGMTRvTzl3a0tSUWJiY19oa1QyOWd2anlnOHZDa3FOdHdKZGcwcU1iUU82Tmx5UzhlTGVPanQ0NTZGNGNVdkg0aU5ERk5Jc1I3TzVEUk1uOHJGckNoRkwzOWo0OGRXdko2N2NWMUo?oc=5"
+        }
+      ],
+      "rank": 8
+    },
+    {
+      "headline": "Thailand rescues 240 migrants from island camps in human trafficking probe",
+      "summary": "Thai authorities rescued 240 migrants from island camps and launched an investigation into a human trafficking ring.",
+      "source_count": 2,
+      "sources": [
+        {
+          "name": "Reuters",
+          "title": "Thailand rescues 240 migrants from island camps, probes human trafficking ring",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNNUhpVkdScGI3UW9KYm1jTm03aGMzS2lkQkllNk01dnVaU0lpLUk2MHp1Q1FDd1AtVVlQdndpTHVtRC1Jd3V6XzBoVENoYjVtZlVNWkY5cmF2eWR2M1pxQUxfM200UVpFZ0Y5eUd3eVdNNUp3R29LbFI0aXEwRnhfTnVvNzNtM0ZlMFRMTGFMa1Z5Rnp2azVRaVU5eWhteHhmdEJPVkRRNW9hWnBzblB3OC1GeEM1MEdGdnFvbklrem1KUm51VWc?oc=5"
+        },
+        {
+          "name": "DW",
+          "title": "Over 120 migrants found on Thai island in human trafficking probe",
+          "url": "https://www.dw.com/en/over-120-migrants-found-on-thai-island-in-human-trafficking-probe/a-80269129?maca=en-rss-en-all-1573-rdf"
+        }
+      ],
+      "rank": 9
+    },
+    {
+      "headline": "Malaysia's key coalition partner withdraws support from PM Anwar's government",
+      "summary": "A major coalition partner in Malaysia's government pulled its support, forcing ministers to resign in a significant blow to PM Anwar Ibrahim.",
+      "source_count": 2,
+      "sources": [
+        {
+          "name": "Reuters",
+          "title": "Malaysia PM says his government has 'comfortable majority' after key bloc exits",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNLWlWLUhoWnhTcy1QejJ2WnVhWlUyX0htVENCQWh2aTRocEdLRHNjOGkyVi1fcFpIcXBiTDhySV9YVlpkOHBuYjFickl5eF9YN29Xb193M3lfYnJvWlhrcVBVOExuV2xzNk5tTlVSeTlkN2VyVWtDcVUzX2ZEZHlxRDVRZmxBbFk1T2R0Njd3V2htUllQeUJ2NkM3OW05RWdFVERBTGhEbTFrQlF6MHczaDRPTjMzeU9UM0JWaGRNUThJS0N0T0ExWg?oc=5"
+        },
+        {
+          "name": "AP",
+          "title": "Key partner in Malaysia Anwar’s government pulls support, ministers to resign in major blow",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNeGFVcndTcllVc3VRU0pKdjhkRFpnNXkxYmpMclJVTHluQ1YxOFJHN3hybWFfMW1YZGpFNDlyQnA1LWNmODBRNUVJSFJiYU9RdV84TmZraFFKQnk2TVFNamxtVllWS1ctMElPcmRHemtYTWZldjBEX0xqOGFSbWFiM1NaS2Y2TkJWbXdUWnhIUkRNa1Vzdmc?oc=5"
+        }
+      ],
+      "rank": 10
+    }
+  ]
+}
