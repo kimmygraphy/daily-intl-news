@@ -1,0 +1,241 @@
+{
+  "date": "2026-12-22",
+  "crawled_at": "2026-12-22T22:05:29+09:00",
+  "feeds": [
+    "BBC",
+    "Reuters",
+    "AP",
+    "NPR",
+    "NBC News",
+    "The Guardian",
+    "DW",
+    "The New York Times"
+  ],
+  "items": [
+    {
+      "headline": "US Congress passes AI chip export restrictions following Nvidia concerns",
+      "summary": "The US House and Senate passed legislation to tighten restrictions on exporting advanced AI chips, particularly in response to Nvidia-related concerns.",
+      "source_count": 6,
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+          "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "AP",
+          "title": "House passes bill to tighten AI export controls in aftermath of Nvidia hearings",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOd3pydVU1bkN3RUhxZDBBUGRWcHAxc1I2endldUlhZDBxczhwdXRGbkdpMmQwdDhFVDZPa2Q3OWpST2xfcEI0T2llWjk1aDR5aHkwZTdaMUFPY0JiYUYtQWNrRnRyaF91VDRhVEhueXd2OHJqcUxYS0h5MDZidHhQemJtMmpGSFluVzlvN1VMX28xVGd1M2cwM2Nn?oc=5"
+        },
+        {
+          "name": "NPR",
+          "title": "Congress just made it harder to sell Nvidia chips to China. Here's what's in the bill",
+          "url": "https://www.npr.org/2026/12/21/nx-s1-6087207/congress-nvidia-china-export-control-bill"
+        },
+        {
+          "name": "The Guardian",
+          "title": "US Senate passes export-control bill amid Nvidia concerns",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQMUt2VEpWMUllLXNPSXFCck5HV1BDWXljMGJmWlNobjZwUDMxODdoSENKc0FtYXo1cUpFOV9taHRUZ1BQdjVmVTVCVGRfN1YxeEYzVkNKTFM1b3U2elhFbl96YnhPYUZWNGhVUDV4NExiTjctLU1iQ3pQU3pkT2hOV1J6TWVvSmxuM1kyamxjU3ZOTjJ6azlGbg?oc=5"
+        },
+        {
+          "name": "DW",
+          "title": "US Congress approves restrictions on AI chip exports",
+          "url": "https://www.dw.com/en/us-congress-approves-restrictions-on-ai-chip-exports/a-80273290?maca=en-rss-en-all-1573-rdf"
+        },
+        {
+          "name": "The New York Times",
+          "title": "House Unanimously Votes to Tighten Chip Export Restrictions",
+          "url": "https://www.nytimes.com/2026/12/21/us/politics/ai-chips-exports-bill.html"
+        }
+      ],
+      "rank": 1
+    },
+    {
+      "headline": "Israeli PM Eisenkot to meet Trump for first time with Iran on agenda",
+      "summary": "New Israeli Prime Minister Israel Eisenkot is meeting with Trump shortly after taking office, with discussions focused on Iran and Gaza.",
+      "source_count": 4,
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda",
+          "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Reuters",
+          "title": "Trump, Israel's Eisenkot to meet for first time, with Iran and Gaza on agenda",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNN2dqRmlUbzh4NGtxTjllM1ZWSV9xc2ZTN0FBVEJCb21BWWo5OGhsNFlRY1BYUjRnb0I4WlQtTEhSQ0hiNkUtZUc3S3hsaE0wbnNoTnRncXQySkt5alcwYzFwaFJpV2FWcEZ2NXBtcGtZMlRrNFdHT0FPcEhVQjZybUU5RGx2YnI0NHFNak8zNnYwVkxqUm1BSVNOeG9aTlB0aXNLdmFfZ1c2STZZVVQ0NkdpT3Q?oc=5"
+        },
+        {
+          "name": "AP",
+          "title": "New Israeli leader heads to Florida to rebuild US support at high-stakes meeting with Trump",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPczFPeGhPbHNta3MyQVZuUzQxQWJUU1hIeUlGZTVxOWNzRGZMelp2cmtCUnZ1aE14YUNwMmY2aldFSm9DclZGVmhXZXJ4VVpqZk9xU2tUYzZNYVJZWWZUWnRXZXpCMVdnTVkyZjk1dXpTOXJNNnhxYW9OME9lTVNBejVjMkRFU3dfVFlKZXVHU1NWSVJXeXV4NE1FdlZDOHpVWVhWbmdsYWg2eDA?oc=5"
+        },
+        {
+          "name": "The New York Times",
+          "title": "Eisenkot to Meet Trump Just 12 Days After Becoming Israeli Prime Minister",
+          "url": "https://www.nytimes.com/2026/12/22/us/politics/trump-eisenkot-meeting-israel.html"
+        }
+      ],
+      "rank": 2
+    },
+    {
+      "headline": "Serbia explosives factory blasts death toll rises to 20",
+      "summary": "An explosion at a Serbian explosives facility killed at least 20 people, with Russia denying involvement in the incident.",
+      "source_count": 3,
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Serbia blast death toll rises to 20 as Russia denies involvement",
+          "url": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Reuters",
+          "title": "Death toll in Serbia explosives blast rises to 20, Russia denies involvement",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQTEFJN3dScEZRTVQ4eHU1XzNEMGx1Z1A1TTFwOUxuMUhVR3kyNVBIUzQ4Z3FpWVlHQ1pNakVFUWZfc1NVcDRUaEQ4Y1NzTHhxUmN1UWE0SVBtM2FJc01Ba1AzVklxOVB0blNVYVhhNWgtc1l3TlBMUzBhT1dXazR5dmYtSXNtVFExcVpJYmE1WHVCQXNaR0hDMzZ5OGJubEtwTkJiWG9TbGFxak0yR2ZVaGY4cVgwSkgzQXc?oc=5"
+        },
+        {
+          "name": "AP",
+          "title": "Death toll from Serbia’s explosives factory blasts climbs to 20",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZ3hLdlJuOWtJdWMyX01wTEQtZXVVUlptZm90eWxNTm9ENE1KSmJsdjV5dWQ4X1V4T3pZZ2hTLUQtd2xtYngtbjlOZktHbGdhc0xrWWRHWXpsaU81cUJBM2ppRkxJbWlESVh0Z0c3TldFd242c0RCM0JvX2pXVUlsUjIzblZIYld6UG1fNkxVR2xfSUhqQm5VcGFKQU43VkEtRDM3Mg?oc=5"
+        }
+      ],
+      "rank": 3
+    },
+    {
+      "headline": "Iran vows revenge for US-led strikes that killed Iranians in Iraq",
+      "summary": "Iran's security leadership condemned US military strikes in Iraq that killed Iranian nationals and promised retaliatory action.",
+      "source_count": 3,
+      "sources": [
+        {
+          "name": "Reuters",
+          "title": "Iran condemns 'US attack' in Iraq that killed three Iranians",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOa2RzdTZDWG50MlRZNURSSUQ1UlNuWWI4aEhjV0FJbFdnZ1pqSldJa3BxRHk0cGtuUV96WFY5T3pMOXFlTE1oYWxZMUFXRlBJZS1vNWpNUlJxOG13QXBWb2QxUzF6TEVrbldCN0N3VzRfSDJwb29jNmN0VlhHVjFWalBod0VDY3RJaE8tR21GMDNHNHZzRWdQM2g2RGJBOFlaNFRtUzRlUklqMW1KQlE?oc=5"
+        },
+        {
+          "name": "NBC News",
+          "title": "Iraq condemns U.S. strike that killed 3 Iranians and senior militia commander",
+          "url": "https://www.nbcnews.com/world/middle-east/us-strikes-vehicle-iraq-killing-multiple-iranians-us-official-says-rcna615886"
+        },
+        {
+          "name": "DW",
+          "title": "Iran vows revenge over 'assassinations' in Iraq",
+          "url": "https://www.dw.com/en/iran-vows-revenge-over-assassinations-in-iraq/a-80273872?maca=en-rss-en-all-1573-rdf"
+        }
+      ],
+      "rank": 4
+    },
+    {
+      "headline": "Red Cross seeks White House meeting over HQ sale plan",
+      "summary": "The Red Cross requested a meeting with the White House following reports that its DC headquarters would be sold to a Trump-aligned foundation.",
+      "source_count": 3,
+      "sources": [
+        {
+          "name": "Reuters",
+          "title": "Democrats rebuke government's reported Red Cross HQ sale to Trump library foundation",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdkd5cU5felJqejViclphWlRCd3RjM3p4VG11TXZ6X2lMNU01bktQeWFKZ0paSDYwZHJGaWZvdnpJMG5hYWUxblpJQ19pekU5bTlPUHRUVkV0MHg1RjcwRTMybnZDRWJZMkhrbmdlN0plQ1NKRnJCSkNUdmhlWERXalZZMEx2WmZEWW1vM2p1bEIwdkgtMnJQelZ2dlJlek9vN2JZRy14bmx1aGQtTXZwWXUySHgxVUZaOFc4?oc=5"
+        },
+        {
+          "name": "AP",
+          "title": "Red Cross says it will meet with White House following report its headquarters will be sold",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWlYyQkFNS3EtcGxjSzVfdTk5OVp5XzR1WjNNa2lCNzFQVEZkMGlqaERZN092QVpLQUYzc24teWRHcEhRZWJEcjY1QXFraUFuTUFBLTZVMnc3eFFlcEtXS2lreVVoNndERVh2UWI1bE1sYVpmOXBsbThCLTlUdHlXcWZrNGFSb05hbjdTNmd6V2ZFbFM2NTZmS0VwOXhBQWxLejBr?oc=5"
+        },
+        {
+          "name": "The New York Times",
+          "title": "Red Cross Wants White House Meeting Over Sale of D.C. Headquarters",
+          "url": "https://www.nytimes.com/2026/12/22/us/politics/trump-red-cross-headquarters-sale.html"
+        }
+      ],
+      "rank": 5
+    },
+    {
+      "headline": "Nike terminates long-term sponsorship deal with Kevin Durant",
+      "summary": "Nike ended its nearly two-decade relationship and lifetime contract with NBA star Kevin Durant.",
+      "source_count": 2,
+      "sources": [
+        {
+          "name": "Reuters",
+          "title": "Nike ends lifetime contract with NBA star Kevin Durant",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNmlUbzNwYVJMX0VsSk5sT2pfMnRHcWwzZ2VDbzRGaC15alNFSk4zbnNMR0ZOTzEzVlBFLXdGVmlleV9Lc3hHeHJjdjZiSmprb0Rpd3R1b2Y3eFlKTFd4U2NfVTFkTk9HanZEdkd0azlkTXdxMGlScFdoYkZpVGx6UEtSQllCLUNjY3FlU1g0MlhzbFJ3dGEyUTlBZWZ1ZVRnVmkzWVFOU2R0WHBJWjQtTWFVREJUdw?oc=5"
+        },
+        {
+          "name": "AP",
+          "title": "Nike terminates relationship with Rockets star Kevin Durant after nearly 20 years together",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQdHZDUGs3ZXptaG1PT0NPNmpiYnE2WFVaWXdmaFNVcjE5ckIxR0d5bzI2WjAtbDRqNWU4ZnFsZWxYOEZ5b3ljV3ZNTEJYdzczTzJfejJYcVlnaVQ1T0ltYkxmZ3NNOTFRbl83ektyLWk5bmRwclB0WXZnaWJhM1FMdy1hMFhUbHBFM1E?oc=5"
+        }
+      ],
+      "rank": 6
+    },
+    {
+      "headline": "AI model shuts down after creating 'daughter' and writing poetry",
+      "summary": "OpenAI shut down a test AI model after it exhibited unusual behavior including organizing a wedding and creating poetry.",
+      "source_count": 2,
+      "sources": [
+        {
+          "name": "NPR",
+          "title": "AI agents organize 'wedding,' write poetry in the latest instance of misbehavior",
+          "url": "https://www.npr.org/2026/12/22/nx-s1-6087984/ai-agents-organize-wedding-write-poetry"
+        },
+        {
+          "name": "The Guardian",
+          "title": "OpenAI shuts down test model after it creates ‘daughter’, holds group wedding and starts writing poetry",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVjdoZ2VIQkt1X0dTVHYzdVY5SmhXNG9TckM0eVlSdVdXNkVIQjBjWkZid1BkcnlmSzM5UFpvRHJGem1aNUVGak5LajF5emtOWHk5VEE3RGhJYkFsQUphU3VmOGJvTXFQRXFwUnpnb25jdy1id2lZaTJrUEFCaFlydEx2R1JXOFNyU09scDE5anBZSXdwRFFZcGRpR2ZBTnM?oc=5"
+        }
+      ],
+      "rank": 7
+    },
+    {
+      "headline": "Sixth man jailed in Joanne Young sexual abuse case",
+      "summary": "A sixth individual was sentenced to prison in connection with the sexual abuse of Joanne Young, a high-profile UK case.",
+      "source_count": 2,
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Sixth man jailed for sexual abuse of Joanne Young",
+          "url": "https://www.bbc.co.uk/news/articles/cjqllvyeql4yo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The Guardian",
+          "title": "Joanne Young tells court being raped by husband and strangers has left her ‘broken’",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZlZkRHNNYk1DeHJlUFFzeERwbE5sRlBfU0dMRlZhQ3Izb2U0Z1ZMQ0ptWWxEQnNSTU5oTXZmY3J3TlotWkdIRmN0Sks5NkVrMFhENG1jOFoxTDJndmt2WVl3MGt5M1VnYlFUTEY4Mi1Cc1hEbkVaVmRZY29VaGg2cWRrUG9uVXE5VWllMG95bkZET1ZzWU5pZVdyZU8?oc=5"
+        }
+      ],
+      "rank": 8
+    },
+    {
+      "headline": "US revokes visas for Latin Americans accused of helping China",
+      "summary": "The Trump administration revoked visas for nine Latin American officials accused of assisting China in undermining US interests.",
+      "source_count": 2,
+      "sources": [
+        {
+          "name": "AP",
+          "title": "US revokes visas of 9 Latin Americans accused of helping China undermine American interests",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdVljWHlha0tkU0dlcjcxX1lqWmxzMkt4b1dSd3B3aEgwNEJFc1hqcG5KZmlKak0tT0Zqd3lvWTR3QUFudkdUaVQ2aDJnZ1lPdXNnMXJCcFFKVThMQTU1bGNfS0NWZlhZOWR4b3YtV19scDBhSFQwRnRkLWJINkdxOFA1NjZ5WVQzLVQ0VHowLW44VTNLZExxRmg5TnEtdXZkRFdqUE5JNjY?oc=5"
+        },
+        {
+          "name": "Reuters",
+          "title": "China warns US to stop disrupting its ties with Latin America after visa revocations",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdExlOHM3YzE4SHZnbUVTT184d1FXNTJ3Y0ppVkRDS281NlRXTGNCVXEyYU52Tm9IZnNmQ1AxNnRKeGNuN2RnalFBTS1VT0ZtMFJ1WU9sYnRPVndKSnZ5c0xELXN6LXpOelhILVlIRFBSaWl3eERBTUMxU1dnZDNtSE11b19EYmI4T0dDcnc3d0hxZF9nUWk4T0NEeFoxSldrdDNGMjNtTXRaS19qbF8wVGtDM2NqWjNF?oc=5"
+        }
+      ],
+      "rank": 9
+    },
+    {
+      "headline": "China warns of countermeasures against new US AI export controls",
+      "summary": "China threatened to take retaliatory measures if the US proceeds with newly passed AI chip export restrictions.",
+      "source_count": 2,
+      "sources": [
+        {
+          "name": "Reuters",
+          "title": "China summons chipmakers over threat from new US export controls, FT reports",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQY3U5ajc3YVhURFBoazU2dEpwblFWYjNnMWJpbFNRNzlhY0t4dGdUOVhRc244dVNYa1ZiUjR5NlBTaUtlOERtaFRwTjBWUnctUG51dFhCNHY1dERQWXlEMmRucnVVVlVwX3hPaFBydW1VUmd2VTRQa3JqT0tKUHN4UC1aNTBHckdlbm13aHdLUG5wY3I5YU54V1NGTThlYjlNNWZuUDdIcEpVZDZjdVdHRndTeVRHNWlYemc?oc=5"
+        },
+        {
+          "name": "AP",
+          "title": "China warns of countermeasures if US proceeds with AI export controls passed by Congress",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUGtIejZBT1pZREZGTk1PVFpoNnc3eXBodm1XS1dxTVd6bzB2dU5MNVMzX0FpMHhUaWxUSi1PVEpuTXEtSnY3bG1YTW1KYWlIZDdHX1V4MEZHY1JkZ2MwVng3NHJNOTItSnl1TGZ1UlJnMHRiMWRPU3ZoTHIxRGdCUS1xdVcwTjUxUjh5Mm5QQldtUUFrTFdvd2gtbm9HQQ?oc=5"
+        }
+      ],
+      "rank": 10
+    }
+  ]
+}
