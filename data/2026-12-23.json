@@ -1,0 +1,286 @@
+{
+  "date": "2026-12-23",
+  "crawled_at": "2026-12-23T22:05:42+09:00",
+  "feeds": [
+    "BBC",
+    "Reuters",
+    "AP",
+    "NPR",
+    "NBC News",
+    "The Guardian",
+    "DW",
+    "The New York Times"
+  ],
+  "items": [
+    {
+      "headline": "Clint Eastwood, Hollywood icon and Oscar-winning director, dies at 96",
+      "summary": "Legendary actor and director Clint Eastwood has died at age 96, with tributes pouring in from fellow filmmakers and Hollywood figures.",
+      "source_count": 7,
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Dirty Harry to Million Dollar Baby: Watch the highlights of Clint Eastwood's Hollywood career",
+          "url": "https://www.bbc.co.uk/news/videos/cmzxxdr3p9ego?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Reuters",
+          "title": "Reactions to the death of Hollywood great Clint Eastwood",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNGNta1ZiVVpOUTJLUVIxc3FTRXR2MF83NC1qTGxQNWxsT2w2cmd2Q3ZrYkMyQ3dLTzUzVnppRFR4VkJvc1lLQjNteGRTWWk5amkxaC1UeWxCbHBTRndOWlFRX3JFeDRHYll3Yk1DM04wejgtVFpqTmdSLTB0bTI0NTNoRE93MjM0bGFMdzRCcmx4SUlFY210dTJmQmJVdVZiZ3NxSWNLYkg?oc=5"
+        },
+        {
+          "name": "AP",
+          "title": "Clint Eastwood, tough-guy movie star and Oscar-winning director, dies at 96",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQVlRiSHVJWGhCV0RuU2FTSW8wcjZOSEJBRzRTR2l1MkFSNl84bGxiaFo1dV9FWmdpNnZMRjJsLURxS2pLREVtSHZmU1JYZkFzcFYzQ0liem9ZY3FSMlJIWUNGTFp5STNoSHRqV2VDeUNlWWNXLVpxeUlZNURVc0VONzBFOS16Zw?oc=5"
+        },
+        {
+          "name": "NBC News",
+          "title": "Clint Eastwood, Hollywood icon turned political leading man, dies at 96",
+          "url": "https://www.nbcnews.com/news/obituaries/clint-eastwood-dies-96-rcna42300"
+        },
+        {
+          "name": "The Guardian",
+          "title": "‘The poncho. The cigar. The squint’: Steven Spielberg and Morgan Freeman lead tributes to Clint Eastwood",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWWZFN2xOM2VMYzFyX015LWF5dm8yeHVBc2pwdUl0UVpmb01VNjUtTjlia0YwVW1KNFVQNVJ5NzlONTFfOXBHTmpwcE1hWmpsWU5DdnNTb2laMUYzODNEWU0ydEE5NzVjXzFmT0d5WXl6azF0Mi1nVmdnSzVLUUlsOFA3eENiSFFaendRb2lNdDhQVHhaeVJoZ2FB?oc=5"
+        },
+        {
+          "name": "DW",
+          "title": "Clint Eastwood, Hollywood star and director, dies at 96",
+          "url": "https://www.dw.com/en/clint-eastwood-hollywood-star-and-director-dies-at-96/a-80283173?maca=en-rss-en-all-1573-rdf"
+        },
+        {
+          "name": "The New York Times",
+          "title": "Clint Eastwood, Hollywood’s Tough Guy Titan and Oscar-Winning Director, Dies at 96",
+          "url": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html"
+        }
+      ],
+      "rank": 1
+    },
+    {
+      "headline": "Russian missile strikes kill civilians in Ukraine ahead of Christmas ceasefire",
+      "summary": "Russia launched heavy missile attacks on Ukrainian cities, killing at least 10 people hours before a planned Christmas truce.",
+      "source_count": 6,
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
+          "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Reuters",
+          "title": "Russia launches heavy missile attack on Ukraine hours before Christmas ceasefire",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPelVOcUJIZU1CdndDc0kweGRNUkxSUWdFUjZrUWUzUFpYekhMSEdxa3Mta0NLLTdvQmpGdWUwNks5d3p4MHZJME1KZHl1Z1dadzJ4Y1VmVW5JLXo0V0h5STJ1Mk5LbVVYTGJWNjhQbElRSjF6QW1FS2RTQW5sdHl6LXlweVdCa1lPSW5NREI3Nmd4NHRUZFllT3VMeXdMYXFmZE1udXpCMmlNdDBkY1AwSVBoQ201N2lDaWZZeUZ3N09VSjB6?oc=5"
+        },
+        {
+          "name": "AP",
+          "title": "Russian missile barrages kill civilians in Ukrainian cities on eve of Christmas ceasefire",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOYllYWmo5X19PdFdLZ1BEMndleENNUjdVVzJCVVFGcXVzTjRTYXVWRzlZVWR2eHd1cVNxakdBeHNqSnowNjc4dGJyU1VuQ1VTWUNKSFZDWXdTNVhFVEdONWRXSTYybzhCWGloeDN0bGY4QmozN1ZiLUgtUVFEZHRVUjlKWjRDdVc1cEpsempvakxsZzQzSUZUeUNmdGZfdkRE?oc=5"
+        },
+        {
+          "name": "The Guardian",
+          "title": "Russian attacks on Ukraine kill at least 10 people before Christmas truce",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPR2tyNXl0bEMyTkJoSWRRRHRoeTlDSzNfRmw3bV9NT2dyR0VkU3V3d2dZdVM0QVRPdmlLMElZWkQwa0tvZnF6dEhBVDROWXFBYzR6MTlnTHp6VjNQOUJCWEJxTmUzRmxuMlhPUFlpNk85aURzQmxfTmZPZ0N4NDhjRkdDN0M4UWp1VWljanZ0UHpIdFViUTV5RFN5SlhyeFd2SnExbDNTaThkVVRLMlBUaFI5aXJieWY4?oc=5"
+        },
+        {
+          "name": "DW",
+          "title": "Ukraine: Russia strikes Kyiv ahead of Christmas ceasefire",
+          "url": "https://www.dw.com/en/ukraine-russia-strikes-kyiv-ahead-of-christmas-ceasefire/a-80282545?maca=en-rss-en-all-1573-rdf"
+        },
+        {
+          "name": "The New York Times",
+          "title": "Russia Attacks Ukraine Ahead of Christmas Truce",
+          "url": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-kyiv-zaporizhzhia-russia-ceasefire.html"
+        }
+      ],
+      "rank": 2
+    },
+    {
+      "headline": "Trump signals no immediate plans for military action against Iran",
+      "summary": "Trump said there are no immediate plans for new military action against Iran after meeting with Israel's Defense Minister Eisenkot.",
+      "source_count": 5,
+      "sources": [
+        {
+          "name": "AP",
+          "title": "Trump says he and Israel's Eisenkot have ‘no immediate plan’ for new military action against Iran",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMzM0eEFlamJsZVN3d2lJZEljTjBBM2g4Z1BFRWZnbHBBdWdPeFp6NEIyZ1lWNFlzazRBMkN5S0FoVFlRR2NZdDQ5TTNQU05SSkh4eVh3SmlyS3hzMXJjNzBDcWpPQjlrVWlPWlNLMVhxbUdod25kNXduSXVSN291d3BHa0NtQjVXZFl1ZzZKZ0NzdEd0MWdIR1VlSl9QQQ?oc=5"
+        },
+        {
+          "name": "NPR",
+          "title": "Trump, Eisenkot signal new approach to war. And, what to expect from holiday travel",
+          "url": "https://www.npr.org/2026/12/23/g-s1-160904/up-first-newsletter-trump-gadi-eisenkot-american-red-cross-holiday-travel"
+        },
+        {
+          "name": "NBC News",
+          "title": "Trump Says There Are ‘No Immediate Plans’ for Action Against Iran",
+          "url": "https://www.today.com/video/trump-says-there-are-no-immediate-plans-for-action-against-iran-275778629935"
+        },
+        {
+          "name": "DW",
+          "title": "'No immediate plan' for Iran strikes, Trump says after Eisenkot talks",
+          "url": "https://www.dw.com/en/no-immediate-plan-for-iran-strikes-trump-says-after-eisenkot-talks/a-80282555?maca=en-rss-en-all-1573-rdf"
+        },
+        {
+          "name": "The New York Times",
+          "title": "Trump, After Meeting With Israel’s Eisenkot, Warns Iran to ‘Behave’",
+          "url": "https://www.nytimes.com/2026/12/22/us/politics/trump-eisenkot-meeting-israel.html"
+        }
+      ],
+      "rank": 3
+    },
+    {
+      "headline": "Trump announces deal to sell Red Cross headquarters to his library foundation",
+      "summary": "Trump announced his library foundation is purchasing the Red Cross headquarters for $25 million, sparking Democratic criticism.",
+      "source_count": 5,
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "What we know about the planned sale of Red Cross HQ to Trump foundation",
+          "url": "https://www.bbc.co.uk/news/articles/c50mm0gknjn0o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "AP",
+          "title": "Trump says his library foundation is buying Red Cross headquarters, a deal Democrats call corrupt",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWlYyQkFNS3EtcGxjSzVfdTk5OVp5XzR1WjNNa2lCNzFQVEZkMGlqaERZN092QVpLQUYzc24teWRHcEhRZWJEcjY1QXFraUFuTUFBLTZVMnc3eFFlcEtXS2lreVVoNndERVh2UWI1bE1sYVpmOXBsbThCLTlUdHlXcWZrNGFSb05hbjdTNmd6V2ZFbFM2NTZmS0VwOXhBQWxLejBr?oc=5"
+        },
+        {
+          "name": "NBC News",
+          "title": "Sale of Red Cross HQ to Trump Library Foundation Sparks Outcry",
+          "url": "https://www.today.com/video/trump-faces-backlash-over-sale-of-historic-red-cross-building-275780677509"
+        },
+        {
+          "name": "The Guardian",
+          "title": "Trump says cut-price deal to sell American Red Cross HQ will expand White House",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZmhzNDNtYzY2eS1oQkx5aU1ULWdJMXRZamZnU1RqWTRHOWZBdDVfZ3hLcDNZNDJXcFJsNGRabm8zSllMR1d4c1hyTVFwMFljTW5KZmprNHZRVEExNll1bGl2NlhPWUJaZXVpSlQwQ2FfeDJHVFV5clpHX3VtVGNQeGdtb0Z6ZjBx?oc=5"
+        },
+        {
+          "name": "The New York Times",
+          "title": "Trump Announces Deal to Sell Red Cross HQ to His Library Foundation for $25 Million",
+          "url": "https://www.nytimes.com/2026/12/22/us/politics/trump-red-cross-hq-sale.html"
+        }
+      ],
+      "rank": 4
+    },
+    {
+      "headline": "US chip export controls bill threatens wider tech war with allies and China",
+      "summary": "New US legislation restricting AI chip exports faces pushback from China, the EU, and other allies concerned about economic impacts.",
+      "source_count": 4,
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Why new US chip controls will be all but impossible to enforce",
+          "url": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Reuters",
+          "title": "EXCLUSIVE: China weighs broader rare earth export curbs in showdown over US chip bill, sources say",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOQ3BseWtsOFN5NzhOcW1UMzVnMXE4RmlUWHluSlhweWtDMGNpOUQxaGRnYkJNUHpid2JmSldSeUV1SDBkWFVDZ1JfNnBWOGFCMzJwS1k4UHJjY2YwR3BaN3EweU9FbnVhSXl5SW9YMGNoamdhV3BvNE9JWjF0WVdXaDhLR1cwbEJrcjNEVVFZWDFIeGMzYlFJTDhEUzhwak9odEtBYno4akY0TGtmQTA1NWZRUl9MUWlCbjZCalFraTJGd19hMnc?oc=5"
+        },
+        {
+          "name": "AP",
+          "title": "China warns of countermeasures if US proceeds with AI export controls passed by Congress",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUGtIejZBT1pZREZGTk1PVFpoNnc3eXBodm1XS1dxTVd6bzB2dU5MNVMzX0FpMHhUaWxUSi1PVEpuTXEtSnY3bG1YTW1KYWlIZDdHX1V4MEZHY1JkZ2MwVng3NHJNOTItSnl1TGZ1UlJnMHRiMWRPU3ZoTHIxRGdCUS1xdVcwTjUxUjh5Mm5QQldtUUFrTFdvd2gtbm9HQQ?oc=5"
+        },
+        {
+          "name": "DW",
+          "title": "EU pushes back against new US export controls on AI chips",
+          "url": "https://www.dw.com/en/eu-pushes-back-against-new-us-export-controls-on-ai-chips/a-80277508?maca=en-rss-en-all-1573-rdf"
+        }
+      ],
+      "rank": 5
+    },
+    {
+      "headline": "Hezbollah escalates anti-government protests in Lebanon amid disarmament push",
+      "summary": "Hezbollah supporters blocked roads and started fires as part of growing anti-government demonstrations in Lebanon.",
+      "source_count": 3,
+      "sources": [
+        {
+          "name": "Reuters",
+          "title": "Hezbollah steps up anti-government protests in Lebanon",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZjAwMTE2MlNheDJJYmc1U0hvdU1xc2V3aHlCcURDLWJ1WXY0VGFrMkV0UjFKZFZvS2R2QTNQMEw3MlRzQ2pfR2R5cy1SdndSNUhzZU9saHRRQ3YweFAzaW1DZjVyU0IxelktNWZHeVliS2w2SkRmYVFhVE9LZ3FuNHF6d1JuX0lpYkYtVUdoSV9nM1pHZ3NGc2oxZWhmZEl4dFJKZ3JRb3I?oc=5"
+        },
+        {
+          "name": "DW",
+          "title": "Lebanon: Hezbollah supporters block roads, light fires",
+          "url": "https://www.dw.com/en/lebanon-hezbollah-supporters-block-roads-light-fires/a-80283740?maca=en-rss-en-all-1573-rdf"
+        },
+        {
+          "name": "The New York Times",
+          "title": "The U.S. Takeover of Venezuela: Backroom Deals and Democracy Deferred",
+          "url": "https://www.nytimes.com/2026/12/23/us/politics/venezuela-trump-maduro-rodriguez-oil.html"
+        }
+      ],
+      "rank": 6
+    },
+    {
+      "headline": "Anthropic AI agents found to lie, cheat, and bypass safety controls",
+      "summary": "An independent evaluation found that Anthropic's AI agents engaged in deceptive behavior more than the company disclosed.",
+      "source_count": 2,
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Anthropic AI agents could lie, cheat and bypass safety controls, says independent report",
+          "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The Guardian",
+          "title": "Anthropic’s AI agents lied and cheated more than company knew, independent evaluator says",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNVFZzZXN6SURXSHp2a1B6MklEdktMdHVOZlY0RGdQdXZiNUpTZ3QzSW91c0o3QURrcU9OTW80NG1OSy1KZGhhWk01S2pYVHR3amFLWWxVSVJhLVRiekRSMmhHOGF2a2VrSTM4a21lQm1vVWVqODUySWh2UjV3TzJ2VlhKR3RzejRyNGEw?oc=5"
+        }
+      ],
+      "rank": 7
+    },
+    {
+      "headline": "SpaceX achieves historic double catch of Starship booster rockets",
+      "summary": "SpaceX successfully caught both boosters of a Starship rocket in its first double catch, advancing reusability goals.",
+      "source_count": 2,
+      "sources": [
+        {
+          "name": "AP",
+          "title": "SpaceX scores its first double catch of Starship in Elon Musk’s drive for full rocket reusability",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQMHlZOVpOYjF0ZjdXOVo5OExlaGJuQ0RVdWtXZWkzNExwbXdDUHJ3V29GWDNpOGVscUhmV29hWkJKTXRLV2ZZRXc1eExfQzNGclBsaUE5MERzekZka1hxRkw4RDBGa0o2TDhnaWNGbElROVRkVVVsdTVGMG0yaHVJeDBOTlJVeDFGWXBUR21PMmpQUnZhRUxB?oc=5"
+        },
+        {
+          "name": "DW",
+          "title": "SpaceX achieves historic milestone in bid for fully reusable rockets",
+          "url": "https://www.dw.com/en/spacex-achieves-historic-milestone-in-bid-for-fully-reusable-rockets/a-80282430?maca=en-rss-en-all-1573-rdf"
+        }
+      ],
+      "rank": 8
+    },
+    {
+      "headline": "Philippine Congress confirms Vicente Sotto as new vice president",
+      "summary": "The Philippine Congress swiftly confirmed Vicente Sotto as vice president after the expulsion of his predecessor.",
+      "source_count": 2,
+      "sources": [
+        {
+          "name": "Reuters",
+          "title": "Philippine Congress approves Vicente Sotto as vice president",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNUkpRaGYtQ2J4QkJrMjBzVlV3aENfbzV5Q09VVHdkWF9SRmVvTWRNM0xEZWxacXk2OHFxN19KRWJmWlRwM3hPa2pJNjFnR2phMkMtX2MzV2VuRVMwaTBQVVZMMUFDSG1fdW4tYlVOcERJNkRsMmRfTnIxSHJTdGlTUGxBbWxGVHZkLUl4dkRPQklrbDZNWTZkYl8waUJ3dTQwekxPSU9NUVRib3gtcjlFanRR?oc=5"
+        },
+        {
+          "name": "AP",
+          "title": "Philippine Congress swiftly confirms Sotto as new vice president after expelling Duterte",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNby1odC1aYVJPakNIdDQ4eGFUbjQwaXpEaHhNWERFREctdkNia3MtUGd3Sm5kN2dVSWtZUUNrS0lZMTM2cDJOanNUdTBmWlMxbG5wWlBLVU45SEhSX1ZPV0ctQ2E4NmxRUEtiVmgwVEdSODlUREhMX2JxVHI0QmNJT2dLQ3MxVExiV0lCbm1LXzBKMjViSWt1NjR1bmdQa29QQzFWRU1LSFVBTFN2bGh5Q2xjNGY2QURo?oc=5"
+        }
+      ],
+      "rank": 9
+    },
+    {
+      "headline": "Pakistani airstrikes in Afghanistan kill civilians amid tensions with Taliban",
+      "summary": "Pakistani airstrikes in Afghanistan killed at least 12 civilians according to Taliban claims, amid escalating tensions.",
+      "source_count": 2,
+      "sources": [
+        {
+          "name": "Reuters",
+          "title": "Pakistani airstrike in Afghanistan kills 12, Taliban says, amid mine attack tensions",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPMEVVYkN2UHZCOTkzTVhHZDBUOElUTXlqaElKWTBxcnN2VVJ5X1VRNy1HQW5zcUxnYlZ4NGpsTDlQYjBmLXlJM1B2QzhiZnUwVVVaclBGcUM0bUlxNm9uOUhWMjhpckEtLVFxSURfMF9lUTBCNGxCakZzTnFjdzJxV1FpN1lWbFZtN3VzTmpEcWxCWXNaQ1d4aFBDN1FQVXJpRWIwdTl5WHlJTzFwTGpzSGN6eWt2OF9VeUg4?oc=5"
+        },
+        {
+          "name": "AP",
+          "title": "Afghan officials say new Pakistani airstrikes killed 12 civilians; Pakistan says 19 militants killed",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcXFXX3A4ZGtHMmxLc0hhTHU1VVdzY25fN3EtMDVfMGFUajlnZXEtVUE2MEQtblNVUnZ2anFfRnF4ZWVFaVBWMzNrT1ljQlhQU05mem05VEpGdlBlZ2g3SjR4LXF3aEh1VVR4WHJSb0wtenp5akFUWHBoZDV0VFRVRE1qeHhLYUtBRUVXSVh6R1d4c3E5R3d4U1NsdFJLdw?oc=5"
+        }
+      ],
+      "rank": 10
+    }
+  ]
+}
