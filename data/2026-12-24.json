@@ -1,0 +1,281 @@
+{
+  "date": "2026-12-24",
+  "crawled_at": "2026-12-24T22:05:25+09:00",
+  "feeds": [
+    "BBC",
+    "Reuters",
+    "AP",
+    "NPR",
+    "NBC News",
+    "The Guardian",
+    "DW",
+    "The New York Times"
+  ],
+  "items": [
+    {
+      "headline": "US and China extend trade truce for six months amid chip tensions",
+      "summary": "The United States and China agreed to extend their trade truce for an additional six months despite ongoing tensions over semiconductor export restrictions.",
+      "source_count": 7,
+      "sources": [
+        {
+          "name": "Reuters",
+          "title": "US stock futures rise as US-China trade truce lifts sentiment",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOR3ZJV0FWVFd5VzAtN3EtRV8tTllKZkNSTmF5OHFMbkp4eVc5bUJLNGhLTWlzNVh1UXNXbUZsM0R3VEd2NTZ1SlNtMlZZN0FsNi11M2JyZjJoT21sZ1F0OXJTSVJ3MDE3MFd6S09fczFXa0c3dGxVeEN0bjhhYTQ2dUItczU3a0FvTUlJckFSR09GRUFIZ3J3Q2dhRk9xU1VKZnJWRjlETENIbzBCYXZlR2JPbw?oc=5"
+        },
+        {
+          "name": "AP",
+          "title": "US and China agree to extend their trade truce for 6 months",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbW11dGdaMVZWZWx5bmdBUHFwZnFuMTE0MEpvd3B2OVVPNVh4TTdYdGdaSnpKVlNTSVQzMzhpUzYzZGtYVEo3dmxjUUhaVTZQcDNxb1JKcldJeGk3TFBObkFzUVptdjQ5Qk8zZ0JlZTJWdzZsR3BPdGt4MHRiUHFGTzNDR1ZrTS1hdmJiaTBraw?oc=5"
+        },
+        {
+          "name": "NPR",
+          "title": "U.S. and China agree to extend their trade truce for 6 months",
+          "url": "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce"
+        },
+        {
+          "name": "NBC News",
+          "title": "US, China Extend Trade Truce as Trump Weighs AI Chip Export Bill",
+          "url": "https://www.today.com/video/trump-extends-trade-truce-with-china-weighs-ai-chip-export-bill-275832389967"
+        },
+        {
+          "name": "The Guardian",
+          "title": "First Thing: US-China trade ‘truce’ extended amid chip law tension",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPV3NKVk41Ul9qMUUwdC01THEyQnpkMFlySkpId0hLaUdTLTQ0YThDdVlwWm5zVzdYTUVicHdyQU1NV0I3NjBDanltaVFqaHFpSklQbTlNZWRfY2dBUk1qRlFnOXlwY240ejVZa21DSHFBQ0ZfeG1COUNWbkpqRlRFOVItRTVPRWk3MkQyMjNRV3pDWGNGaVNoVVFkSTBzOGZidHNvU0JpMUhfN1JTRHFHODZ3?oc=5"
+        },
+        {
+          "name": "DW",
+          "title": "US, China extend trade truce by six months amid AI chip tensions",
+          "url": "https://www.dw.com/en/us-china-extend-trade-truce-by-six-months-amid-ai-chip-tensions/a-80290366?maca=en-rss-en-all-1573-rdf"
+        },
+        {
+          "name": "The New York Times",
+          "title": "U.S. and China Extend Trade Truce to July",
+          "url": "https://www.nytimes.com/2026/12/23/business/economy/us-china-trade-truce-extended.html"
+        }
+      ],
+      "rank": 1
+    },
+    {
+      "headline": "Ukraine and Russia begin Christmas ceasefire after deadly barrage",
+      "summary": "A US-brokered Christmas ceasefire between Russia and Ukraine took effect after Russian strikes killed 17 people on the eve of the truce, with Western allies calling for it to be extended.",
+      "source_count": 6,
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Ukraine and European allies call for 48-hour truce to extend into January",
+          "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Reuters",
+          "title": "Christmas truce takes hold in war-weary Ukraine, West calls for longer ceasefire",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZjJqdDRvMENMTUtWTThNOGJCT1ZlMDd3dGpkUnV3SDJ6aVJvaW9nQ0NFaEJvVTcyYkJ2OFlBem1ITXMtSkdkdElIZllvTGR4cmJfX3FReERjZGo0V0tTeExyT2x2YjZQVFcwYXhRS3NrS2F3TVVqZzNiakJsYWIxeU54Tm10d21BTEtxT3k0Nkt0MzNVcXRSTEw5MTlRZw?oc=5"
+        },
+        {
+          "name": "AP",
+          "title": "A US-brokered Christmas truce begins between Russia and Ukraine",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWExiMkVzX2tRZE9URlFLT0RISzlCQUdKZ2RaNF9wS1pqeE0yQkxEVl9PR01fWE9jbTljSWx3d2RET2FyWDVCaHZpTXZDeE83YXZGWHQ5eU5VMjNGS2JmOXJ6cE1BR1NGTmlSVUMzMVlQd1huMW4yLTE4Z19Lc3l4S05iZ2tVOFdPMFI5by1OcVZBVTJzSUpTZGxn?oc=5"
+        },
+        {
+          "name": "NPR",
+          "title": "Holiday travel faces major chaos. And, temporary ceasefire begins in Ukraine, Russia",
+          "url": "https://www.npr.org/2026/12/24/g-s1-161032/up-first-newsletter-holiday-travel-disruptions-economy-ukraine-russia-ceasefires"
+        },
+        {
+          "name": "NBC News",
+          "title": "Ukraine and Russia begin Christmas ceasefire after deadly barrage",
+          "url": "https://www.nbcnews.com/nightly-news/video/ukraine-and-russia-begin-christmas-ceasefire-after-deadly-barrage-275814469933"
+        },
+        {
+          "name": "DW",
+          "title": "Ukraine war: Kyiv and European allies call for extending two-day truce",
+          "url": "https://www.dw.com/en/ukraine-war-kyiv-and-european-allies-call-for-extending-two-day-truce/live-80289926?maca=en-rss-en-all-1573-rdf"
+        }
+      ],
+      "rank": 2
+    },
+    {
+      "headline": "Holiday travel disrupted by severe winter storms across North America",
+      "summary": "Major winter storms brought chaos to Christmas travel across the United States and Canada with snow, rain, and dangerous conditions.",
+      "source_count": 5,
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "A stormy Christmas Eve and more travel disruption ahead for millions of Americans",
+          "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "AP",
+          "title": "Snow and heavy rains are making a mess of Christmas holiday travel",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdUN0OEpseFg1YTBBTUJ0N1pDMHppVUNqblUzRWZRNmNtY29yN2gxWmVNcnR2S2JKTlpMcUU3dXNoRl93d1JwQ3ZRbEx2cnV2TmxKRTlCWlg0UFBpNVg3QUNsR0k2X3hTemFCNlQxQ29ZbEc3R2p3c0FPdnNDbi0xbUpabWlVSkpWLXROSzZGU1hZMnZOZk1YcG5EYWxvLXluN0Y3MGtGck8wOHhL?oc=5"
+        },
+        {
+          "name": "NPR",
+          "title": "Holiday travel faces major chaos. And, temporary ceasefire begins in Ukraine, Russia",
+          "url": "https://www.npr.org/2026/12/24/g-s1-161032/up-first-newsletter-holiday-travel-disruptions-economy-ukraine-russia-ceasefires"
+        },
+        {
+          "name": "NBC News",
+          "title": "Deadly Holiday Storm Hits East Coast After Pummeling Midwest",
+          "url": "https://www.today.com/video/deadly-holiday-storm-hits-east-coast-after-pummeling-midwest-275833413572"
+        },
+        {
+          "name": "The New York Times",
+          "title": "Weather Maps and Snow Tracker: Storms Make for a Messy Christmas Travel Week",
+          "url": "https://www.nytimes.com/2026/12/22/weather/christmas-weather-storms-rain.html"
+        }
+      ],
+      "rank": 3
+    },
+    {
+      "headline": "Suicide bombing at funeral in Pakistan kills at least 27 people",
+      "summary": "A suicide bomber attacked a funeral in northwestern Pakistan, killing at least 27 people and wounding about 20 others.",
+      "source_count": 4,
+      "sources": [
+        {
+          "name": "Reuters",
+          "title": "Bombing at funeral in northwest Pakistan kills at least 19, police say",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWU50YzRjQl9BcWFTMGhrMTRXXzl3WHVzNmxUZEVuVjQ1TVJaY2I5NFA0R1kwdmtXdDAyX1FUNEJGMjdJd2U2bnIxMTltOXBmUFJMNWREUEp1Ni11U3ZDQ2h1dVBqMFlDRS1UNFRiS1ZCSk90YnktdW55QTh3NFowemlURXBrZVJ3S0Y1UHFBV200aTdJOXR6TEhENTJoOGJoc2tmU2oyeHY2blRDWU0xWk1DODI?oc=5"
+        },
+        {
+          "name": "AP",
+          "title": "Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQamNQSnBaWWNERHNEWXRoNGZzYUo2ek1rWENVSFRLYzE1T1BfczRvbkNRcjdIenUxM2Z5SzRTVHQwMEdSZ0Z4aWRzZnFwenlDaTZQamdXb2lYUTZfbWItZ25uWUNPMzM5ODNFRUdfVTFKaXAtNEhXOTZjdXFubVdPZmdJQ0xGZmdpeG53MlJVdW1CVWFGajJYM1pR?oc=5"
+        },
+        {
+          "name": "NPR",
+          "title": "Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan",
+          "url": "https://www.npr.org/2026/12/24/g-s1-161031/suicide-bombing-pakistan"
+        },
+        {
+          "name": "DW",
+          "title": "Pakistan: Suicide bombing at funeral kills at least 27 people",
+          "url": "https://www.dw.com/en/pakistan-suicide-bombing-at-funeral-kills-at-least-27-people/a-80292052?maca=en-rss-en-all-1573-rdf"
+        }
+      ],
+      "rank": 4
+    },
+    {
+      "headline": "Clint Eastwood, legendary actor and director, dies at 96",
+      "summary": "Clint Eastwood, the iconic American actor and Oscar-winning filmmaker who shaped cinema over eight decades, died at age 96.",
+      "source_count": 3,
+      "sources": [
+        {
+          "name": "AP",
+          "title": "Clint Eastwood, tough-guy movie star and Oscar-winning director, dies at 96",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQVlRiSHVJWGhCV0RuU2FTSW8wcjZOSEJBRzRTR2l1MkFSNl84bGxiaFo1dV9FWmdpNnZMRjJsLURxS2pLREVtSHZmU1JYZkFzcFYzQ0liem9ZY3FSMlJIWUNGTFp5STNoSHRqV2VDeUNlWWNXLVpxeUlZNURVc0VONzBFOS16Zw?oc=5"
+        },
+        {
+          "name": "NBC News",
+          "title": "Remembering Clint Eastwood’s Time on TODAY",
+          "url": "https://www.today.com/video/remembering-clint-eastwood-s-time-on-today-275781189657"
+        },
+        {
+          "name": "The Guardian",
+          "title": "Clint Eastwood, colossus of American cinema over eight decades, dies aged 96",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZnpIWU1GcmVwczhlN3J5enRrMUpuenhPN1ZOWHpFTmExbElZM045Vjh5c1RFbGV0Q3dTUDYzMVh5QXd3cnAwcFlsT0ZaRlZ0bmJUT3dMLUQyZWhOcWcybFlFTy1xeC02VkxtemVkd0RKU2syNHdOQks4TktaZWFJMmpSU0RLUklCQWhTa2FhSFdIdmE0eVhv?oc=5"
+        }
+      ],
+      "rank": 5
+    },
+    {
+      "headline": "SpaceX restricted Starlink satellite speeds in Ukraine over drone warfare",
+      "summary": "SpaceX said it restricted satellite speeds in Ukraine to prevent unauthorized use of Starlink technology for drone warfare applications.",
+      "source_count": 3,
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
+          "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "AP",
+          "title": "SpaceX says satellite speed restrictions in Ukraine are tied to drone warfare use",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZ29KbGtWV3R3SUR2Ym9qYWNmLXU2aDZtY3RXYlJ1cHhueDFvbDR5cS1IdGRJV2xHOG5sWlRaYVRnMS1Fb1lLT0lNSzhibk5wS0l2RkNLRlBlc3dJQU94UFEtWUNUbXpsY2FxZGo2Tk5PMVdnMUIzelFjend1WnNJZFl3Q3hoWXBVTWhvMm5vNW1uWnhNN3Z0X2VjeXlJR0hlQVdQYzNnOThBT1paYWhhaUxnSVpTTHpVVlZzU09ValpUbnc?oc=5"
+        },
+        {
+          "name": "The Guardian",
+          "title": "SpaceX says it slowed Starlink in Ukraine over unauthorised drone use",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaGg4T0VTYXBlYnhRRkV1X2dVcXZyVHBodXBZVVVSbXdpOUxVbUhUdHowU3hGRU02UlJiaGRJS2c3ZXFnRTU5WGlCczRITkZod3JBZ08zTWNHaXJBU1dxQTBwWkpvS0t1LUtFbWNJaE5LQ3puMmFDRmdkejhKRHUxSW5WaTRJMGdD?oc=5"
+        }
+      ],
+      "rank": 6
+    },
+    {
+      "headline": "Supermoon brightens night sky on Christmas Eve around the world",
+      "summary": "The final and largest supermoon of 2026 appeared in the night sky around the world on Christmas Eve.",
+      "source_count": 3,
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Final and biggest supermoon of 2026 brightens night sky around the world",
+          "url": "https://www.bbc.co.uk/news/articles/c84gg2ew9rdgo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "AP",
+          "title": "How to watch the last supermoon of the year",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPWVR2dHZCSTlINEFTNG44UXczNm1TUHlqTm01RF9DdmNpTFdwWmpraTNJalIwNTliNVA3V1VVdnA0WTh3R251NUFDMnBySjRJQTNtVTh3Yl9pZmlWZ2UyYUJjVHlGekRSMEMxcWFDZjhzY25KdFJzNEw1b1ZDUzJYbTVUYk54ZG1CYWhWdHlLOXJUWEE?oc=5"
+        },
+        {
+          "name": "The Guardian",
+          "title": "A supermoon will light up the night sky on Christmas Eve – here’s the best time to view it in Australia",
+          "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOSGUzWEl6UG5WcGZMSjNQUW9waGVORnRzTWx6NERvdzdjWnZLTHYwX3hickJ6b3Z0LWlTeTVCS19ISkpHOVExallBNjgzYmliektJUk15Z1I4Q0Ytd2dVdHVteFZ2TzhJd0FTUUFwR0dEaExETnF1QTVWblBEcU9xMUkxcGUyLXUwbE5ycXlHclYwU2tfZW9JZjlqbzd4eF9helJmc2Eta1lpcmlQWF9JV0dsTG5XWEhqZVR3S1BTZjVYdm1UX1RUcUZQSldlcTBUdldRaHhpb0xiSDJaVE1aMEhKbDhEQVhidTFmendPeEQxNmJZaERqTDRiZw?oc=5"
+        }
+      ],
+      "rank": 7
+    },
+    {
+      "headline": "Meta smart glasses sales banned in Netherlands by Dutch court",
+      "summary": "A Dutch court ordered Meta to halt sales of its smart glasses in the Netherlands over privacy and regulatory concerns.",
+      "source_count": 2,
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Sale of Meta smart glasses banned in Netherlands",
+          "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Reuters",
+          "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONW16SWxmQ1JLRTJDUE9uOXZnc2xUODVJd0hWS2hUSFBEVXZxYVY2cnE2LVFTRFBPQ0FSSkZPWFFIRk5faFpjdGFzaE9jSEN5dE40Z2FPSW43STQzZk9rY2s0eGtvUm1oYjZ4dXRrVXVDbzVtWi0xUVRsT0lmNlFwM1ZHYnp2WFlLYmZpTmN2VmFrNzFISHE4YUdDcDhwUFdlRUlubw?oc=5"
+        }
+      ],
+      "rank": 8
+    },
+    {
+      "headline": "Singapore police shoot bus driver after dangerous expressway chase injuring 21",
+      "summary": "Singapore police shot dead a bus driver after a dramatic expressway chase in which the vehicle injured at least 21 people.",
+      "source_count": 2,
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Singapore bus driver 'looking for aliens' shot by police after dramatic expressway chase",
+          "url": "https://www.bbc.co.uk/news/articles/ckq66lg6p7e0o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Reuters",
+          "title": "Singapore police shoot dead bus driver after 21 injured by dangerous driving",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNejZuYXBscU56aWFYWERRbVp1NjBzSVFRalZvdWtVdC1KRkp1RjZ6U2g1TzBKNHJFVGFkZnpNcTJIRWp1Zng4d0k2WjM0OTdBN1p4bnYxUVFGc2FNLUdUNTRfZGFPOVczUnhxd3BMS0JpOFo5aGh5aGhrNzFaYndFNl9KVUdkZVhJZ2t6LVR3TmZMSkFMN3BWRjAtZDNyemRLX010Q2k1c3ZhaEhsUm55ejZuTU02QlVVZDRaZUh3U2NXeXl2TFhQOGNqaw?oc=5"
+        }
+      ],
+      "rank": 9
+    },
+    {
+      "headline": "UN approves Catherine Pollard as first female interim secretary-general",
+      "summary": "The United Nations appointed Catherine Pollard as caretaker secretary-general after failing to select a permanent leader for the first time since 1961.",
+      "source_count": 2,
+      "sources": [
+        {
+          "name": "AP",
+          "title": "UN approves caretaker secretary-general after failing to pick a leader for the first time since 1961",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMTdOT2pwWG5tYTI3Z0VMZ1U1LWR6NTd5OVdkWVBqaXVqdzBPVkxKSUNXZ3dWQ1k2bkdabHozMkJtZWVoTG1mbzRBblFfeGRIZmNCVWJZMG5RMm9oZEs2SDZtZVVrci0zaTdSdDU0MVA4TVJEemFlOXFPNk8wdDUxQ3J0TkY4aWlYR1lXTWJsTXZNaWdUNXZUNzFTQzJhZExwbWxnUmZFWXZ4NTg?oc=5"
+        },
+        {
+          "name": "DW",
+          "title": "Catherine Pollard sworn in as UN's first female interim leader",
+          "url": "https://www.dw.com/en/catherine-pollard-sworn-in-as-un-s-first-female-interim-leader/a-80290283?maca=en-rss-en-all-1573-rdf"
+        }
+      ],
+      "rank": 10
+    }
+  ]
+}
