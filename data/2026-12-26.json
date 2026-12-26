@@ -1,0 +1,301 @@
+{
+  "date": "2026-12-26",
+  "crawled_at": "2026-12-26T22:05:26+09:00",
+  "feeds": [
+    "BBC",
+    "Reuters",
+    "AP",
+    "NPR",
+    "NBC News",
+    "The Guardian",
+    "DW",
+    "The New York Times"
+  ],
+  "items": [
+    {
+      "headline": "Russia attacks Ukraine as Christmas ceasefire expires",
+      "summary": "Russian forces launched missile and military strikes on Kyiv and other Ukrainian targets immediately after the Christmas ceasefire ended, killing civilians.",
+      "source_count": 8,
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Russia resumes strikes across Ukraine after ceasefire ends",
+          "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Reuters",
+          "title": "Russia attacks Kyiv after Christmas ceasefire, one person killed",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNmxkQ283YkJOMXFLMnpiV0ZEMUZaUXhrUzA4S3NhSkxwbFhJVTBQSXJ1dEZ1dTNDSENPbmgyS3NIZUpMR2cxbmg1UnJSRjN5UWVmQ3JzbElHVHJSX1F6N3RON3RsZTB4M3lrVW5UNWtWRlR6UkxfdGpCY182NUdMT09zOTc5U21UV1pJMzlRWHFqQkJWTXRQUUoxYld2dkE1Mkc2LThHem1VUQ?oc=5"
+        },
+        {
+          "name": "AP",
+          "title": "Russia hits Kyiv after Christmas truce ends as Finland probes suspected Russian airspace breach",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQOFZGQ1ctZkJzTk5idFBDOUlVTVBaVjdwNEFEc3RUaHM1cEgyZFg3WnhjSHZmdEFlOUxWU1kyUmJ3YkVHM3VybWYwLXdlNjYxSnpKRXJBRHh4ZVYwTVE5NWNJUl9oN1N2LTN1aWVtcUx4X0JxVTJaWWlyZjJhRkFqd0NKTDI5Nm5RRUlRaGZFMGNhOEZncjhrNTFDZVNGTXVVWGtXQ3FwdGpNVHNvODhTWHY2SQ?oc=5"
+        },
+        {
+          "name": "NPR",
+          "title": "Russia hits Kyiv with missiles after Christmas truce ends",
+          "url": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends"
+        },
+        {
+          "name": "NBC News",
+          "title": "Russia launches new attack on Ukraine as Christmas ceasefire expires",
+          "url": "https://www.nbcnews.com/nightly-news/video/russia-launches-new-attack-on-ukraine-as-christmas-ceasefire-expires-275898437692"
+        },
+        {
+          "name": "The Guardian",
+          "title": "Kyiv hit with missiles shortly after Christmas ceasefire ends, mayor says",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNR2xQVTF3aDJuR2VlOG1uLTdMNnEzTDFndG5sVTNaNWdJOXBiZ0k5RzNUdzB4ODZqRXdEa3FoSW1odUp2RFd4cVhSQVotU2szUnFCUzFnZzAtMHpPdmhFRE53MUxBamVST00wRDJYbUJEZlotcEkxQkM3NmRyZ3REN2Z5OTQ0cE5PODBYZkV3RXY4SHZEZzR2NEdkdGtBc0hUUmRz?oc=5"
+        },
+        {
+          "name": "DW",
+          "title": "Ukraine: Russian missiles hit Kyiv as Christmas truce ends",
+          "url": "https://www.dw.com/en/ukraine-russian-missiles-hit-kyiv-as-christmas-truce-ends/live-80297150?maca=en-rss-en-all-1573-rdf"
+        },
+        {
+          "name": "The New York Times",
+          "title": "Russia Hammers Kyiv After Christmas Cease-Fire Ends",
+          "url": "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html"
+        }
+      ],
+      "rank": 1
+    },
+    {
+      "headline": "Boko Haram kills 56 Chadian soldiers near Niger border",
+      "summary": "The militant group Boko Haram launched an attack that killed 56 soldiers in Chad near the Niger border, with some reports indicating additional militia casualties.",
+      "source_count": 5,
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+          "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Reuters",
+          "title": "Boko Haram attack kills 56 Chadian soldiers, army statement says",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPckxPTkJlUkJHSGwydXhWODJuSlI4ZmtZYVlPU0NEYml6RGgzcFpGWkNMRTdiTXh2dHNIaExLNUQtZGVNRzVWNDV1S1dQc2xnWDl0M1VkLXBicmdvOEdZaGVFVXVxSWJZTXl4cXlBQ2xMUHJ2THNIWXJNTGRxQjdPRFVDalVqNk5SNjNXVlhWUWVHT2pZRzVwTml6M2N3d3lrQlo0eG1ZYlRPdTBTMEJDUFJn?oc=5"
+        },
+        {
+          "name": "AP",
+          "title": "An attack by Boko Haram killed 56 Chadian soldiers; some 200 militia members also died",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPeF9GdmtLYUpONlBfUkVMb05raUZsQjRNMmZrTWRCdVhsRHVIcHhPQWc3dFpFZmtNNWdsemlxWG5DN01lVnZYOTk5QWk2VzFyWXZGQ3d2SW9kRFo5LWx2cEt5TEh2Z1E5dnZmc251RTd6d3FRMmhCaDdZVHMzM2k2MVRlRVZoM3ZkVXdidDhnMmJQUHlvQlE?oc=5"
+        },
+        {
+          "name": "NPR",
+          "title": "Boko Haram attack kills dozens of Chadian soldiers",
+          "url": "https://www.npr.org/2026/12/26/g-s1-161168/boko-haram-attack-kills-dozens-of-chadian-soldiers"
+        },
+        {
+          "name": "DW",
+          "title": "Boko Haram attack kills 56 Chadian soldiers, army says",
+          "url": "https://www.dw.com/en/boko-haram-attack-kills-56-chadian-soldiers-army-says/a-80297108?maca=en-rss-en-all-1573-rdf"
+        }
+      ],
+      "rank": 2
+    },
+    {
+      "headline": "Finland shoots down suspected Russian cruise missile",
+      "summary": "Finland's military shot down an object over its territory that was identified as likely a Russian cruise missile, with reports of additional airspace violations.",
+      "source_count": 4,
+      "sources": [
+        {
+          "name": "Reuters",
+          "title": "Finland says object it shot down was 'highly likely' Russian cruise missile, reports new airspace violation",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM283UGR1NFVMcXgzOFY5MTJJNDlWbnV6RkFDWngweDB0OXZfOUl1TlZzeURvTm5BUzczc2pYanJJVU5nM2ZrblJfWHBjTDFOTjZ5Ynk1dXNyVEtpVjRDTDV1b0hxWk1QY3JHbGVVU1R0QzBoaGpQeHh6M2lYS3Jfck5IdFZDVGhZQnZjNVJqSjVzR1EzN0hpSlRaaFZyaG1yU0VaaVViU0pkMlhpVFJhNktXVE9HdHlmTlNHVlJHdy1FcnNzQnFhNllJN21aeWM1Y3V0WQ?oc=5"
+        },
+        {
+          "name": "AP",
+          "title": "Finnish president says downed object was likely a Russian cruise missile",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMnUtVWFuX0NueGllZlluVmNpZ1VoZ19uQkVYVXBSMnRYSnNRTVVEajJOU3dqV2NTVUw3SVVfUWFOQWNtbk9RVHBTTUJkSXNIMG5CR3lKNzE0THltaFpSdElyQVU2d24xUjFBYVFMaTlLckY0Zk15UWxaUTVJaG4wbzFFbFhVaWdDRG9BYzNfOWxVMFI1TmVzUVVmNA?oc=5"
+        },
+        {
+          "name": "The Guardian",
+          "title": "Nato to bolster defences after suspected Russian missile shot down over Finland",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNTUzRzNXYjJ3ajVRRkVwZ0o3SEo4Yi0xOWxKVEFUbUllUGt4dDY2VkV0c21RcFpZclAxOHFxNElKTGVsRUdGRlhDVDEyRmtOVl9adlFJRVZXa3R6QlNhcF9rZDBjLUpyTVlXTkNDd2M1MU1lR1F2ZVg5Si1GRF9DVkxveTNCZmZXUEJDWGNFT3FoUkxyaW5VTVRyU1RtWDBaV0I4d3RSZ01qdHpCMlpFeVZMTWFiY28?oc=5"
+        },
+        {
+          "name": "DW",
+          "title": "Finland downed suspected Russian cruise missile, Stubb says",
+          "url": "https://www.dw.com/en/finland-downed-suspected-russian-cruise-missile-stubb-says/a-80295962?maca=en-rss-en-all-1573-rdf"
+        }
+      ],
+      "rank": 3
+    },
+    {
+      "headline": "King Charles Christmas message warns against AI eclipsing humanity",
+      "summary": "King Charles III delivered his Christmas address calling for compassion and warning that artificial intelligence must not overshadow human values.",
+      "source_count": 4,
+      "sources": [
+        {
+          "name": "Reuters",
+          "title": "King Charles warns AI must not eclipse humanity in Christmas message",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTE9sNjRRUHZ0RjR3cURnT20wa1ptRGQ0WS1nLUxuQnB4R0wtS21TYlVUb3dBRG5IcDZTWVhTbnBlSHBxQWVjZGFZUVJyckVJaFVHbnRReFBfazk3UldseDBncjFUNzRVemxqbjdKSVdRUi03YnhlcmxzZUt1d3VxWUQ2RVlwc1p5S1FxeHNZTTdIQ3FqWEV0a3BmaGJOaFNJNS1fU19jbTgtTDlMVW5GdjdqMVc?oc=5"
+        },
+        {
+          "name": "AP",
+          "title": "King Charles’s Christmas speech calls for compassion in an age of rapid tech advances",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPLVNsSC02RkM4TllnaDBlRjBqRGhfN3NKamt1NEVEZDVReVNuNm5NOEdXR1hkbFByMklhTkJIRlBkWGRSYVN3UVN1bEZKR0hqNmc2WHVvM2Z6eXFVMVhRZlpnY3M5ZUlkR2NicUZPYUNiTjdDMjFHZG5ZVkl5bDBabTlIUzlZQ3Y5NjFFQm96WmJmX2NXMXllN2JFLVQ1TEk?oc=5"
+        },
+        {
+          "name": "NBC News",
+          "title": "King Charles delivers Christmas message from his home for the first time",
+          "url": "https://www.nbcnews.com/world/united-kingdom/king-charles-christmas-message-private-home-highgrove-rcna616276"
+        },
+        {
+          "name": "The Guardian",
+          "title": "King’s Christmas address warns against letting ‘white heat’ of AI eclipse ‘light of humanity’",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNU0Y3RFg2QUN0LUVLbDdzbEJUbVNBbW92TVQzZnBvdTVVZWttYkhFTXFvN0laSVpUNm5kN2hnQVo4QkV5UGR6aXpkVWZ3QzV6TjNOMXNPT3oxc1NHNDVsaDJjbzlZeFFFT21GOGQ4Wk1FckZPZDVtcEFtTW5PbEZsbkVMRDFHZ1VTN2hkUi1mQTBQc0hHSnlhV1ByaTg1RV84M1NmUDFVQjRHaWtmZlJaNkdmMUZaOHBZLUxhUUl3T2ExS05LSjlKN2pSV2s2dnZxUFE?oc=5"
+        }
+      ],
+      "rank": 4
+    },
+    {
+      "headline": "Pope Leo XIV Christmas message laments suffering in Ukraine, Gaza, Sudan",
+      "summary": "Pope Leo XIV issued a Christmas message expressing concern about the suffering of children in conflict zones including Ukraine, Gaza, and Sudan.",
+      "source_count": 4,
+      "sources": [
+        {
+          "name": "Reuters",
+          "title": "Pope Leo issues Christmas 'wake-up' call over AI and global wars",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNU2RRZlBoVWt1VllULW5TN1BPNDZXX3RTRjd6eVJyVDRzMl9GMmtwS01XRFlxWi1ESTN1cERFWlFKSFZVdlkyREdKbGlCYVdLV3VIVUcyNTNTLW5Ub2NVZXQ1VWt5VEdyRGVQZWJnbmVKOVVfYmw5VGlDVHVfTXNIWTA4WW1SSTJ1NjZCeThnRVF5V2Z3X0tDejZQMEk?oc=5"
+        },
+        {
+          "name": "AP",
+          "title": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOdk5VX2hHM2l0dGU0Qmk0RVdvZ29IczFlVUJUNTFuajJzdzdZOXNBak1uemJ2MDB3bzVvX0xtN0p0SU9peDV6UUV6dDNaQkxtTzE1akZwdW1UR253N3dFOWVJc2NzanVvU0ZCc2gtSks2b2tBZ2FOdVRwOFVmUktidFNzZ01uck5Wd0NjWExCLXRsMWc?oc=5"
+        },
+        {
+          "name": "NPR",
+          "title": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message",
+          "url": "https://www.npr.org/2026/12/25/g-s1-161114/pope-leo-christmas-message"
+        },
+        {
+          "name": "DW",
+          "title": "Pope Leo XIV marks Christmas with AI warning, hope for peace",
+          "url": "https://www.dw.com/en/pope-leo-xiv-marks-christmas-with-ai-warning-hope-for-peace/a-80295623?maca=en-rss-en-all-1573-rdf"
+        }
+      ],
+      "rank": 5
+    },
+    {
+      "headline": "Winter storms disrupt holiday travel across North America",
+      "summary": "Severe winter weather including heavy rain, strong winds, and snow caused widespread travel disruptions and flight cancellations during the holiday period.",
+      "source_count": 4,
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Heavy rain and strong winds to disrupt Boxing Day plans",
+          "url": "https://www.bbc.co.uk/weather/articles/cq1kkelz982mo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "AP",
+          "title": "Storms are still disrupting travel as the holidays provide no break from winter’s grasp",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTWdSY29ZUzZ1MU1INTBMYkttc2tlUTFIcVJ1c1ZfUS1sa196TEk5bU10SXZqVGIxeHp5RU40djVLeEtnc2o0T3hndGRxeFhXRjd2OHF2UE1JLWR1bFRPUEx6VlQ5d0t5bUNIcjhlVDF2SzJIbU1EdkhGVVREMkJLV0JieTVUUmJDT0pfVG9rZGYza2JyelE?oc=5"
+        },
+        {
+          "name": "NPR",
+          "title": "Storms continue to disrupt travel as the holidays provide no break from winter's grasp",
+          "url": "https://www.npr.org/2026/12/25/nx-s1-6092052/storms-continue-to-disrupt-travel-as-the-holidays-provide-no-break-from-winters-grasp"
+        },
+        {
+          "name": "NBC News",
+          "title": "Hundreds of flights canceled and thousands without power as storm tears through U.S.",
+          "url": "https://www.nbcnews.com/news/us-news/flights-canceled-thousands-power-storms-christmas-day-rcna616400"
+        }
+      ],
+      "rank": 6
+    },
+    {
+      "headline": "Bangladesh's ousted PM Sheikh Hasina plans to return home",
+      "summary": "Ousted Bangladeshi Prime Minister Sheikh Hasina announced plans to return from exile in India despite facing a death sentence and ongoing political tensions.",
+      "source_count": 3,
+      "sources": [
+        {
+          "name": "Reuters",
+          "title": "Ousted Bangladeshi PM Hasina reaffirms return plan, government dismisses it",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNSFUwM2ZMdXNmdGxPNV9JTk5EQ0VwV1dOeGlZRU1UMnMxNEFOSHI0MWNNRU9ZdFcxSk9TTzBDME1RanJiZjZmZ1V5a3ZDXy1QOXZBMVpQSEMtaElqRjZtZ1N4SU9WNDBHMGM1SllRT2UtbEwtbzJPQUtmMUpCak04ZGYzTlVET0hnZmVzVWdPNWU0Y0MtMXlndmtSRzZ2V1pxZ2prdlNBRU5JYTExdkpTblZ2cmlFZU56cGZlUzFSX0FwSmxvc09pdQ?oc=5"
+        },
+        {
+          "name": "AP",
+          "title": "Bangladesh’s ousted leader Hasina to return home Monday as tensions rise in the country",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObU52clE0eDVTQnRMYzB5cmhuVW9XU0xQdGtaMnFnbC13ZWhyQUNpUm1hMnFwcmJkQVJOZmdVSnN2V0NOMVdlcGVRaWhobWxaQUF2a2hyeTFHQ05wYXhHU2xzSy12M29FZjVqcDNRZzg0dWE3WWpqTXNDVGlwZXBKZVMxZ2JyZHlyby1pN1ZUSWlrZDVWazhxc1pDOEV6MUY3ZDNtWXZB?oc=5"
+        },
+        {
+          "name": "DW",
+          "title": "Sheikh Hasina plans to return to Bangladesh on December 28",
+          "url": "https://www.dw.com/en/sheikh-hasina-plans-to-return-to-bangladesh-on-december-28/a-80297105?maca=en-rss-en-all-1573-rdf"
+        }
+      ],
+      "rank": 7
+    },
+    {
+      "headline": "Deadly stampede at Nigerian Christmas charity event kills 19",
+      "summary": "A crowd crush at a Christmas food distribution event in southern Nigeria resulted in at least 19 deaths after a false report of handouts sparked panic.",
+      "source_count": 3,
+      "sources": [
+        {
+          "name": "Reuters",
+          "title": "Crowd crush kills 19 in Nigeria after false report of Christmas food handout",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPeDlma1BDaU9JN3I5MEdSZml0NFV0cDNNbzBpajdwZTRianN6bXdNcnJoX2NPSHBNQTVzNVA2U09sS0FfOGo1R09MMlFGcWM4WU5tR0pZOXAySkhSenhUM2hsM3J0NFNLYzNKcVV3YlM4WlFvNUVsU0tqVm9WY0JYazhpOUdJdVlJZ3NhbUZySWtjM2x5MmRsUE9wMmdrOXI5MmptbTZTT3pwWUZrNmR0ek1JMFE1Nm9FU2g0?oc=5"
+        },
+        {
+          "name": "AP",
+          "title": "A crush at a Christmas charity event in southern Nigeria leaves at least 19 dead",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQR1R6WVBpN1Z2a3RUYTdNZEFkZjVMY1BkdHZIdlRKRDJrUk9Ua3JyY1JxSk1UU3h5aklVaFdiR2o5cllJakEwbzA0b2pkUDBKT3IyY3Bib2xqbzl5VlpFc3F0OHdQYzYxc2ZXZ0l6X0pfaHoxUkcybEhvZW1YVEJmMFNCbVZOMUNzbGdwTGlqaVZudW1LaDdmdklB?oc=5"
+        },
+        {
+          "name": "DW",
+          "title": "Nigeria: Christmas Day stampede leaves many dead",
+          "url": "https://www.dw.com/en/nigeria-christmas-day-stampede-leaves-many-dead/a-80296330?maca=en-rss-en-all-1573-rdf"
+        }
+      ],
+      "rank": 8
+    },
+    {
+      "headline": "Ecuador landslides triggered by heavy rain kill at least 17",
+      "summary": "Heavy rainfall caused landslides in Ecuador that killed at least 17 people, with rescue operations ongoing to find survivors.",
+      "source_count": 3,
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Rescuers search for survivors after deadly Ecuador landslides",
+          "url": "https://www.bbc.co.uk/news/videos/cklyyvr00yvpo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Reuters",
+          "title": "Ecuador landslides triggered by heavy rains kill 17",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRTlBdEQ0QWlyQzQtZWZqYjhPeTZQdmgzdzVyX1p5OFJhWUhsd011RGVJbjkwaFIydmFQVENaTGpkLTlTZWtXTGFPU2dqRXUtWE9pTGVsS3RabDBDcU9wX1FIOGN0YjJYNHZMV2stbFllb25nMXAwQkIzVWI2NWR6ODRXMXp4WGxnalFoRzhTRkxCR0x3OGZsV2VOa1I3bi1VbEM1b29TM2ZiYTNL?oc=5"
+        },
+        {
+          "name": "DW",
+          "title": "Ecuador floods and landslides kill at least 17",
+          "url": "https://www.dw.com/en/ecuador-floods-and-landslides-kill-at-least-17/a-80296630?maca=en-rss-en-all-1573-rdf"
+        }
+      ],
+      "rank": 9
+    },
+    {
+      "headline": "LeBron and Bronny James face off in historic NBA Christmas matchup",
+      "summary": "LeBron James and his son Bronny made NBA history by guarding each other during a Christmas Day game, marking a rare father-son milestone.",
+      "source_count": 3,
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "'It felt like the backyard' - LeBron and Bronny make father-son history",
+          "url": "https://www.bbc.co.uk/sport/basketball/articles/c98rrj3zy816o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Reuters",
+          "title": "LeBron wins the game, Bronny wins a moment in Christmas family feud",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPR1lSM3BLNURLd05JaXZpbFFZRTh5VmgxYUZTckRUVm84ZVd2WURzZGtURFpuMklfcW9PRGpWZnR5VWxja3VXMFJ6X1A5Y0RVYnZyQmxta2RXLUM5ekJENUs3Z3hZM3oyY0tmN3pMT2cwckFEb2trMVFuR3U3TFM1WVFYdTNsdFBWWUNnaDdJMW1mdDFybzJ5Y2RlYi1PeEFSQWc?oc=5"
+        },
+        {
+          "name": "AP",
+          "title": "Christmas family time: LeBron and Bronny James guard each other in another NBA first",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVkg3T3dBeG52OTkwNjhBVlV3cERHZFZCemNhN0xkcjN0Z3VvWTJKbmFKSFhSd0lhWXp4THdPTVpLVl8xcGFlQ19NdG9QTEphQTVyNkhhUnM3d2VXVGtDOHhfZ2g2WTgzN3p0MDlFRXRjSjJQNEdWaDBuY1pDb1kwdFZrLTh1b2FNbzVzY190V0xYMnpkdTY4?oc=5"
+        }
+      ],
+      "rank": 10
+    }
+  ]
+}
