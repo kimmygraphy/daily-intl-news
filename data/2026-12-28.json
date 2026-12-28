@@ -1,0 +1,331 @@
+{
+  "date": "2026-12-28",
+  "crawled_at": "2026-12-28T22:05:24+09:00",
+  "feeds": [
+    "BBC",
+    "Reuters",
+    "AP",
+    "NPR",
+    "NBC News",
+    "The Guardian",
+    "DW",
+    "The New York Times"
+  ],
+  "items": [
+    {
+      "headline": "US launches military strikes on Cuba",
+      "summary": "The United States launched military strikes against Cuban military targets, with Trump stating they targeted weapons accumulations, while Cuba and international allies condemned the action as unjustified aggression.",
+      "source_count": 8,
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Why has the US struck Cuba and what do we know so far?",
+          "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Reuters",
+          "title": "Cuba's Diaz-Canel rejects US justification for strike, says military ready to respond",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQSXVUNXNncHN3TVFaSUo2MWFzM0ZfT0RqbDVjaWRVVDUzTURGQ3o4R0dtV3B1RktOV01UQWxzLWx4MVQ2eERoT24yUnRCdktQaDhXX3B2ZnFscXFlRWNRck5oQVhNS3dRX3o5bElMcTk0VE9qSVNzZDFBSDAzbzlQUElyOHdzaE95MUlnRjRFQ05SeDhMTUNLUzZYMmlONGJTU01IcWhMUGpNWGZaaG44YUFmN0tCbzdvWlZ0aTdhaGNpVmFZekE?oc=5"
+        },
+        {
+          "name": "AP",
+          "title": "What to know about rising tensions between the US and Cuba",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQek9hcWNBQXp5bTRBYTNEY3VQTlFKdVlYUkhWNGU5aElVR2k1TFZ3RWtRNzVkV3NBOXVYN0YwYW1WNlNiMXZUdlQ3RlNSYTJSaFlJWWl2aUNTZWtTd3pKLWkzTHY5MERSZ1YzSTBGLWllRzlvamhBeHV3WkVwZmRTOFBCakowXzR6X2pvNUhLUHctV2JWamtYdEw0N19CY2c?oc=5"
+        },
+        {
+          "name": "NPR",
+          "title": "U.S. launched strike on Cuba. And, Megaspeed charged for alleged illegal chip transfers",
+          "url": "https://www.npr.org/2026/12/28/g-s1-161274/up-first-newsletter-trump-cuba-strikes-megaspeed-nvidia-eisenkot-israel"
+        },
+        {
+          "name": "NBC News",
+          "title": "U.S. launches military strike on Cuba",
+          "url": "https://www.nbcnews.com/world/latin-america/us-launches-military-strike-cuba-rcna616710"
+        },
+        {
+          "name": "The Guardian",
+          "title": "US launches ‘precision strike’ against Cuba, Trump says",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZ3pObTVMUzJuYlZ6c0dZaVZPZ2FwTzhxQzYwdWRrOVAwcVZGeU9YTWdyR1o2YzRXVm9QUnlNbUpaTmVJQ3Z3X1FiVzJ2cEF6dUJXU1p2Z0txMWhTYjlxNUppazFGdUkyRmFNT3g0Y1VwdGphX3pkTUxlb3BhQk9LUUNnX2I?oc=5"
+        },
+        {
+          "name": "DW",
+          "title": "US strikes Cuba drone facility, Havana denies posing a threat",
+          "url": "https://www.dw.com/en/us-strikes-cuba-drone-facility-havana-denies-posing-a-threat/live-80303551?maca=en-rss-en-all-1573-rdf"
+        },
+        {
+          "name": "The New York Times",
+          "title": "Trump Says U.S. Strike on Cuba Targeted ‘Large Accumulation’ of Weapons",
+          "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-attack-trump.html"
+        }
+      ],
+      "rank": 1
+    },
+    {
+      "headline": "Singapore charges Megaspeed in Nvidia AI chip smuggling case",
+      "summary": "Singapore prosecutors charged Megaspeed with illegally transferring Nvidia AI chips, marking the first legal action in what authorities described as an illegal diversion scheme.",
+      "source_count": 7,
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+          "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Reuters",
+          "title": "Singapore prosecutors charge Megaspeed in case linked to Nvidia chips",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOUVczQmctcE44Z2d4OE1qdEJJX015Z1VnTGpWNklKV0R5MHJickpYRzU4YkdncERmc2dLcjNZWDFXZk04X0ttVEdvcEVMT0pKanN5QktuWlVaX0lxTEtRb2ppcmdVTGVnU0ktMXpwS296SUNldGNtVTl3d00ybkU0WEtFa0thalJzWnNqVVJDUno4OXU2MnpuSlN4RzVfRVc1Tkdwdndqdm9SQTQyQnNlUkIyMkl3MWw5VjlBWkRsdjBPTFN0MnREcnZB?oc=5"
+        },
+        {
+          "name": "AP",
+          "title": "Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcXFtWTB6LUh2OWpMeXFMUXJYRVdROGdUbnAyOUZLOTByc2dJQ2pPaUJXd0lEdU15YjI0SDQ1U3Y4TVpseG1CaS1kZG5mamY2bEN2d2RaX2VMYjc1dWtVal9hTkRZSGVTMDU1S2lWd2NfdGFLd2t2NWVFYXNTLUxFOWE4eTU0M1NLWDFfVkI0X2NZY3dKS3p4ZlA4UlBDMXBmTUVHaC1qa1VMMkVZa1lj?oc=5"
+        },
+        {
+          "name": "NPR",
+          "title": "U.S. launched strike on Cuba. And, Megaspeed charged for alleged illegal chip transfers",
+          "url": "https://www.npr.org/2026/12/28/g-s1-161274/up-first-newsletter-trump-cuba-strikes-megaspeed-nvidia-eisenkot-israel"
+        },
+        {
+          "name": "NBC News",
+          "title": "Singapore charges Megaspeed with conspiring to illegally transfer Nvidia chips",
+          "url": "https://www.nbcnews.com/world/asia/singapore-formally-charges-megaspeed-conspiring-transfer-nvidia-chips-rcna616693"
+        },
+        {
+          "name": "The Guardian",
+          "title": "Singapore charges Megaspeed in case linked to Nvidia AI chip smuggling",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQQ0lJMUZ2OFZWcEhxV09tNXpUamhmUl9MU21pT2dFa2R3cURqY0Q1U256bFRPV0V4cEdsOTBXTVpRd25HSXVuQ19telY1NnNaaUwxZjV5dkRjTlpGZXpYUWZ0a0tjYWg3VjQySC1sNHpvV1VOV1pnemJneXBFenFvSFdZQlU3TUxGZ0EyMnBxWm5DWGxKX3A4MzRCRDN4OTQ3WTZsSjF1ZFBzMEllQ2c?oc=5"
+        },
+        {
+          "name": "The New York Times",
+          "title": "Singapore Charges Megaspeed in Nvidia Chip Diversion Case",
+          "url": "https://www.nytimes.com/2026/12/28/business/singapore-megaspeed-charges.html"
+        }
+      ],
+      "rank": 2
+    },
+    {
+      "headline": "Trump says he won't sign AI chip export control bill",
+      "summary": "Trump stated he will not sign legislation tightening controls on AI chip exports, though the bill is expected to become law without his signature.",
+      "source_count": 6,
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+          "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "AP",
+          "title": "Trump says he won’t sign chips export control bill but it will become law without him",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPa3RMaS1tNHR6NmJWeVp1WGo2SXlDZ2hLcGZCalhITFhoWDNKdlBRVjhkUzBxOGppLVEyQnJNc3VQYU4tM3FHZUdFc2ZEc3FzTUxzeGF2aWxzN2pMTzR0ZjhNWTJFVFpZQmtMTG5ZZXBqR1RGU0JXLVlBRHlRWnZyaG15QVJwaXZXazhYS0dNZzJaQWFSMUh3QQ?oc=5"
+        },
+        {
+          "name": "NBC News",
+          "title": "In reversal, Trump says he won’t sign export control bill but will allow it to become law",
+          "url": "https://www.nbcnews.com/politics/white-house/trump-wont-sign-ai-chip-export-bill-unanimously-passed-cong-rcna616142"
+        },
+        {
+          "name": "The Guardian",
+          "title": "Trump says he will not veto bill to toughen controls on AI chip exports",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSlFhMU9LZGY1dDlXakFYaENiT1JYVzk2SHd6Y3h1ekt1ejFkVHB5R1V1NkNRRGNwTDFXbUV6M0pxRFBwWWYxeWpvbVRfM2NOX3dPWEJlMTRUMExPS2U4LU9iaUpnVlZXcms4dURKNjJ4RUpiVG40NzRGR2FvWTRIVk5ERWlidEVUcW53dGN0dmhzVTQ?oc=5"
+        },
+        {
+          "name": "DW",
+          "title": "US: Trump rejects export controls bill on AI chips, but allows passage",
+          "url": "https://www.dw.com/en/us-trump-rejects-export-controls-bill-on-ai-chips-but-allows-passage/a-80302566?maca=en-rss-en-all-1573-rdf"
+        },
+        {
+          "name": "The New York Times",
+          "title": "Trump Says He Will Not Sign A.I. Chip Bill",
+          "url": "https://www.nytimes.com/2026/12/27/us/politics/trump-says-he-will-not-sign-ai-chip-bills.html"
+        }
+      ],
+      "rank": 3
+    },
+    {
+      "headline": "Sheikh Hasina barred from returning to Bangladesh amid violence",
+      "summary": "Ousted Prime Minister Sheikh Hasina was denied entry to Bangladesh as deadly clashes erupted, with her son stating she is unlikely to attempt return until the government changes.",
+      "source_count": 5,
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
+          "url": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Reuters",
+          "title": "EXCLUSIVE: Sheikh Hasina unlikely to attempt another return to Bangladesh until government changes, son says",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxONTNpbWpWZVdOQkUxTEtrRjNvR3d5VkN5bHBXempLUGozYkZMYUJhM1FScHJFeDEyNGxHaWxhZTVLVHI0Z1FtWWRyWWlsb1dpSGl0TURsZ20xSXhNS0V3V2NJbXdZeWQ1TEpycTNvM1J6Vnp0Q3pOZ1AzVTlhNFlfWTl6TjE4d1hDa0JpeFJ0RWVsbnhOU05Bd2syUnh6T2V2RlpCNk01djlRckNodm82WjdNX2l5WnIxZTNOeWVwbkFrRG82TFJB?oc=5"
+        },
+        {
+          "name": "AP",
+          "title": "Bangladesh bars former Prime Minister Sheikh Hasina’s return as deadly violence erupts",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTWtzWm9tUGk0Y0xicExrclh6Q1dXNEZZLWliRm1iZlN1TVFGZVl4S0psYV9IemxxRlpKb3hid09nU2lFdjBHV3QtWXNlWF9jcTlDV2d1eFlUemREUFJidmNtV2NqekgtOHpxejJ6bnY4dTZheXB1ZzhXLVlMSEMySGFoNHgwVjBzcWxwaGJ3NnA4cm1wOElrc1lhVjNNUQ?oc=5"
+        },
+        {
+          "name": "The Guardian",
+          "title": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOYlR6dl9YaHdNcHdwdjVEYU4xc0NzYUs0LUlYZUdvbW5HS3M3akluVlpaSHltVVhuTUt3UkduX0NLZFF4SVZpTnBEdnkxVTVMREJoTE04b01ONmtzMUFxRWQxNzlSM3NDcHlZZlpKZzdQbVRXc2EzT3F1S0RQdkNTcnVrVG43SEZ4cDlRVmh1aWc1Z2NhdG1yTE5xRkdRWHF5Y0h5R2pOX0xNM0dCeW9j?oc=5"
+        },
+        {
+          "name": "DW",
+          "title": "Ousted PM Sheikh Hasina fails to cross into Bangladesh",
+          "url": "https://www.dw.com/en/ousted-pm-sheikh-hasina-fails-to-cross-into-bangladesh/a-80302475?maca=en-rss-en-all-1573-rdf"
+        }
+      ],
+      "rank": 4
+    },
+    {
+      "headline": "Serbia's student-led movement declares victory in presidential election",
+      "summary": "A political newcomer backed by Serbia's student-led protest movement won the presidential election in a landslide, underscoring the movement's growing political influence.",
+      "source_count": 5,
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Serbia's student-led movement declares victory in presidential election",
+          "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Reuters",
+          "title": "Landslide win in Serbia's presidential vote underlines student movement's ascendancy",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQYVVxMnpYczNGTThZbkttSGo2a21LSEVJUTZwMFVzaW16QVRTTjlHUWdCQ0lXX3F3ODhHRVhScWlNRENCdFFrc19mVFlsMkx2Qk5NSDFZOHUtM1d2S3FOWEM1X3UzM1FLYzIwYVpVOUR1S1F3MHlhaldjcDA5NmRkcklSdlpQeW1fTW9UTjNnMHhrVHdRMThxZWpBVjZ5a1IwN0tVVmVjNGtGQm5fZHB6TThmMkUzWEY5M2MtT2dn?oc=5"
+        },
+        {
+          "name": "AP",
+          "title": "Serbia’s student movement says its candidate Radomir Saicic won the presidential election",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOS0tGejBuNmVVT3JSMlJJVXpHcnBYemFlYXhBY2FfMThIWjFfcUhBMi1kYjJhUVpCT0k4N2UycDdXbnNCSG5kcjRjbEMweFFmMng0VkNmelZuX25EZGUtd195bWtRVzcxSE9HS3ZzOVBDMU1oNFIxN3hBTXFBUlZzWkpaM0tOX0k5WDBpRzdrRUhzQVRjOHdfbmJfdnNDb3F6Q0k1NzlR?oc=5"
+        },
+        {
+          "name": "The Guardian",
+          "title": "Political newcomer Saičić declares victory in Serbia’s presidential election",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOb2tJcG5XNExMeU5HSi1VVy1ZWmZsMHpzalUzcnN2c3Y2dVN5U1VyVXdQTFM2UGdEY1JldkJ5bUhvemlJdzJjVlpWWVd5UkRwcVJiRkIxaGhDY0tLYklnWHZ0QW1CckR3dmluZnpVcXExYS1kUUQwU1Eza0h4OWtiLUwtelRlSnlFWkVLUXBwUDVOMnJFTjczUzRjVi1UeUpSWDYzSjhxM0tNVjNrWUZBbk5B?oc=5"
+        },
+        {
+          "name": "DW",
+          "title": "Serbia's student movement declares victory in presidential election",
+          "url": "https://www.dw.com/en/serbia-s-student-movement-declares-victory-in-presidential-election/a-80299723?maca=en-rss-en-all-1573-rdf"
+        }
+      ],
+      "rank": 5
+    },
+    {
+      "headline": "Shooting at northern California Sikh temple injures six",
+      "summary": "A targeted shooting at a Sikh temple in northern California left at least six people hospitalized.",
+      "source_count": 4,
+      "sources": [
+        {
+          "name": "AP",
+          "title": "Shooting at northern California Sikh temple leaves 6 hospitalized",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPaU9RQUlMMjJuQWMtV2l4Q3hDQmxwRTJaUlNlYVVDOER3YjlORnYxRkkybkJtc0R6Z0JnV3NsSjE4REtvcVVza3FWRDFjZDB1ekVJN2JMNnBIODA3aUJzUTlIY3Fzek5SRjRaWEI5OTFuYjIxYWZNQWlzRVhVWmtSQVFnTzdCY2hpdlIwRm8yX3NpazJXOXhlUzBrcXg3UzMxM0NXeHZBR0dUMXVadUxUaXh3?oc=5"
+        },
+        {
+          "name": "NBC News",
+          "title": "Six shot in targeted attack at California Sikh temple, authorities say",
+          "url": "https://www.nbcnews.com/news/us-news/6-hospitalized-shooting-california-sikh-temple-rcna616700"
+        },
+        {
+          "name": "The Guardian",
+          "title": "Sikh temple shooting in northern California injures at least six",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQR2xOUlZ3UjRseTM0bGVldmotOGtCT2E3dkJlQlRmaWpweWtKQy1adVlFMjZrVmVPeUx5UWhnQXBubFltYWpqelA5MWsyUmZUOXgyR3RSZkdYWTFHV1Fpd20tWWQtWGZUX3E0N2luYm12N2xDd0dSbjFVZVhRZHR2dDl3Z2dCSlRCQ2ZTTi1fTzczZw?oc=5"
+        },
+        {
+          "name": "The New York Times",
+          "title": "6 Injured in Suspected Targeted Attack at California Sikh Temple",
+          "url": "https://www.nytimes.com/2026/12/27/us/california-sikh-temple-shooting-french-camp.html"
+        }
+      ],
+      "rank": 6
+    },
+    {
+      "headline": "Trump claims Taiwan is part of China, Taiwan pushes back",
+      "summary": "Trump stated on social media that Taiwan is part of China, drawing swift rejection and pushback from Taiwan's government.",
+      "source_count": 3,
+      "sources": [
+        {
+          "name": "Reuters",
+          "title": "Trump calls Taiwan part of China in social media post",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNYmtYd0VrRldMdk5kbUp0cUlrallhUE92N0lQdlppX0lHc1luZnN2YnBJZ3dUVG5lNzg0QWItaU50d1dkb3ZYMFRpNzlxeDJPUGlGQ1NOMVJxanVUX3pxeWJuQS0wMldYSEV6MTVYamN0TVZ0ZkFyeFdXV3FsS1VJT2FNdkdwNUJHZVpXQzYzYkFRbTREX1RWblJ6dw?oc=5"
+        },
+        {
+          "name": "NBC News",
+          "title": "Trump calls Taiwan part of China, and is met with pushback by the island",
+          "url": "https://www.nbcnews.com/world/asia/trump-calls-taiwan-part-china-ai-chips-export-controls-rcna616707"
+        },
+        {
+          "name": "The New York Times",
+          "title": "Taiwan Rejects Trump’s Claim that Island is Part of China",
+          "url": "https://www.nytimes.com/2026/12/28/world/asia/taiwan-trump-china-chips.html"
+        }
+      ],
+      "rank": 7
+    },
+    {
+      "headline": "Zelensky hails Ukrainian strike on Russia using domestic missiles",
+      "summary": "Ukraine conducted a strike on Russian military targets using only Ukrainian-made ballistic and cruise missiles, marking a significant milestone in the conflict.",
+      "source_count": 3,
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+          "url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The Guardian",
+          "title": "Ukraine war briefing: Zelenskyy hails strike on Russia using only Ukrainian-made missiles",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQMHNSVDhyRXBwN2pGYnZmdmJ1eDN4SlpKVGtBb3lZQ1c0SGM3YXo0bUNTcVFEWjZ5b2FvZ0prVEZNbi1MM0MyaGtqM0FyWUVENHpSLVNWakFwLVdTcEM2MlZZLUJ6VFVWa0lWdWd0VEVfX0taTm1OdTMyRnJMZmRiNUZNRndTNk40ZTBRM1pxdWY1aUVoYVRIYWlRY0JLeXZSakFucHhENA?oc=5"
+        },
+        {
+          "name": "DW",
+          "title": "Ukraine strikes Russia with domestic ballistic missiles for first time",
+          "url": "https://www.dw.com/en/ukraine-strikes-russia-with-domestic-ballistic-missiles-for-first-time/a-80301714?maca=en-rss-en-all-1573-rdf"
+        }
+      ],
+      "rank": 8
+    },
+    {
+      "headline": "India-administered Kashmir receives heaviest snowfall in decade",
+      "summary": "Kashmir experienced its heaviest snowfall in approximately ten years, bringing life to a halt across the region.",
+      "source_count": 3,
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Indian-administered Kashmir sees heaviest snowfall in a decade",
+          "url": "https://www.bbc.co.uk/news/videos/cqj9914kk88ko?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "AP",
+          "title": "Snowfall brings life to a halt in Indian-controlled Kashmir",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNbHJIeFJxQ3hDYWxDRmFoMExZd3NWdm1YMEF2TXB5Vi1SYm1JYV9zSFRyOVhSLUZsZnh5MVVjbUs3R2dXQTBFc0xTR1dRQ1did2JOSlVhYlIweXF5cE9JaVlvNXI2dVFTcWNfa3BVaFFlejh3WkJlQ3pFbktZbHVBTEpWbkJoWG5OaXc?oc=5"
+        },
+        {
+          "name": "DW",
+          "title": "Kashmir: Srinagar sees heaviest snowfall in decades",
+          "url": "https://www.dw.com/en/kashmir-srinagar-sees-heaviest-snowfall-in-decades/a-80300816?maca=en-rss-en-all-1573-rdf"
+        }
+      ],
+      "rank": 9
+    },
+    {
+      "headline": "Powerful nor'easter threatens US Northeast with severe weather",
+      "summary": "A major winter storm system is poised to strike a 14-state region including the Northeast with heavy snow, rain, flooding and damaging winds.",
+      "source_count": 3,
+      "sources": [
+        {
+          "name": "AP",
+          "title": "Powerful nor’easter poised to strike 14-state region to start year’s final week",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQalh1bmRrZ2QxYkMtYl9yTmhjTlFodGZEcUVvUWMxVVpfbkpsdW15akZtZERFaXFoTzU0ZmEzYVQ5RFVLRHZTdlF3N25Bdi15ZUt3X0tUYnduOWZkaWYxMjRadXZGYjc4SUtlb1VRa0pDSTZULWxrWndxak0wS0tnQ1lCRWtuUVFHeHpKQTU1TXFRR2pESHc2dQ?oc=5"
+        },
+        {
+          "name": "NBC News",
+          "title": "Travel Delays Pile Up as Storms Impact Flights Nationwide",
+          "url": "https://www.today.com/video/travel-delays-pile-up-during-post-christmas-crush-275947589532"
+        },
+        {
+          "name": "The New York Times",
+          "title": "Powerful Storm Set to Batter the Northeast With Rain, Snow and High Winds",
+          "url": "https://www.nytimes.com/2026/12/27/weather/noreaster-storm-snow-rain-wind.html"
+        }
+      ],
+      "rank": 10
+    }
+  ]
+}
