@@ -1,0 +1,178 @@
+{
+  "date": "2026-12-29",
+  "crawled_at": "2026-12-29T22:05:39+09:00",
+  "feeds": [
+    "BBC",
+    "NPR",
+    "NBC News",
+    "DW",
+    "The New York Times"
+  ],
+  "items": [
+    {
+      "headline": "US strikes Cuba; international response and debate over justification",
+      "summary": "The United States conducted military strikes on Cuba, sparking international condemnation, calls for emergency UN meetings, congressional questions about justification, and mixed reactions from Cuban communities.",
+      "source_count": 5,
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Trump said Cuba's drones and weapons were a threat - what do analysts believe?",
+          "url": "https://www.bbc.co.uk/news/articles/c6d99q3lgje4o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "NPR",
+          "title": "U.S. strikes on Cuba send ripples abroad. And, the science of keeping crime down",
+          "url": "https://www.npr.org/2026/12/29/g-s1-161482/up-first-newsletter-trump-cuba-reactions-crime-numbers-ice-doctors-moral-code"
+        },
+        {
+          "name": "NBC News",
+          "title": "Bipartisan Lawmakers Question Justification for Strike on Cuba",
+          "url": "https://www.today.com/video/us-strike-on-cuba-prompts-international-condemnation-276015685950"
+        },
+        {
+          "name": "DW",
+          "title": "Fact check: Old videos falsely linked to US attack on Cuba",
+          "url": "https://www.dw.com/en/fact-check-old-videos-falsely-linked-to-us-attack-on-cuba/a-80311775?maca=en-rss-en-all-1573-rdf"
+        },
+        {
+          "name": "The New York Times",
+          "title": "U.S. Attack on Cuba Comes After Year of Economic Crisis and Blackouts",
+          "url": "https://www.nytimes.com/2026/12/29/world/americas/cuba-strikes-blackouts-food-economy.html"
+        }
+      ],
+      "rank": 1
+    },
+    {
+      "headline": "Putin admits Russian cruise missile entered Finnish airspace",
+      "summary": "Russian President Vladimir Putin acknowledged that a Russian cruise missile violated Finnish airspace.",
+      "source_count": 2,
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Putin admits Russian cruise missile entered Finnish airspace",
+          "url": "https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "DW",
+          "title": "Putin 'apologizes' to Finland for Russian missile incursion",
+          "url": "https://www.dw.com/en/putin-apologizes-to-finland-for-russian-missile-incursion/a-80309654?maca=en-rss-en-all-1573-rdf"
+        }
+      ],
+      "rank": 2
+    },
+    {
+      "headline": "Sheikh Hasina's attempted return tests India-Bangladesh relations",
+      "summary": "Former Bangladesh leader Sheikh Hasina's failed attempt to return home has created a diplomatic dilemma for India.",
+      "source_count": 2,
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Sheikh Hasina's foiled homecoming tests India's gamble on Bangladesh",
+          "url": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "DW",
+          "title": "Hasina's failed return poses a dilemma for India",
+          "url": "https://www.dw.com/en/hasina-s-failed-return-poses-a-dilemma-for-india/a-80312937?maca=en-rss-en-all-1573-rdf"
+        }
+      ],
+      "rank": 3
+    },
+    {
+      "headline": "Powerful East Coast storm kills several people",
+      "summary": "A major storm system brought flooding alerts and fatalities across the East Coast from Virginia to Maine.",
+      "source_count": 2,
+      "sources": [
+        {
+          "name": "NBC News",
+          "title": "Millions face flood alerts from Virginia to Maine",
+          "url": "https://www.nbcnews.com/nightly-news/video/millions-face-flood-alerts-from-virginia-to-maine-275993157572"
+        },
+        {
+          "name": "DW",
+          "title": "US: Powerful storm kills several people on East Coast",
+          "url": "https://www.dw.com/en/us-powerful-storm-kills-several-people-on-east-coast/a-80311250?maca=en-rss-en-all-1573-rdf"
+        }
+      ],
+      "rank": 4
+    },
+    {
+      "headline": "James McClean announces retirement from professional football",
+      "summary": "Professional football players announced retirements and discussed career developments and team performance.",
+      "source_count": 1,
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "James McClean announces retirement from professional football",
+          "url": "https://www.bbc.co.uk/news/articles/cqrllxj2xd71o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "rank": 5
+    },
+    {
+      "headline": "Post-holiday retail sales and product deals",
+      "summary": "Major retailers announced post-holiday sales with significant discounts on electronics, clothing, and household goods.",
+      "source_count": 1,
+      "sources": [
+        {
+          "name": "NBC News",
+          "title": "Nordstrom’s post-holiday sale is here: Save up to 40% on Le Creuset, Samsonite and more",
+          "url": "https://www.nbcnews.com/select/shopping/nordstrom-half-yearly-sale-sale-of-the-week-2026-rcna616801"
+        }
+      ],
+      "rank": 6
+    },
+    {
+      "headline": "Cold case murder charges filed after decades",
+      "summary": "Law enforcement charged men in connection with decades-old murder cases from the 1970s.",
+      "source_count": 1,
+      "sources": [
+        {
+          "name": "NBC News",
+          "title": "Man, 75, charged in 1970 cold case killing of Colorado cheerleader",
+          "url": "https://www.nbcnews.com/news/us-news/man-charged-1970-cold-case-killing-colorado-cheerleader-rcna616851"
+        }
+      ],
+      "rank": 7
+    },
+    {
+      "headline": "Ohio mother gives birth to 17th child after prior removal",
+      "summary": "A woman whose 16 children were previously removed from a squalid home gave birth to her 17th child.",
+      "source_count": 1,
+      "sources": [
+        {
+          "name": "NBC News",
+          "title": "Ohio mom whose 16 kids were removed from squalid home gives birth to 17th child",
+          "url": "https://www.nbcnews.com/news/us-news/ohio-mom-whose-16-kids-removed-squalid-home-gives-birth-17th-child-rcna616818"
+        }
+      ],
+      "rank": 8
+    },
+    {
+      "headline": "Brother impersonated man wrongly accused of rape",
+      "summary": "A district attorney disclosed that a man's brother had impersonated him in connection with a rape accusation.",
+      "source_count": 1,
+      "sources": [
+        {
+          "name": "NBC News",
+          "title": "Brother of man wrongly accused of rape had impersonated him, DA says",
+          "url": "https://www.nbcnews.com/news/us-news/brother-new-york-man-wrongly-accused-rape-impersonated-was-actual-susp-rcna616804"
+        }
+      ],
+      "rank": 9
+    },
+    {
+      "headline": "China signals historic year despite US Cuba strike tensions",
+      "summary": "China praised relations with the United States despite tensions from the Cuba strikes and signaled possible policy shifts.",
+      "source_count": 1,
+      "sources": [
+        {
+          "name": "NBC News",
+          "title": "China hails ‘historic’ year in U.S. ties despite Cuba tensions, as Trump signals possible shift on Taiwan",
+          "url": "https://www.nbcnews.com/world/asia/china-historic-year-us-ties-cuba-attack-trump-taiwan-xi-rcna616874"
+        }
+      ],
+      "rank": 10
+    }
+  ]
+}
