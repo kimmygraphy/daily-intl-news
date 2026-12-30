@@ -1,0 +1,271 @@
+{
+  "date": "2026-12-30",
+  "crawled_at": "2026-12-30T22:05:24+09:00",
+  "feeds": [
+    "BBC",
+    "Reuters",
+    "AP",
+    "NPR",
+    "NBC News",
+    "The Guardian",
+    "DW",
+    "The New York Times"
+  ],
+  "items": [
+    {
+      "headline": "US launches airstrikes on Cuba; Trump defends action amid international condemnation",
+      "summary": "The United States conducted military strikes on Cuba, with Trump defending the action at a Latin American summit while Pope Leo, UN members, and international law experts condemned the strikes as unlawful.",
+      "source_count": 7,
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Trump says US talking to Cuba 'on daily basis' after strikes",
+          "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Reuters",
+          "title": "Pope Leo calls for 'sincere and constructive' US-Cuba talks after airstrikes",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQLUVCWFNfVlV5bDJOX1lyQ3ZpU2dTX0J3ZFZ0Z2I5cVc0SFFROHdfYUxuNWp2RFB5RFJ3R1I0VkJ2UmU2aWZrV1liRWhBNnlpb2JnNEhNcTlhNlJzRHpKQjZ1bGI4VC1lVFYwc2RCdHZ2MkhCQTZ2VzU3bFh1UU9qR2drVW1GWFVZZW5lNVRQeGw0Z0FmU3NpQjhXcTQ1RFNLcUVHYnJSS1l5V0dKQ0JYMHQ0NVpPZ05C?oc=5"
+        },
+        {
+          "name": "AP",
+          "title": "US and Cuban diplomats spar at United Nations over airstrikes",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVUNTQ19BSTlhamJIMTZqVnQtZkR4eTNRUFNLSlpjcWFvS1FRS0JxSGJlQlRvRS1JaFk5eVc5TWRBeWxzNVBkZWNmV2MyUFB3dE9TS3YxLWFHZEhydHdNM1o4VzVnV3VlNjF0bDNjTVcxUkIyWXBtNl84VmhldjEtWFpmeW8ydDdRRHRpVmwzc0kzMzdqRUpqd1F3bmRDZnhM?oc=5"
+        },
+        {
+          "name": "NPR",
+          "title": "Lawmakers question Cuba's drone threat. And, Trump's D.C. projects",
+          "url": "https://www.npr.org/2026/12/30/g-s1-161657/up-first-newsletter-cuba-un-security-council-tps-national-capital-planning-commission-meeting"
+        },
+        {
+          "name": "NBC News",
+          "title": "Trump Remains Defiant as Key Allies Condemn US Strike on Cuba",
+          "url": "https://www.today.com/video/democrats-vow-to-vote-on-new-war-powers-resolution-next-week-276079685558"
+        },
+        {
+          "name": "The Guardian",
+          "title": "Misinformation quickly circulates online in hours after US attack on Cuba",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQVFdtNUU5cVNXcS1JMEs1T3I0RF9BTHFoeXp2RXhOVVlrS0lfbnFYRmlPTjhBOFhZbndKeFRlVFY5NXNLQ3dEVHNKaENuMFlVQXAtYy1LOU1PMjh0V291Nzd1WWp0LWFIcUw5NUhlUTVqYlI0bldlcmxIU2NIeFpjOFFvT2lsWUp1N2c?oc=5"
+        },
+        {
+          "name": "DW",
+          "title": "Pope Leo urges US and Cuba to end conflict through dialogue",
+          "url": "https://www.dw.com/en/pope-leo-urges-us-and-cuba-to-end-conflict-through-dialogue/a-80320657?maca=en-rss-en-all-1573-rdf"
+        }
+      ],
+      "rank": 1
+    },
+    {
+      "headline": "Russia batters Ukraine with strikes ahead of New Year ceasefire and prisoner swap",
+      "summary": "Russia launched intense attacks on Ukrainian cities and infrastructure in the hours before a scheduled New Year ceasefire, as a major prisoner exchange between Russia and Ukraine began.",
+      "source_count": 6,
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
+          "url": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Reuters",
+          "title": "Russia pounds Ukraine on eve of US-backed New Year truce",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOczFNUTVINC01S2hhb0xOQ0pCNmJtRV95RFkwWFBMZklnaW4wLVFrY1lrc0s3dEVUVGQtX0VxOTdfWmVhUmZWeTlUcXpTS0ZMbzBoQWQxbWxZSHhXMGZad3dVbmRFQjdJY0JkT0NMWnVVTDhzeUtQemJuVUpaUVNvNlFOS09HNE5VT0FKVktrcWh5N0VXOWY3cVdB?oc=5"
+        },
+        {
+          "name": "AP",
+          "title": "Russia and Ukraine will swap more POWs as Kyiv warns of a major missile strike before ceasefire",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQ1FDRmQ1X3ljeS1GOE5faTVfNHNyTmpMSkRreHB0Z1pUcURGSnBEdjdpaE9QT3BxeHJJWUJpZHVWd2JQUl9IRDRkTmJlV25RT1R0OERzN1FRaWNQS3g2aWlOZ0tRUC1xamt5R01uc3ZVOFRaSmNyd2h2RjZYd1hJVVFmNDdhdUNnSDFMRTFNSW1IWXprZnN3cw?oc=5"
+        },
+        {
+          "name": "NBC News",
+          "title": "Massive prisoner swap begins as Russia batters Ukraine ahead of holiday truce",
+          "url": "https://www.nbcnews.com/world/ukraine/ukraine-russia-war-miners-trapped-us-christmas-ceasefire-prisoner-swap-rcna617019"
+        },
+        {
+          "name": "DW",
+          "title": "Russia attacks Kyiv ahead of New Year ceasefire",
+          "url": "https://www.dw.com/en/russia-attacks-kyiv-ahead-of-new-year-ceasefire/a-80318087?maca=en-rss-en-all-1573-rdf"
+        },
+        {
+          "name": "The New York Times",
+          "title": "Russia Strikes Ukrainian Cities Hours Before a Truce, Again",
+          "url": "https://www.nytimes.com/2026/12/30/world/europe/ukraine-russia-strikes-cease-fire.html"
+        }
+      ],
+      "rank": 2
+    },
+    {
+      "headline": "Google's Gemini AI code stolen in Christmas cyberattack",
+      "summary": "Google disclosed that hackers stole cutting-edge AI code related to its Gemini 4 models during a security breach over the Christmas period.",
+      "source_count": 4,
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Google says cutting-edge AI code stolen in Christmas hack",
+          "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "AP",
+          "title": "Hacker stole Gemini 4 AI code in Christmas intrusion, Google says",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNcmV5d2pJV2gxNTBtYUs0cmwxUGhKUndwemdzMy1ob1ZDQ0hMTUhaUzNrNzNUdVh6aWNBZHBxYXEzTUM4elk3QnNoTVYzRWpvWHJNYmw5OGZFMUtuY0VPdE1oTENsenl5LTdsNUpYSmlVWlM2SE1UMkNwdkdNVnExSTdSNnhGYVU?oc=5"
+        },
+        {
+          "name": "The Guardian",
+          "title": "Cyber-attackers steal code linked to Google’s Gemini AI models",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPV0J5ZjQ3T3puRkJtYlNuYVBMVU4xY0hxdjBDX1E5ZWNrbGxibFg5ckVhMGctVUpUZW1TMXhfQjRhdEtSRmVZcG5yLTBLX1VNbHNmMTVTVndadmpSeWtHSkJCYVNkWWt0aFM5RWg4R1I0THNtRjgzbjY0NkZMcU9zVHktSkxwcTRfTlh6VDVGUGxHNDJjWlFERFctTk5uQU0xS1c4NjhSY0xzVGtEaFlVV3pyVWdNb19rSnk5a01Xd00?oc=5"
+        },
+        {
+          "name": "DW",
+          "title": "Google's Gemini AI code stolen by unknown hacker",
+          "url": "https://www.dw.com/en/google-s-gemini-ai-code-stolen-by-unknown-hacker/a-80318827?maca=en-rss-en-all-1573-rdf"
+        }
+      ],
+      "rank": 3
+    },
+    {
+      "headline": "Two military fighter jets collide on airport tarmac in Tucson, Arizona",
+      "summary": "Two F-16 fighter jets collided on the ground at Tucson International Airport, with the incident involving Taiwanese and US military aircraft.",
+      "source_count": 4,
+      "sources": [
+        {
+          "name": "Reuters",
+          "title": "Two Arizona Air National Guard fighter jets collide on Tucson tarmac",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPUVFFQndlUXdrenNRcEtrSWtrS1RTTzR6T0dJeWNTX0NiWWFZNWQyVlUwZEVXM1BRX1NPUENDNkkyNHJOWnpIN01xcUVJYUtLTEo4NnlkbGl5ZUdROU9nMHNCeFBxTUxLdjB0V2dXdm9sT2hNNnNySTBIWlJKSVc4X2JRQlVQUUFaZHNCZnZ1SGxsMmQwREpYZ0tVR2p1QkhPWGJ0YVJPT05zcExSVzdvV0xZbFM?oc=5"
+        },
+        {
+          "name": "AP",
+          "title": "2 Taiwanese military jets catch fire after colliding on the ground at Tucson International Airport",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPLXNXNnExSTVLejA2NFNpaHFiTF84ZkZOdVY5b2Z3UktaRll1WHYxampHaGI2UVRhLUw4czFUTDlzRXZFUGFBa0RYYXV0OWRYZTdYblFzVmFtdkwyQ1lhRUpvWTlRQWExZ09fTXdTakVLS0NBcTJ6emthaFZPZ3A4UTlVZmlYdGJwTVRUU2xOcVl1TEFYZE5lOTl4Rlo?oc=5"
+        },
+        {
+          "name": "NBC News",
+          "title": "Two F-16 fighter jets collide at Tucson airport",
+          "url": "https://www.nbcnews.com/nightly-news/video/two-f-16-fighter-jets-collide-at-tucson-airport-276060229793"
+        },
+        {
+          "name": "DW",
+          "title": "US: F-16 fighter jets collide on tarmac of Arizona airport",
+          "url": "https://www.dw.com/en/us-f-16-fighter-jets-collide-on-tarmac-of-arizona-airport/a-80317757?maca=en-rss-en-all-1573-rdf"
+        }
+      ],
+      "rank": 4
+    },
+    {
+      "headline": "Massive winter storm threatens California with heavy rain and snow",
+      "summary": "A major atmospheric river storm is approaching California, bringing the threat of flooding and blizzard conditions as the state braces for severe weather.",
+      "source_count": 3,
+      "sources": [
+        {
+          "name": "AP",
+          "title": "Massive storm lands in California as state braces for flooding and blizzard conditions",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTk96S1FSWEFpSUdIOG9OZUNTaUpaNUQwUl9MX0U0UC1FQnhJeWxKQkdfOTJfOHpSRjdaLTFpaXlia2dpMzQ4eUJrdjBUcGxtZHhQNWVCbEZVdW5BVEV6X1VxTHo4WEdiZFhLNmY4bjN0N09XNjFHZ19DSnFBUjUtVXdlSHJsX2NwVV83d2F2bFJRclNhMzEycmZkWkNVVDZRVWxfUlVwal80SFZoV25F?oc=5"
+        },
+        {
+          "name": "NBC News",
+          "title": "Millions Across US Brace for Historic Winter Storms",
+          "url": "https://www.today.com/video/millions-across-us-brace-for-historic-winter-storms-276077637918"
+        },
+        {
+          "name": "The New York Times",
+          "title": "In a Ceaselessly Stormy Week, California Enters Its Messiest Stretch Yet",
+          "url": "https://www.nytimes.com/2026/12/30/weather/southern-califonia-rain-atmospheric-river-la.html"
+        }
+      ],
+      "rank": 5
+    },
+    {
+      "headline": "German building collapse kills eight; resident investigated for deliberate blast",
+      "summary": "An explosion destroyed a residential building in Germany, killing eight people, with police investigating whether the blast was deliberately caused.",
+      "source_count": 3,
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Resident investigated after eight killed in German building collapse",
+          "url": "https://www.bbc.co.uk/news/articles/cxvggedm53j8o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Reuters",
+          "title": "German police suspect blast that killed eight was deliberate",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSGh4MExMVGpCZDJQdUY1QWJUek5JRzFEaHl5elJqbmotSm00V0lBejJTcHpXeXhfa1R3aXg0TWRUQmhoUmlWeC1saHdkelpCaEFvbGF0QWNqOXY1cWJFZ1RIdHlCM2FPMFJZMHQ1UDJyUzRwN19DcTdaYWFnVndtbW95ZzRfaVFmSjVESDdxVWg3TzdnYXVLS0Q3eGFhUQ?oc=5"
+        },
+        {
+          "name": "DW",
+          "title": "Leverkusen collapse kills eight as police investigate blast",
+          "url": "https://www.dw.com/en/leverkusen-collapse-kills-eight-as-police-investigate-blast/a-79708217?maca=en-rss-en-all-1573-rdf"
+        }
+      ],
+      "rank": 6
+    },
+    {
+      "headline": "Santos goalkeeper Diogenes missing after fatal boat accident",
+      "summary": "Brazilian footballer Diogenes from Santos FC went missing following a speedboat accident.",
+      "source_count": 2,
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Brazilian player Diogenes missing after fatal boat accident",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cvn004j7yxego?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Reuters",
+          "title": "Santos goalkeeper Diogenes missing after speedboat accident",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPX1ZqS3BHSHNtTy1LSFVZVVllTVRwdV9Mbm5oQ0VPOVF2QmhyZTB5SVpzbHlOOWlfTS1VdXVFeWpQMXdITXU0aExDOVVKYlR6eVp5dTNzdG5qSVNwZHV1Ykl3eS1IdjFvT1hWdzN5cXI3eVFjc3FVTnZ5VlpFU255U2IyLTNNbHhjVDhYdGEtYVpIR2M5SE5NcEs0UWd1ZXlNMldpUDZIYkpwZllMUUE?oc=5"
+        }
+      ],
+      "rank": 7
+    },
+    {
+      "headline": "South Korea ends 70 years of foreign adoptions with zero placements in 2026",
+      "summary": "South Korea recorded no foreign adoptions for the first time in seven decades, marking a significant shift in the country's adoption practices.",
+      "source_count": 2,
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "South Korea set to end year with no foreign adoptions, for first time in 70 years",
+          "url": "https://www.bbc.co.uk/news/articles/cqkggzx1818ro?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "AP",
+          "title": "South Korea’s foreign adoptions fall to 0 for the first time in decades",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPYXZfRzZBSVY3WTVSRW81OFhyTmhrZGdVVHc1MURRbDRONjA0TUhHdW5XZU5tVzFCcFV1RnJ4S0ZreEtYczREdWtaSF82YkNpTS1ySHFpazhCWm5Vc1FxRUp0NUE5WnBoWU5ENFd0eFN6WVl4UlYtckxVUmt5TC1WOThRSGNUaTQ1anh0MUlwdFJOcVR6bkNwMkxxeXdQbmJr?oc=5"
+        }
+      ],
+      "rank": 8
+    },
+    {
+      "headline": "Trump faces legal challenges over Truth Social posts given priority to Wall Street",
+      "summary": "A federal judge ruled that Trump likely violates the Constitution by allowing paid subscribers priority access to his Truth Social media posts.",
+      "source_count": 2,
+      "sources": [
+        {
+          "name": "Reuters",
+          "title": "Judge says paid access to Trump's social media posts likely unconstitutional",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQa09WQ0VIbUFmRk5JZUE0VzRGaHNlNDVoU3RvS3NUM1NvY0R5QXRSZXBKcF9wS084NUlWOVNWUzJHeG9mMkdMbXZxTlZ1cVpQMTRERWdNQXR5VUxKT2t4enVEQmUtMC1hRG1PTmQ5TU9zY2w1V1VodzhrYV9nU0dEUkVfdEhQbEIwTmg0eDEyQ1Y3a1ZxdUZWNHdGM0tIbk43cWVmVTJRdGV6SzRmZnhmN2JodThnZVdiUHBlMHBZZHVJOFU?oc=5"
+        },
+        {
+          "name": "AP",
+          "title": "Judge says Trump likely violates Constitution with Truth Social posts fed first to Wall Street",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQR294THNrZzE4RFBKelhJRGNNNVlVSmtyU1RIdnI4bzBLVXFjWkxVdldDdVJMTjJ5dW1iVi1yRTZfR25sQ3IyaFRGWW5fYm1iS1FTMWN4dmNISDFCQjZFQ2tFVlB2WEpEak5RNjhTUjltc1BtWXZVWkEyUTk0elRyRWdOOXBLdDdXTTYwMEVXUmJENnNQSEYtVEg2UFVXNG90?oc=5"
+        }
+      ],
+      "rank": 9
+    },
+    {
+      "headline": "Stock market closes lower as tech shares decline; Fed minutes in focus",
+      "summary": "US stock markets fell as major technology companies saw their shares pulled back, with investors awaiting Federal Reserve meeting minutes.",
+      "source_count": 2,
+      "sources": [
+        {
+          "name": "Reuters",
+          "title": "World stocks, dollar steady ahead of Fed minutes",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOX2ZFRTRnSWEybC1qbFg4bnlIa25fTmFJQTNLa2dobUlSRjBZay1JOTNJYVpCM2dMNE1QME9QLUxtNnNITzhoV2JScVZOV0RuMURhTk5UUVZoZjJ2NWJ3Z3d4TWJ5QjRFQkZzcHdUMWtwQzdhaTFzUm1Xby1ENVJUcG52OA?oc=5"
+        },
+        {
+          "name": "AP",
+          "title": "How major US stock indexes fared Tuesday 12/29/2026",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOQ0pDYnQ4ZDZCY2w0aVlLVk5xSVU3RlRNQkhYZ0h0ODY3bDNramFwQ0JpNm5mWkgyLVpWSEJZRTZVY1M2Ukt2bzZHeU5JOGhzQjdlalVoNGprSzZVNHdVc0dwcVRqbWRyZEVOb2FTQjYtNHZscVJEa1dNUXk3VEtZRF93QkVpMGtNTjE3VHlidXVqMGM?oc=5"
+        }
+      ],
+      "rank": 10
+    }
+  ]
+}
