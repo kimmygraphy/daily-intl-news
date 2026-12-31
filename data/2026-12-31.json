@@ -1,0 +1,291 @@
+{
+  "date": "2026-12-31",
+  "crawled_at": "2026-12-31T22:05:28+09:00",
+  "feeds": [
+    "BBC",
+    "Reuters",
+    "AP",
+    "NPR",
+    "NBC News",
+    "The Guardian",
+    "DW",
+    "The New York Times"
+  ],
+  "items": [
+    {
+      "headline": "Deadly avalanche buries Kashmir village amid severe winter storm",
+      "summary": "An avalanche in Indian Kashmir killed at least 28-65 people during the worst snowfall in decades, leaving dozens missing.",
+      "source_count": 6,
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "At least 28 dead and dozens missing after avalanche buries Kashmir village",
+          "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Reuters",
+          "title": "Around 60 feared dead in avalanche in Indian Kashmir amid worst snowfall in decades",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZDAwc21qMlRfUEQxZ0ttb1Robjd3cDVENlZBZmYxbnVlS2pIZk5qODRfbGhGSU5nbWp3cXU3TkNoWENHMFMzY2xHMTZ2bG1pbDBNeWQ0c29iRUVkUHNEem1tREM3cmk1bHhScHNVTnoxdC1fRWtMM0RxNzd2cDN2UEszZUNXSnpiN251WkFUbzdRb2lJd1VVcW5Fa1k4NU5hcXN4ODVMZVYxWWNuY05OYmRFYUZET05xT04yay1YTQ?oc=5"
+        },
+        {
+          "name": "NPR",
+          "title": "India minister says at least 65 people have been killed in an avalanche in Himalayan Kashmir",
+          "url": "https://www.npr.org/2026/12/31/nx-s1-6097252/india-65-people-killed-avalanche-himalayan-kashmir"
+        },
+        {
+          "name": "The Guardian",
+          "title": "Dozens feared dead after avalanche ‘buries’ Kashmir village amid worst winter storm in decades",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRXBSVTNmOWQ5WWRGYnYzaHMyYjQ0RkwyZC1nTW53VWVuQTlOTTU4SkxEb3hjaXZqZ09KNjNrOE1oaWNkcHN6Q1hadXN5ZGlDR2thRkpVbVBIN0FmZm1feEQ1ZXFURGJfa2tkWDRvaHRkZ1h1dkc1YlR4N2hHa3dsV05OLW56V2pEaHJJU1E4UkFMRE9FQzA5bHR1TG9jRlpmYnVkUW82ektBc0thRi1BdTQ5aE1BVW82?oc=5"
+        },
+        {
+          "name": "DW",
+          "title": "India news: Scores feared dead after avalanche buries Kashmir village",
+          "url": "https://www.dw.com/en/india-news-scores-feared-dead-after-avalanche-buries-kashmir-village/live-80323748?maca=en-rss-en-all-1573-rdf"
+        },
+        {
+          "name": "The New York Times",
+          "title": "Deadly Avalanche Smothers Village in Kashmir",
+          "url": "https://www.nytimes.com/2026/12/31/world/asia/india-avalanche-kashmir.html"
+        }
+      ],
+      "rank": 1
+    },
+    {
+      "headline": "Powerful storm forces Rose Parade postponement for first time ever",
+      "summary": "A powerful winter storm hit California, forcing the unprecedented cancellation of the Tournament of Roses Parade scheduled for New Year's Day.",
+      "source_count": 5,
+      "sources": [
+        {
+          "name": "Reuters",
+          "title": "Tournament of Roses Parade in Pasadena, California, canceled for New Year's Day",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPQklnWTV2SlhqQTNsMDJYRm5SNWtkdHlYMEhiOWpHVlZMQzZabnJzUGZLb3AwZ01lZkh3dGFsazdVUHpTTm5YSHcxZ3RuUWp5QW5zcHAzd1B1OS1PYWpjR0Jqcm1wbUYzay1FRktrdld1M193NXRtRVFodmZlSDNDcnp3T2g3Y2RoWTBSMk9tV2M1MlY2UmoybFNQNUFwd1Q3RFRnMl9QWFRLUHlya3Bkdw?oc=5"
+        },
+        {
+          "name": "AP",
+          "title": "Powerful storm forces unprecedented postponement of California’s Rose Parade",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPV0JvaE44UWlwVl8wLTNNVlphbXRMdVVlRDUwak01UmdHX2VFZHdlSDI1OERNNFBDbjRKYW9HRTZiWDhCdnNVdUFqdWF5QzFKazFGNk1uZDRFWG9mQmpYOWRIQy1DM0liUzZpaDVPdmFQc2FsNzliUjZpMV9TSTU0OVF2OXBWdFpXZ055S0V6LVRfcld5VWRZ?oc=5"
+        },
+        {
+          "name": "NBC News",
+          "title": "Wild Weather Forces Rose Parade to Postpone For First Time Ever",
+          "url": "https://www.today.com/video/rose-parade-postponed-for-first-time-ever-amid-severe-storms-276134981563"
+        },
+        {
+          "name": "DW",
+          "title": "California storm forces historic Rose Parade postponement",
+          "url": "https://www.dw.com/en/california-storm-forces-historic-rose-parade-postponement/a-80323754?maca=en-rss-en-all-1573-rdf"
+        },
+        {
+          "name": "The New York Times",
+          "title": "Powerful Storm Batters California, Forcing New Year’s Cancellations",
+          "url": "https://www.nytimes.com/2026/12/31/weather/california-storm-los-angeles.html"
+        }
+      ],
+      "rank": 2
+    },
+    {
+      "headline": "Iran warns it is 'locked and loaded' as Trump mulls major strikes",
+      "summary": "Iran's foreign minister warned the country is ready for war after reports that Trump is considering a new round of major military strikes against Iran.",
+      "source_count": 5,
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+          "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Reuters",
+          "title": "Iran warns it is ready for return to war as Trump said to mull resuming strikes",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaU9LTlZxU2dmdEZLRnZBTWJ2RlgwZ1R4YllhUzV5NjRVN0tiTVZucGc5NXhtNVpkRjhOay1TOGt2S0d2MmVrdnR4ZHBtU3Iwa1F4MFN4TGY0dEdVWVdSV0I0Snh6UWxFR3c0Z1c3QzQ2R3BuYVMyWjYwN05BQlRjaE1DWE93SzQwUE42NnFFWE41ZlFtNzhUTTR3X3lJbkN6ZGx5NG9zUm4?oc=5"
+        },
+        {
+          "name": "The Guardian",
+          "title": "Iran says it is ‘locked and loaded’ after reports Trump is planning large-scale attack",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNbXJSVkxQQmp0dHc2dEFETTFzZ3J0QlJLTVR3RjNpSnk2YUxfbkIyRi0zZFc1ZE5ZWXFYWmNtR1pzNVRoQllXZ3RjUC1fWnprVTVweTNXU2l5bS14MnBkU0JManlkR1FNbzlvNmQwaFlWbTZnSGxzYnR4ZVdMb1BUNGxIVWZWd2V6bG1IR0NnbEQ?oc=5"
+        },
+        {
+          "name": "DW",
+          "title": "Iran 'loaded, locked' against any renewed US strikes: foreign minister",
+          "url": "https://www.dw.com/en/iran-loaded-locked-against-any-renewed-us-strikes-foreign-minister/a-80324554?maca=en-rss-en-all-1573-rdf"
+        },
+        {
+          "name": "The New York Times",
+          "title": "Trump Weighs New Round of Major Strikes Against Iran",
+          "url": "https://www.nytimes.com/2026/12/30/us/politics/trump-iran-strikes.html"
+        }
+      ],
+      "rank": 3
+    },
+    {
+      "headline": "Turkey bus crash kills more than 20 people on New Year's tour",
+      "summary": "A tour bus crashed on a highway in eastern Turkey, killing 23 people and injuring 25-26 during a New Year's trip to Georgia.",
+      "source_count": 5,
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Tour bus crashes in Turkey, killing 23 and injuring 25",
+          "url": "https://www.bbc.co.uk/news/articles/cxg55q0zp831o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Reuters",
+          "title": "23 dead, more than two dozen injured in Turkey bus accident",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTDhrd2JMY2NWeFFZRUstUkF1c0dLN0ZLVVdReE13c2gtV2J0d2FORTZqV3o3VVlkYVREdnE3MnRQRUVkTUx3V2xPUDcxMEdoeHJ0Vk5vMGtvSXRZVm9oclJPTlNkUXROSE9xbWhPNDJZWGdRam5MbVY3T0ppcERJNzVWR3lWeXFaNDM4WWhBMTE1dl9udVJyb0NxQVl4Zw?oc=5"
+        },
+        {
+          "name": "AP",
+          "title": "Bus crash on highway in eastern Turkey kills 23 people and injures 26, state media reports",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPR0VxTnd1cHlqLTRJdWpmLVBqVVJJWUF0cXJxeXhJMlFORWVNaE5Kc0hHaXI3SDBXRlpaa3huNS0zSHh6TW9yTzJFR0FlUnVJMVQ0dzZLWGJGTDZWQy1lamlnUXU1XzlNSzM2bjFzeEZoTHV2RlNKTHVMUGVzbE9IOGtHNXZVUHlYenNYSg?oc=5"
+        },
+        {
+          "name": "NBC News",
+          "title": "At least 23 killed after tourist bus plunges off cliff in Turkey",
+          "url": "https://www.nbcnews.com/world/middle-east/turkey-bus-plunges-cliff-dead-injured-georgia-tbilisi-rcna617200"
+        },
+        {
+          "name": "DW",
+          "title": "Turkey bus crash kills more than 20 on New Year's tour to Georgia",
+          "url": "https://www.dw.com/en/turkey-bus-crash-kills-more-than-20-on-new-year-s-tour-to-georgia/a-80324203?maca=en-rss-en-all-1573-rdf"
+        }
+      ],
+      "rank": 4
+    },
+    {
+      "headline": "Russia and Ukraine exchange hundreds of prisoners as ceasefire begins",
+      "summary": "Russia and Ukraine swapped hundreds of prisoners of war as a New Year ceasefire took effect, with reports of exchanges totaling 350-700 POWs.",
+      "source_count": 5,
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire appears to hold",
+          "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Reuters",
+          "title": "Russia accuses Ukraine of violating New Year truce as 700 POWs are exchanged",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUHQ5YnQ0MUxpdTU2azRjMk1XcjJhT0NSN0M1S1JYQjZsdUxQUHFXT2cyQlFRNF9maGN6Zlg2TnJBVFRNRXVVU0NiR0VBQS1pRjd6ZUZhWG9xekFNRkloYXNVUGhrcnlsSllMckpLTjhhaE84MzhPRzF0U29tOHNRM0xwRFE2TC1lOU5VdnZRYUNZYjFHeFRzUW5pSXNaT0tVQ2pKRTRJVnhZNmxLa29JZndfTTl2cGNXdWl3?oc=5"
+        },
+        {
+          "name": "AP",
+          "title": "Russia and Ukraine swap more prisoners despite mutual attacks and before brief ceasefire begins",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPX0NJaGNYblVVR1RYZ21GVFQyemd6ZlVWYUtDcDlJNmoxUmtyVHJEZ09DMzI1amNmQVJORHZNQW9ySERtX28waUE3VERqeVVTZkloaGhjYWhyQlA5X2VBbFZtVG14a3lfTFJ2eW1BRVFpU05McnhLNDRISDV0aFBZSkdtM1VtdlZ1MmhfMG9VVmdvN185Y2NOem1uYk1vMWltQkNrVzNqdEVPNGVsS0E?oc=5"
+        },
+        {
+          "name": "NPR",
+          "title": "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
+          "url": "https://www.npr.org/2026/12/31/g-s1-161835/russia-ukraine-ceasefire"
+        },
+        {
+          "name": "DW",
+          "title": "Russia, Ukraine exchange 350 POWs each in latest swap",
+          "url": "https://www.dw.com/en/russia-ukraine-exchange-350-pows-each-in-latest-swap/a-80325254?maca=en-rss-en-all-1573-rdf"
+        }
+      ],
+      "rank": 5
+    },
+    {
+      "headline": "Trump signs legislation to ban Chinese cars from US market",
+      "summary": "Trump signed a bill banning Chinese car sales in the United States through at least 2042.",
+      "source_count": 4,
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Trump signs legislation to ban Chinese cars from US market",
+          "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Reuters",
+          "title": "Trump signs legislation to ban Chinese cars through at least 2042",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOcGhweTVpTDFOaDlWeDkzLUdjODRUWmhEN0I2M2p0Z0NQMTVHa3M3ellEc05fUGtZR25ULTgtR1ZJX2szT2VkU0tNZktpdG5DWnRMOE1JSjlKVGRTOVpOWEtCWHZPSzAzUGlTVTBqbXIwSUFjTmtOQTNSS3lxdHc5TkRpZTU5YlA2Mzk5UHVtTWFGREQzM0FHQUc0Y2haX1N4ZVg5YW4xQQ?oc=5"
+        },
+        {
+          "name": "The Guardian",
+          "title": "Trump signs bill banning Chinese car sales in US until at least 2042",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMjkwX015VV9RMW93aU9RSUZEamFnNnRMdzNJVDQzQ19lWEIwZDFoXzV5SS1RYzVmMTF4UG1RYU1iT1pXQVoyNThnRVBIUk50TUhSRmJ3SXN0N0ZSRkF1VnBaNFBWWllIRUVxTWdYR1lPM1p5SVBKWWZrakRjR1lXcFFKX09GVngtNVZQb2xUV2RIVy1yU0xZUTBOYjVaVFBwUkljVEFEVnR6M1RP?oc=5"
+        },
+        {
+          "name": "DW",
+          "title": "US: Trump signs bill banning Chinese cars until 2042",
+          "url": "https://www.dw.com/en/us-trump-signs-bill-banning-chinese-cars-until-2042/a-80324155?maca=en-rss-en-all-1573-rdf"
+        }
+      ],
+      "rank": 6
+    },
+    {
+      "headline": "Report finds institutional failures in Epstein abuse at New Mexico ranch",
+      "summary": "A New Mexico investigation into abuse at Jeffrey Epstein's Zorro Ranch found systemic institutional failures, including allegations involving a UK woman trafficked there.",
+      "source_count": 3,
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "UK woman trafficked to Epstein ranch, New Mexico investigation alleges",
+          "url": "https://www.bbc.co.uk/news/articles/c39ww88kpjpro?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "AP",
+          "title": "New Mexico report faults 'societal failures' for not investigating abuse at Epstein’s Zorro Ranch",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZW1XTkgxcHpiQjBuVlA4LVdvXzRqS1BMZWVhSzh0VG1FRjA1RHhISm9Xa3BuanJFX2lUMFg2dmZfUHJDNktqZjA2c3FIVkFmelhYaTN3Y0llWnR6YmNTdUxtQTYtcUF6Z3c2S1hGNzNOUnBrMWs5WUtHMVB3Q3NaREhFVkFCTUpXcG5iNVIzUEpMVFlMLURwZzVKbUtMYlYxT0FrcjRvbnVnZWM?oc=5"
+        },
+        {
+          "name": "NPR",
+          "title": "California storm disrupts New Year's plans. And, missed chances to investigate Epstein",
+          "url": "https://www.npr.org/2026/12/31/g-s1-161838/up-first-newsletter-ukraine-russia-california-storm-jeffrey-epstein-google-hacker"
+        }
+      ],
+      "rank": 7
+    },
+    {
+      "headline": "AI code from Google's Gemini 4 stolen in Christmas cyberattack",
+      "summary": "A hacker stole code for Google's powerful Gemini 4 AI system during a security intrusion around Christmas.",
+      "source_count": 2,
+      "sources": [
+        {
+          "name": "AP",
+          "title": "Hacker stole Gemini 4 AI code in Christmas intrusion, Google says",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNcmV5d2pJV2gxNTBtYUs0cmwxUGhKUndwemdzMy1ob1ZDQ0hMTUhaUzNrNzNUdVh6aWNBZHBxYXEzTUM4elk3QnNoTVYzRWpvWHJNYmw5OGZFMUtuY0VPdE1oTENsenl5LTdsNUpYSmlVWlM2SE1UMkNwdkdNVnExSTdSNnhGYVU?oc=5"
+        },
+        {
+          "name": "NPR",
+          "title": "Hacker steals Google's powerful AI code, feds search for attacker",
+          "url": "https://www.npr.org/2026/12/30/nx-s1-6096162/hacker-steals-googles-powerful-ai-code-feds-search-for-attacker"
+        }
+      ],
+      "rank": 8
+    },
+    {
+      "headline": "Storm Eric brings snow and strong winds to UK as warnings issued",
+      "summary": "Storm Eric is forecast to bring snow and powerful winds to parts of the UK, with weather warnings issued for the new year.",
+      "source_count": 2,
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Storm Eric to bring snow and strong winds in new year as warnings issued for parts of UK",
+          "url": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Reuters",
+          "title": "Storm Eric set to disrupt New Year rail travel in France",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNS0V6NnFaNjQ4REFSRXgtNmoxQ29KVWJWRWs0RUQtRzhJREZJVDNIbzZMZW5tS1BuTVFpdU5BcXYtLV9yX3NOOHg1RHdnMmwxc3RJckZPVzVUWmY1XzNHT0NxRkRPb3I2LU0tTzVmb0k1bWQ3cjN4WFFseGZpd3phUTJCbWM2VjRxNlRZVXUza1RfeDZQeExNd2QtNA?oc=5"
+        }
+      ],
+      "rank": 9
+    },
+    {
+      "headline": "BBC announces New Year Honours recipients including Nick Park and Lando Norris",
+      "summary": "The UK's New Year Honours list was announced, recognizing figures including Wallace & Gromit creator Nick Park, Strictly's Shirley Ballas, and F1 star Lando Norris.",
+      "source_count": 2,
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Wallace & Gromit's Nick Park, Strictly's Shirley Ballas and F1 star Lando Norris lead New Year Honours list",
+          "url": "https://www.bbc.co.uk/news/articles/cqx22g7npx1go?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "DW",
+          "title": "'Wallace & Gromit' creator Nick Park knighted by King Charles",
+          "url": "https://www.dw.com/en/wallace-gromit-creator-nick-park-knighted-by-king-charles/a-80323555?maca=en-rss-en-all-1573-rdf"
+        }
+      ],
+      "rank": 10
+    }
+  ]
+}
