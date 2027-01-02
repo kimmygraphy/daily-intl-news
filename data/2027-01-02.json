@@ -1,0 +1,246 @@
+{
+  "date": "2027-01-02",
+  "crawled_at": "2027-01-02T22:05:22+09:00",
+  "feeds": [
+    "BBC",
+    "Reuters",
+    "AP",
+    "NPR",
+    "NBC News",
+    "The Guardian",
+    "DW",
+    "The New York Times"
+  ],
+  "items": [
+    {
+      "headline": "US and Israel launch major strikes on Iran",
+      "summary": "The United States and Israel launched coordinated military strikes against Iran's nuclear and military facilities, with Iran subsequently firing missiles in retaliation.",
+      "source_count": 7,
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Watch: How fresh attacks on Iran by US and Israel have unfolded",
+          "url": "https://www.bbc.co.uk/news/videos/c699915z3329o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Reuters",
+          "title": "Reaction to renewed US and Israeli strikes on Iran",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNUnkzZnhHeG82bXRIcFMzcUpzQ3o4Nk0ta0xpNGt0eExyQl9CZjBWZ0Z5N3dFbFFtRXZ2WXB0WllBTnBZYXp1ZkVndmR2OEV5c3ZpOGNSU2cwUUx2YllvZ2pDMG9IU0J0czNzbXQwX0RBUmxUQzI3OFA0YUJiX0Fyd09BWlVacWhkaXZ6STFpckdMVmY2QTdEOUdB?oc=5"
+        },
+        {
+          "name": "AP",
+          "title": "US and Israel launch joint campaign against Iran as unpopular war intensifies again",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOc1JvUUp3bTFBdDFUY252N3Q1Rl9lMEs2TzlhY2IzbkpjNFZFNVJldklnQXhrYmdlN1FuRWRmd1FvMHdzcDN5ZUF3Wm53R0s3RXF2WmlwYWZfM0kyNzNWdXpJeHY2cW1yZnRlOG13MmtlOHdibjhEbXA2cWlnQWVENWNiOS1lS25HRUNMZV80aw?oc=5"
+        },
+        {
+          "name": "NPR",
+          "title": "The U.S. and Israel have launched new strikes against Iran",
+          "url": "https://www.npr.org/2027/01/01/nx-s1-6099077/us-israel-strike-iran"
+        },
+        {
+          "name": "NBC News",
+          "title": "Special Report: U.S. and Israel launched multiple strikes against Iran per a U.S. official",
+          "url": "https://www.nbcnews.com/video/u-s-and-israel-launched-multiple-strikes-against-iran-per-a-u-s-official-276182085520"
+        },
+        {
+          "name": "The Guardian",
+          "title": "US and Israel launch joint attack on Iran: what we know so far about latest strikes",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOV3gxZGNkWDJzY1FsMDRuR25VcjRSM191OGg3a09ia01naFFoME1oclVPUGpFV1Vxcno0SVRWV3Q2elo0QzJ3ZndaY1lHd282ZE1DZEdOZEs1WnlEMUNBODRQRDUwQl9JYW9XckJMUjg3dDVSUl9SUmVKN2lCdU16X1NiTnFLYWhWZlhHdzUzRU52QjYwZG1iZk81SXo4Qm9fTG02RU5GYlc1WTY3QkMwZWkzQVFLUEo3VmZfNFV3MEtCaGNWVkpV?oc=5"
+        },
+        {
+          "name": "DW",
+          "title": "Iran retaliates after US, Israel launch new strikes",
+          "url": "https://www.dw.com/en/iran-retaliates-after-us-israel-launch-new-strikes/live-80333504?maca=en-rss-en-all-1573-rdf"
+        }
+      ],
+      "rank": 1
+    },
+    {
+      "headline": "California battered by severe New Year storm",
+      "summary": "A major rainstorm brought flash floods, tornadoes, and blizzard conditions across California, causing widespread damage and postponing the Rose Bowl.",
+      "source_count": 4,
+      "sources": [
+        {
+          "name": "AP",
+          "title": "Rose Bowl is postponed until Saturday due to major rainstorm in Southern California",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQV29xUHFTSFI4ZTQ5UjZQeXl0V3cweXZ3aDY0NDdMTzhXOG84YUlGWlUzUFBiTmJzNm01bWozMExfUmtvbVg4VjZHQzM5VEo5M3BPUlMwMWp2YmpEVl9nUVhLX3lBbFozZ21QX1o5RGhCMUZxXzBZMmJIYUNmOVRid1hpQ2FtUQ?oc=5"
+        },
+        {
+          "name": "NPR",
+          "title": "Rose Bowl Game postponed as severe weather pummels Southern California",
+          "url": "https://www.npr.org/2027/01/01/nx-s1-6099053/rose-bowl-postponed-storm-california"
+        },
+        {
+          "name": "NBC News",
+          "title": "New Year’s storm takes aim at California, triggering flooding and delaying Rose Bowl",
+          "url": "https://www.nbcnews.com/weather/storms/new-year-starts-california-drenching-rains-blizzard-conditions-mountai-rcna617347"
+        },
+        {
+          "name": "DW",
+          "title": "Severe storm washes out New Year celebrations across California",
+          "url": "https://www.dw.com/en/severe-storm-washes-out-new-year-celebrations-across-california/a-80333176?maca=en-rss-en-all-1573-rdf"
+        }
+      ],
+      "rank": 2
+    },
+    {
+      "headline": "JetBlue plane lands with nose gear up in Florida",
+      "summary": "A JetBlue aircraft made an emergency landing at a Florida airport with its nose landing gear retracted, echoing a similar 2005 incident.",
+      "source_count": 4,
+      "sources": [
+        {
+          "name": "Reuters",
+          "title": "JetBlue flight lands in Florida with nose gear up",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWkF5bHdoMXR0a2VpU0liYnYxaU84eElzdEVvRWVWT25rOXA4dHg0UlAyT241VnBPWTZ2S3FLZzlfcThnQTJZUS1CZC1Da2c4b1Z2OUkxUGEzbmZCQ0lpOVdUUjVfbEtiU3dvSmRhY0pvQVNjWjc2UVpYRHFJdHk2Y2lWRF9WbjhtTV9ZbFIzREVrTTdSNzV3eTZ4MkdjYk54VDFxSjZVT0VYZzlUNXc?oc=5"
+        },
+        {
+          "name": "AP",
+          "title": "JetBlue plane slides down Florida runway on its nose, echoing 2005 landing in LA involving same jet",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbW9EeVlkVjluOEpHaUU4UmVBYUotSnJIMnM1Wm1nWkl0dWpqeDhBRFBFek8yRXVYTmVVZzR5NkZBbE9mUEdNcEVUNGN4a2U2YjYyOGt1T0NJSFRtRUpidF83U3NkRmNiWEE4XzRtaFhDSEZZelhmMmhEYjhSZFY2dUxKclVjS1NObTRpbjBMZDJCV3RlYTRGNFIzOU1CLWlOUG9ReG9BMEdObERodS1MMWwwclZiZw?oc=5"
+        },
+        {
+          "name": "NBC News",
+          "title": "JetBlue plane crash lands at Florida airport",
+          "url": "https://www.nbcnews.com/nightly-news/video/jetblue-plane-crash-lands-at-florida-airport-276186693547"
+        },
+        {
+          "name": "The New York Times",
+          "title": "JetBlue Plane Evacuated in Florida After Landing With Its Nose Gear Up",
+          "url": "https://www.nytimes.com/2027/01/01/us/jetblue-plane-crash-fort-lauderdale.html"
+        }
+      ],
+      "rank": 3
+    },
+    {
+      "headline": "Trump justifies Iran strikes citing chemical weapons threat",
+      "summary": "Trump administration officials claimed Iran was developing chemical weapons and aerosolized fentanyl as justification for the military strikes.",
+      "source_count": 3,
+      "sources": [
+        {
+          "name": "Reuters",
+          "title": "US intelligence chiefs say Iran accelerating chemical weapons development",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPeUFlQlpHRGpUTmNsQ0otSW0xT2Z4R2g2TmxXLTlFbmNaS293Xzk2c1dXY2ZoNWN6UGZfSllsbmkzOUh2SC1tdVJkNkVOVVdNc3ItYlZkeFYwT1V0QkRsSWVkanJDNHpHMm9JanZsLUFjZFQ4c0VvNlg2TG1zUG12MWhmZWQyUnVSc0N4SlZpd0xpVVlFVnRFLTVVZnRYWmhiT1puZ1BVVVdEMVNJbUlVNm1iR2I0RldzQWN0M01ZdWhpOEdDanc?oc=5"
+        },
+        {
+          "name": "AP",
+          "title": "Trump cites threat of chemical weapons and aerosolized fentanyl in justifying new Iran strikes",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOWEU5Uzl3OHRuc2xNQ0JVNGsyaHZQNVNPLUZwS3ZVZHhGSTBnaGFDMkl2Yy1pMmduSmZ6WnMzZGpZb0xUeFZXZFhlTWFEcmJvUXdVTE9LSVM1LVFCSEk5SF8xTWF1dWZXNnpEbzNOTXhiWVpnVzRrN2VtZ2pyckVVc0VDVHZZRWNwRDZwNHI1SFJtQmNVV2JqVUxYbXh0N1pWTEZ0bkN3?oc=5"
+        },
+        {
+          "name": "NBC News",
+          "title": "Trump alleges that Iran was trying to develop chemical weapons",
+          "url": "https://www.nbcnews.com/now/video/trump-alleges-that-iran-was-trying-to-develop-chemical-weapons-276186181777"
+        }
+      ],
+      "rank": 4
+    },
+    {
+      "headline": "Iran's nuclear facilities targeted in latest strikes",
+      "summary": "International inspectors and reports confirmed that Iran's Isfahan and Fordow nuclear complexes were hit during the US and Israeli military operations.",
+      "source_count": 2,
+      "sources": [
+        {
+          "name": "Reuters",
+          "title": "IAEA says Iran's Isfahan nuclear complex was hit in attacks",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQcU9tTmxUT0VkOTBCR3dQODJGV3RVUno2Q284WkhZdkdTMnlFLWV4X3hnc3FjRzdQSm8wT3hxd0kxODcwYWNBU2RVdWJKTVZURFFhNy01MXhWSUdtMmc5MW5rLTFMQ3Y5RHptNWxnR0pzNlZYSXBwT0NfcVh5aFBXMVBVcHNSWUFwZkMxUWlQdmw4WlY1T2RHVmJBY3VZNy1zLUpOeWtSRDlfd21NN3c?oc=5"
+        },
+        {
+          "name": "NBC News",
+          "title": "Eisenkot says strikes alongside U.S. are focused on Iran's nuclear and military capabilities",
+          "url": "https://www.nbcnews.com/now/video/eisenkot-says-strikes-alongside-u-s-are-focused-on-iran-s-nuclear-and-military-capabilities-276186693776"
+        }
+      ],
+      "rank": 5
+    },
+    {
+      "headline": "Trump attempts to assassinate Iran's supreme leader",
+      "summary": "Reports indicate that Israel attempted to assassinate Iran's supreme leader Mojtaba Khamenei during the strikes, with his current status unclear.",
+      "source_count": 2,
+      "sources": [
+        {
+          "name": "Reuters",
+          "title": "Israel tried to assassinate Iran supreme leader Mojtaba Khamenei, Axios reports",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZE5uOS1JR3pEdTFNUlpHUEZsWTY3ejBteW1YYzJCUkdwMTZySFlORU1iSEw4U2VXS2c3WHFWTmZETGVtQzI2WkpON2Y4NVdtRy1mNnoxT1lJbjNuSU41WXVKbUhhRGkwdEdLRTZnbGhHX0tidkc4dTBQSm92YWpabEhKUEVwbVMxSXdXUHpxLUx1eEJhZDdiZHFLaHNndTYzZk43QVZJWldfUGswRGZKbW9kNjdWXzZseXRFYzMwRGRoMkJZbWM3YQ?oc=5"
+        },
+        {
+          "name": "AP",
+          "title": "Iran's Supreme Leader Ayatollah Mojtaba Khamenei is a secretive figure, not seen since the war began",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPa0VsZ25Sdm1DQXdLWktHaDdFWDQ0eVphaXlqWTVZMndPdlJVNHdzcEVZT28wWTEwX0hmU1FhdlpkQjJhQk5pUDNfc1NqRzhwbG9Wc2JybmxLQktSVkdOaWFqTEw3Z1RVOGtzVlFKcHRDOE85YjVGc1NxLXRKSGtxMTdRZmdGczFYWkhVZTZBR0pnbmdrbC1z?oc=5"
+        }
+      ],
+      "rank": 6
+    },
+    {
+      "headline": "Casualties reported in Iran strikes and regional attacks",
+      "summary": "At least 80-100 people were killed in the US and Israeli strikes on Iran, with additional casualties reported in Iraq and Dubai from debris.",
+      "source_count": 2,
+      "sources": [
+        {
+          "name": "Reuters",
+          "title": "One killed, 12 injured by debris from air defence interception in Dubai, media office says",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNQm9DQUt2cXpNd01HcUlTcXJWS3pOQWtEMW81OTAyT01yUDc5M2pXSXRyQkhra1VWMFgtYUxpS3p6dTZSNFgwZW9NSTNoQWg4S3c5MVFOYUcwa1VyZFBHR3NtbnFhTGtqTzkwcjlBNFRWbzM3YXM5bGhrSGVtWnh1Y00xSURPd1RRMEFyRUE2d2NCZHYwaDRjb244dU4zcVRlUG92VWlzVVVLTEVZU2F3am8xczRudlByUjJFLWNYR1RGY05sdk56a2QxVGJXOVFv?oc=5"
+        },
+        {
+          "name": "AP",
+          "title": "Nearly 100 people killed in US and Israeli strikes on Iran Saturday, health ministry says",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNejVTRW9YMWZWN19KNVVqRDhQUHZuay0tQmhkaG9Nd2dTeEJuSlhUX0NXbzJRd1N0X2hQSm1qajUtWXg3SkktQkxOYmp0dmdVeGRTYmJKR1VFZ1JiakJjcDJwZ0t1NTh6MEZFODVZMjhOM1BXcWxNUmFqdXI1TXEzd3hJSHJySUJEam5NWXB4ay1tb2c?oc=5"
+        }
+      ],
+      "rank": 7
+    },
+    {
+      "headline": "International leaders respond to Iran escalation",
+      "summary": "India, Belgium, and other nations urged de-escalation and expressed concerns about the renewed US-Iran conflict's impact on regional stability and energy security.",
+      "source_count": 2,
+      "sources": [
+        {
+          "name": "Reuters",
+          "title": "India's Modi urges restraint in the Middle East, warns of risks to energy security, trade",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQTXBQT050RkxLQkNpTmZJWmZSaTB0dFZyLWxtaFlUcU5WT0ZGMHlYaGxucVVycEdWN04wdXJvemh6SExzMVdQdFpQb1k0WmR3d1JjMEFzVTZTYVc2d2QtdTJzVlI5V29oQmdQdDVEVHVBeGpIb3U0a3gxRVlqekJtNVh5YndaaC1GZ1JHeWJhMGF5WWo1a0ZaRmxnWnY0S05xek1ibzJvM0l2QUVJN1FXMDlHNVZ3aGVHWFJjZU1B?oc=5"
+        },
+        {
+          "name": "DW",
+          "title": "India news: Modi calls for de-escalation amid renewed Iran war",
+          "url": "https://www.dw.com/en/india-news-modi-calls-for-de-escalation-amid-renewed-iran-war/live-80334337?maca=en-rss-en-all-1573-rdf"
+        }
+      ],
+      "rank": 8
+    },
+    {
+      "headline": "Democrats prepare resolutions to restrict Trump's Iran actions",
+      "summary": "Democratic lawmakers announced plans to file articles of impeachment and war powers resolutions to challenge Trump's military decisions in Iran.",
+      "source_count": 2,
+      "sources": [
+        {
+          "name": "AP",
+          "title": "Democrats preparing war powers resolutions to halt Trump in Iran, Cuba",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNdGlsdXd1RGN2RmR6Y1ZESzZwZDcwUmsybzduQlJqQk9hRWdobEdURmlBY21ZRU83c0l0cF8zZlVWM3c0ZFV3N0huT21NZlg4QUQtRUpjXzJtQ0p3Y3R2V05sa3RaOU8zQWtfMENjb0dwdVNKdURHaDNIV3AwNmJEdFExYVJabm5PQWlzYnNvcVUwNElKVm1rRWxZWGZ5Zw?oc=5"
+        },
+        {
+          "name": "NBC News",
+          "title": "Rep. Ro Khanna says Trump articles of impeachment will be filed on Jan. 3",
+          "url": "https://www.nbcnews.com/politics/congress/ro-khanna-trump-articles-impeachment-iran-cuba-rcna617428"
+        }
+      ],
+      "rank": 9
+    },
+    {
+      "headline": "Emma Raducanu returns from injury in tennis victory",
+      "summary": "Emma Raducanu successfully passed her fitness test and helped Great Britain win in the United Cup after recovering from injury.",
+      "source_count": 2,
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Raducanu helps GB win on her return from injury",
+          "url": "https://www.bbc.co.uk/sport/tennis/articles/c9gkkd86ddmxo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The Guardian",
+          "title": "Emma Raducanu passes fitness test on return from injury in United Cup victory",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNaHVSeTFpRVR6MVMxSF8tOFJtQmpRQVVodHBuUXdGeC1MY0d0aVZXNk9MUkJBYnhWRENIV0VBYlR3Y0VQd05HaFp3MVZwRTFwSmFIU19aT2tqWUNpbU5xSVA0N1ljX1RNeVJxMm1CWjFTdGxaeFdETlkyTWhyN0FZMHhEZnpUWUVyODlpRzU2TGp5NDMxYkNXUWNuNXE2UndTNkxEU2xHVWRVczBDQlZpMnFLY21IWjE2NkNiU3RKY2JCdw?oc=5"
+        }
+      ],
+      "rank": 10
+    }
+  ]
+}
